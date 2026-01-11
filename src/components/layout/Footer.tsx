@@ -1,0 +1,178 @@
+import { Link } from "react-router-dom";
+import { Phone, Mail, MapPin, Clock, Instagram, Facebook, Youtube } from "lucide-react";
+import { categories, companyInfo } from "@/data/products";
+
+const Footer = () => {
+  return (
+    <footer className="bg-primary text-primary-foreground">
+      {/* Main Footer */}
+      <div className="container-custom section-padding">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12">
+          {/* Company Info */}
+          <div>
+            <div className="flex items-center gap-2 mb-4">
+              <div className="bg-accent rounded-lg p-2">
+                <span className="text-xl font-heading font-bold text-accent-foreground">MP</span>
+              </div>
+              <div>
+                <h3 className="text-lg font-heading font-bold">{companyInfo.name}</h3>
+                <p className="text-xs text-primary-foreground/70">Mascaramento & Pintura</p>
+              </div>
+            </div>
+            <p className="text-primary-foreground/80 text-sm mb-4">
+              {companyInfo.description}
+            </p>
+            <div className="flex gap-3">
+              <a
+                href={companyInfo.socialMedia.instagram}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="p-2 bg-primary-foreground/10 rounded-full hover:bg-accent hover:text-accent-foreground transition-colors"
+                aria-label="Instagram"
+              >
+                <Instagram className="h-5 w-5" />
+              </a>
+              <a
+                href={companyInfo.socialMedia.facebook}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="p-2 bg-primary-foreground/10 rounded-full hover:bg-accent hover:text-accent-foreground transition-colors"
+                aria-label="Facebook"
+              >
+                <Facebook className="h-5 w-5" />
+              </a>
+              <a
+                href={companyInfo.socialMedia.youtube}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="p-2 bg-primary-foreground/10 rounded-full hover:bg-accent hover:text-accent-foreground transition-colors"
+                aria-label="YouTube"
+              >
+                <Youtube className="h-5 w-5" />
+              </a>
+            </div>
+          </div>
+
+          {/* Products */}
+          <div>
+            <h4 className="text-lg font-heading font-bold mb-4">Produtos</h4>
+            <ul className="space-y-2">
+              {categories.slice(0, 6).map((category) => (
+                <li key={category.id}>
+                  <Link
+                    to={`/produtos/${category.slug}`}
+                    className="text-primary-foreground/80 hover:text-accent transition-colors text-sm"
+                  >
+                    {category.name}
+                  </Link>
+                </li>
+              ))}
+              <li>
+                <Link
+                  to="/produtos/mascaramento-automotivo"
+                  className="text-accent font-medium text-sm hover:underline"
+                >
+                  Ver todos →
+                </Link>
+              </li>
+            </ul>
+          </div>
+
+          {/* Quick Links */}
+          <div>
+            <h4 className="text-lg font-heading font-bold mb-4">Links Rápidos</h4>
+            <ul className="space-y-2">
+              <li>
+                <Link
+                  to="/"
+                  className="text-primary-foreground/80 hover:text-accent transition-colors text-sm"
+                >
+                  Início
+                </Link>
+              </li>
+              <li>
+                <Link
+                  to="/quem-somos"
+                  className="text-primary-foreground/80 hover:text-accent transition-colors text-sm"
+                >
+                  Quem Somos
+                </Link>
+              </li>
+              <li>
+                <Link
+                  to="/catalogos"
+                  className="text-primary-foreground/80 hover:text-accent transition-colors text-sm"
+                >
+                  Catálogos
+                </Link>
+              </li>
+              <li>
+                <Link
+                  to="/contato"
+                  className="text-primary-foreground/80 hover:text-accent transition-colors text-sm"
+                >
+                  Contato
+                </Link>
+              </li>
+            </ul>
+          </div>
+
+          {/* Contact Info */}
+          <div>
+            <h4 className="text-lg font-heading font-bold mb-4">Contato</h4>
+            <ul className="space-y-3">
+              <li className="flex items-start gap-3">
+                <MapPin className="h-5 w-5 text-accent shrink-0 mt-0.5" />
+                <span className="text-sm text-primary-foreground/80">
+                  {companyInfo.address.street}, {companyInfo.address.neighborhood}
+                  <br />
+                  {companyInfo.address.city} - {companyInfo.address.state}
+                  <br />
+                  CEP: {companyInfo.address.zip}
+                </span>
+              </li>
+              <li className="flex items-center gap-3">
+                <Phone className="h-5 w-5 text-accent shrink-0" />
+                <a
+                  href={`tel:${companyInfo.phone}`}
+                  className="text-sm text-primary-foreground/80 hover:text-accent transition-colors"
+                >
+                  {companyInfo.phone}
+                </a>
+              </li>
+              <li className="flex items-center gap-3">
+                <Mail className="h-5 w-5 text-accent shrink-0" />
+                <a
+                  href={`mailto:${companyInfo.email}`}
+                  className="text-sm text-primary-foreground/80 hover:text-accent transition-colors"
+                >
+                  {companyInfo.email}
+                </a>
+              </li>
+              <li className="flex items-start gap-3">
+                <Clock className="h-5 w-5 text-accent shrink-0 mt-0.5" />
+                <div className="text-sm text-primary-foreground/80">
+                  <p>Seg-Sex: {companyInfo.workingHours.weekdays}</p>
+                  <p>Sábado: {companyInfo.workingHours.saturday}</p>
+                  <p>Domingo: {companyInfo.workingHours.sunday}</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      {/* Bottom Footer */}
+      <div className="border-t border-primary-foreground/10">
+        <div className="container-custom py-4">
+          <div className="flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-primary-foreground/60">
+            <p>© {new Date().getFullYear()} {companyInfo.name}. Todos os direitos reservados.</p>
+            <p>Desenvolvido com ❤️ para profissionais de pintura</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+  );
+};
+
+export default Footer;
