@@ -1,0 +1,332 @@
+export interface Product {
+  id: string;
+  name: string;
+  description: string;
+  image: string;
+  category: string;
+  specifications?: string[];
+}
+
+export interface Category {
+  id: string;
+  name: string;
+  slug: string;
+  description: string;
+  image: string;
+  icon: string;
+}
+
+export const categories: Category[] = [
+  {
+    id: "1",
+    name: "Mascaramento Automotivo",
+    slug: "mascaramento-automotivo",
+    description: "Fitas, papéis e acessórios para mascaramento profissional",
+    image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop",
+    icon: "Tape",
+  },
+  {
+    id: "2",
+    name: "Abrasivos",
+    slug: "abrasivos",
+    description: "Lixas, discos e materiais abrasivos de alta qualidade",
+    image: "https://images.unsplash.com/photo-1504222490345-c075b6008014?w=400&h=300&fit=crop",
+    icon: "CircleDot",
+  },
+  {
+    id: "3",
+    name: "Boinas",
+    slug: "boinas",
+    description: "Boinas para polimento e acabamento automotivo",
+    image: "https://images.unsplash.com/photo-1489824904134-891ab64532f1?w=400&h=300&fit=crop",
+    icon: "Circle",
+  },
+  {
+    id: "4",
+    name: "Coadores e Pistolas",
+    slug: "coadores-pistolas",
+    description: "Equipamentos para aplicação de tintas e vernizes",
+    image: "https://images.unsplash.com/photo-1562259949-e8e7689d7828?w=400&h=300&fit=crop",
+    icon: "Pipette",
+  },
+  {
+    id: "5",
+    name: "Diversos",
+    slug: "diversos",
+    description: "Produtos complementares para pintura automotiva",
+    image: "https://images.unsplash.com/photo-1530124566582-a618bc2615dc?w=400&h=300&fit=crop",
+    icon: "Package",
+  },
+  {
+    id: "6",
+    name: "Filtros para Cabine de Pintura",
+    slug: "filtros-cabine",
+    description: "Filtros de alta eficiência para cabines de pintura",
+    image: "https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400&h=300&fit=crop",
+    icon: "Filter",
+  },
+  {
+    id: "7",
+    name: "Plástico Filme e Capas",
+    slug: "plastico-filme-capas",
+    description: "Proteção completa para mascaramento de veículos",
+    image: "https://images.unsplash.com/photo-1558618047-3c8c76ca3f0c?w=400&h=300&fit=crop",
+    icon: "Layers",
+  },
+  {
+    id: "8",
+    name: "Polidores",
+    slug: "polidores",
+    description: "Compostos e polidores para acabamento perfeito",
+    image: "https://images.unsplash.com/photo-1600880292089-90a7e086ee0c?w=400&h=300&fit=crop",
+    icon: "Sparkles",
+  },
+];
+
+export const products: Product[] = [
+  // Mascaramento Automotivo
+  {
+    id: "m1",
+    name: "Fita Crepe Premium 18mm",
+    description: "Fita crepe de alta aderência para mascaramento automotivo. Resistente a altas temperaturas.",
+    image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop",
+    category: "mascaramento-automotivo",
+    specifications: ["Largura: 18mm", "Comprimento: 50m", "Resistência: 80°C"],
+  },
+  {
+    id: "m2",
+    name: "Fita Crepe Premium 24mm",
+    description: "Fita crepe de alta aderência para mascaramento automotivo. Resistente a altas temperaturas.",
+    image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop",
+    category: "mascaramento-automotivo",
+    specifications: ["Largura: 24mm", "Comprimento: 50m", "Resistência: 80°C"],
+  },
+  {
+    id: "m3",
+    name: "Fita Crepe Premium 48mm",
+    description: "Fita crepe de alta aderência para mascaramento automotivo. Resistente a altas temperaturas.",
+    image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop",
+    category: "mascaramento-automotivo",
+    specifications: ["Largura: 48mm", "Comprimento: 50m", "Resistência: 80°C"],
+  },
+  {
+    id: "m4",
+    name: "Papel de Mascaramento 45cm",
+    description: "Papel kraft para mascaramento automotivo de alta gramatura.",
+    image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop",
+    category: "mascaramento-automotivo",
+    specifications: ["Largura: 45cm", "Comprimento: 200m", "Gramatura: 40g/m²"],
+  },
+  {
+    id: "m5",
+    name: "Papel de Mascaramento 60cm",
+    description: "Papel kraft para mascaramento automotivo de alta gramatura.",
+    image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop",
+    category: "mascaramento-automotivo",
+    specifications: ["Largura: 60cm", "Comprimento: 200m", "Gramatura: 40g/m²"],
+  },
+  {
+    id: "m6",
+    name: "Fita Verde Alta Temperatura",
+    description: "Fita especial para alta temperatura em cabine de pintura.",
+    image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop",
+    category: "mascaramento-automotivo",
+    specifications: ["Largura: 18mm", "Comprimento: 55m", "Resistência: 120°C"],
+  },
+  
+  // Abrasivos
+  {
+    id: "a1",
+    name: "Lixa a Seco P320",
+    description: "Lixa de alta performance para lixamento a seco.",
+    image: "https://images.unsplash.com/photo-1504222490345-c075b6008014?w=400&h=300&fit=crop",
+    category: "abrasivos",
+    specifications: ["Granulação: P320", "Dimensões: 225x75mm", "Tipo: A seco"],
+  },
+  {
+    id: "a2",
+    name: "Lixa a Seco P400",
+    description: "Lixa de alta performance para lixamento a seco.",
+    image: "https://images.unsplash.com/photo-1504222490345-c075b6008014?w=400&h=300&fit=crop",
+    category: "abrasivos",
+    specifications: ["Granulação: P400", "Dimensões: 225x75mm", "Tipo: A seco"],
+  },
+  {
+    id: "a3",
+    name: "Lixa D'água P600",
+    description: "Lixa para lixamento à água com acabamento fino.",
+    image: "https://images.unsplash.com/photo-1504222490345-c075b6008014?w=400&h=300&fit=crop",
+    category: "abrasivos",
+    specifications: ["Granulação: P600", "Dimensões: 230x280mm", "Tipo: À água"],
+  },
+  {
+    id: "a4",
+    name: "Disco Abrasivo P80",
+    description: "Disco abrasivo para lixadeira orbital.",
+    image: "https://images.unsplash.com/photo-1504222490345-c075b6008014?w=400&h=300&fit=crop",
+    category: "abrasivos",
+    specifications: ["Granulação: P80", "Diâmetro: 150mm", "Fixação: Velcro"],
+  },
+  
+  // Boinas
+  {
+    id: "b1",
+    name: "Boina de Lã Natural 8\"",
+    description: "Boina de lã natural para polimento agressivo.",
+    image: "https://images.unsplash.com/photo-1489824904134-891ab64532f1?w=400&h=300&fit=crop",
+    category: "boinas",
+    specifications: ["Diâmetro: 8 polegadas", "Material: Lã natural", "Uso: Corte"],
+  },
+  {
+    id: "b2",
+    name: "Boina de Espuma Amarela 6\"",
+    description: "Boina de espuma para polimento intermediário.",
+    image: "https://images.unsplash.com/photo-1489824904134-891ab64532f1?w=400&h=300&fit=crop",
+    category: "boinas",
+    specifications: ["Diâmetro: 6 polegadas", "Material: Espuma", "Uso: Refino"],
+  },
+  {
+    id: "b3",
+    name: "Boina de Espuma Preta 6\"",
+    description: "Boina de espuma para lustro final.",
+    image: "https://images.unsplash.com/photo-1489824904134-891ab64532f1?w=400&h=300&fit=crop",
+    category: "boinas",
+    specifications: ["Diâmetro: 6 polegadas", "Material: Espuma", "Uso: Lustro"],
+  },
+  
+  // Coadores e Pistolas
+  {
+    id: "c1",
+    name: "Coador de Tinta 190 Mesh",
+    description: "Coador descartável para filtragem de tintas e vernizes.",
+    image: "https://images.unsplash.com/photo-1562259949-e8e7689d7828?w=400&h=300&fit=crop",
+    category: "coadores-pistolas",
+    specifications: ["Malha: 190 mesh", "Pacote: 100 unidades", "Material: Nylon"],
+  },
+  {
+    id: "c2",
+    name: "Pistola de Pintura HVLP 1.3",
+    description: "Pistola profissional HVLP para aplicação de base e verniz.",
+    image: "https://images.unsplash.com/photo-1562259949-e8e7689d7828?w=400&h=300&fit=crop",
+    category: "coadores-pistolas",
+    specifications: ["Bico: 1.3mm", "Tipo: HVLP", "Capacidade: 600ml"],
+  },
+  
+  // Diversos
+  {
+    id: "d1",
+    name: "Pano de Tack",
+    description: "Pano anti-estático para limpeza antes da pintura.",
+    image: "https://images.unsplash.com/photo-1530124566582-a618bc2615dc?w=400&h=300&fit=crop",
+    category: "diversos",
+    specifications: ["Dimensões: 45x45cm", "Pacote: 10 unidades", "Uso: Limpeza"],
+  },
+  {
+    id: "d2",
+    name: "Espátula Plástica Kit",
+    description: "Kit com espátulas plásticas de diversos tamanhos.",
+    image: "https://images.unsplash.com/photo-1530124566582-a618bc2615dc?w=400&h=300&fit=crop",
+    category: "diversos",
+    specifications: ["Quantidade: 4 peças", "Material: Plástico", "Tamanhos: Variados"],
+  },
+  
+  // Filtros para Cabine
+  {
+    id: "f1",
+    name: "Filtro de Teto para Cabine",
+    description: "Filtro de alta eficiência para teto de cabine de pintura.",
+    image: "https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400&h=300&fit=crop",
+    category: "filtros-cabine",
+    specifications: ["Dimensões: 2x20m", "Eficiência: 99%", "Classe: F5"],
+  },
+  {
+    id: "f2",
+    name: "Filtro de Piso para Cabine",
+    description: "Filtro para piso de cabine de pintura.",
+    image: "https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400&h=300&fit=crop",
+    category: "filtros-cabine",
+    specifications: ["Dimensões: 1x20m", "Material: Fibra de vidro", "Uso: Exaustão"],
+  },
+  
+  // Plástico Filme e Capas
+  {
+    id: "p1",
+    name: "Plástico Filme para Mascaramento",
+    description: "Filme plástico antiestático para proteção de veículos.",
+    image: "https://images.unsplash.com/photo-1558618047-3c8c76ca3f0c?w=400&h=300&fit=crop",
+    category: "plastico-filme-capas",
+    specifications: ["Largura: 4m", "Comprimento: 150m", "Espessura: 7 micras"],
+  },
+  {
+    id: "p2",
+    name: "Capa para Carro Completo",
+    description: "Capa de proteção completa para veículos.",
+    image: "https://images.unsplash.com/photo-1558618047-3c8c76ca3f0c?w=400&h=300&fit=crop",
+    category: "plastico-filme-capas",
+    specifications: ["Tamanho: Universal", "Material: TNT", "Reutilizável: Sim"],
+  },
+  
+  // Polidores
+  {
+    id: "po1",
+    name: "Polidor de Corte",
+    description: "Composto polidor para remoção de riscos profundos.",
+    image: "https://images.unsplash.com/photo-1600880292089-90a7e086ee0c?w=400&h=300&fit=crop",
+    category: "polidores",
+    specifications: ["Volume: 500ml", "Abrasividade: Alta", "Uso: Profissional"],
+  },
+  {
+    id: "po2",
+    name: "Polidor de Refino",
+    description: "Composto polidor para acabamento intermediário.",
+    image: "https://images.unsplash.com/photo-1600880292089-90a7e086ee0c?w=400&h=300&fit=crop",
+    category: "polidores",
+    specifications: ["Volume: 500ml", "Abrasividade: Média", "Uso: Profissional"],
+  },
+  {
+    id: "po3",
+    name: "Lustrador Final",
+    description: "Composto para brilho final e proteção.",
+    image: "https://images.unsplash.com/photo-1600880292089-90a7e086ee0c?w=400&h=300&fit=crop",
+    category: "polidores",
+    specifications: ["Volume: 500ml", "Abrasividade: Baixa", "Uso: Acabamento"],
+  },
+];
+
+export const getProductsByCategory = (categorySlug: string): Product[] => {
+  return products.filter((product) => product.category === categorySlug);
+};
+
+export const getProductById = (id: string): Product | undefined => {
+  return products.find((product) => product.id === id);
+};
+
+export const getCategoryBySlug = (slug: string): Category | undefined => {
+  return categories.find((category) => category.slug === slug);
+};
+
+export const companyInfo = {
+  name: "MasterPaint",
+  slogan: "Excelência em Mascaramento e Pintura Automotiva",
+  description: "Há mais de 15 anos fornecendo os melhores produtos para profissionais de pintura automotiva.",
+  phone: "(11) 99999-9999",
+  whatsapp: "5511999999999",
+  email: "contato@masterpaint.com.br",
+  address: {
+    street: "Rua dos Pintores, 123",
+    neighborhood: "Centro",
+    city: "São Paulo",
+    state: "SP",
+    zip: "01234-567",
+  },
+  socialMedia: {
+    instagram: "https://instagram.com/masterpaint",
+    facebook: "https://facebook.com/masterpaint",
+    youtube: "https://youtube.com/masterpaint",
+  },
+  workingHours: {
+    weekdays: "08:00 - 18:00",
+    saturday: "08:00 - 12:00",
+    sunday: "Fechado",
+  },
+};
