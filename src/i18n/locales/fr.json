@@ -1,0 +1,118 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "about": "À Propos",
+    "products": "Produits",
+    "catalogs": "Catalogues",
+    "contact": "Contact",
+    "requestQuote": "Demander un Devis"
+  },
+  "hero": {
+    "badge": "Qualité et Tradition",
+    "title": "Excellence en Masquage et Peinture Automobile",
+    "subtitle": "Depuis plus de 15 ans, nous fournissons les meilleurs produits aux professionnels de la peinture automobile.",
+    "cta": "Découvrez Nos Produits",
+    "contact": "Contactez-Nous"
+  },
+  "categories": {
+    "title": "Nos Catégories",
+    "subtitle": "Trouvez les meilleurs produits pour chaque étape de votre travail",
+    "viewProducts": "Voir les Produits",
+    "mascaramento": "Masquage Automobile",
+    "abrasivos": "Abrasifs",
+    "boinas": "Tampons de Polissage",
+    "coadores": "Filtres et Pistolets",
+    "diversos": "Divers",
+    "filtros": "Filtres pour Cabine de Peinture",
+    "plastico": "Film Plastique et Housses",
+    "polidores": "Produits de Polissage"
+  },
+  "about": {
+    "badge": "À Propos",
+    "title": "Qui Sommes-Nous",
+    "subtitle": "Découvrez notre histoire et notre engagement envers la qualité",
+    "description": "Nous sommes une entreprise spécialisée dans la fourniture de matériaux de haute qualité pour la peinture automobile. Notre mission est de fournir aux professionnels les meilleurs outils et fournitures pour obtenir des résultats exceptionnels.",
+    "learnMore": "En Savoir Plus",
+    "history": "Notre Histoire",
+    "historyText": "Fondée il y a plus de 15 ans, MasterPaint est née d'une passion pour l'excellence en peinture automobile.",
+    "mission": "Mission",
+    "missionText": "Fournir des produits de haute qualité qui permettent aux professionnels d'obtenir des résultats exceptionnels.",
+    "vision": "Vision",
+    "visionText": "Être une référence nationale en matière de produits de masquage et de peinture automobile.",
+    "values": "Valeurs",
+    "valuesText": "Qualité, engagement, innovation et respect du client.",
+    "differentials": "Nos Atouts",
+    "differential1": "Produits de Haute Qualité",
+    "differential2": "Service Personnalisé",
+    "differential3": "Livraison Rapide",
+    "differential4": "Prix Compétitifs"
+  },
+  "products": {
+    "title": "Produits en Vedette",
+    "subtitle": "Découvrez quelques-uns de nos principaux produits",
+    "viewAll": "Voir Tous les Produits",
+    "details": "Voir les Détails",
+    "specifications": "Spécifications",
+    "relatedProducts": "Produits Connexes",
+    "contactWhatsapp": "Contact via WhatsApp",
+    "contactPhone": "Appeler Maintenant",
+    "backToCategory": "Retour à la Catégorie",
+    "allCategories": "Toutes les Catégories"
+  },
+  "contact": {
+    "badge": "Contact",
+    "title": "Contactez-Nous",
+    "subtitle": "Contactez-nous pour demander des devis, poser des questions ou découvrir nos produits.",
+    "info": "Coordonnées",
+    "address": "Adresse",
+    "phone": "Téléphone / WhatsApp",
+    "email": "E-mail",
+    "hours": "Heures d'Ouverture",
+    "weekdays": "Lun-Ven",
+    "saturday": "Samedi",
+    "sunday": "Dimanche",
+    "closed": "Fermé",
+    "form": {
+      "title": "Envoyez Votre Message",
+      "name": "Nom",
+      "namePlaceholder": "Votre nom complet",
+      "email": "E-mail",
+      "emailPlaceholder": "votre@email.com",
+      "phone": "Téléphone",
+      "phonePlaceholder": "(00) 00000-0000",
+      "cnpj": "Numéro Fiscal (optionnel)",
+      "cnpjPlaceholder": "00.000.000/0000-00",
+      "message": "Message",
+      "messagePlaceholder": "Décrivez les produits ou services dont vous avez besoin...",
+      "submit": "Envoyer le Message",
+      "sending": "Envoi...",
+      "success": "Message envoyé !",
+      "successDescription": "Nous vous contacterons bientôt.",
+      "error": "Erreur d'envoi",
+      "errorDescription": "Veuillez réessayer ou nous contacter par téléphone."
+    },
+    "location": "Notre Emplacement",
+    "locationSubtitle": "Venez nous rendre visite !"
+  },
+  "catalogs": {
+    "badge": "Catalogues",
+    "title": "Nos Catalogues",
+    "subtitle": "Téléchargez nos catalogues complets en PDF",
+    "download": "Télécharger le Catalogue",
+    "pages": "pages"
+  },
+  "footer": {
+    "description": "Depuis plus de 15 ans, nous fournissons les meilleurs produits aux professionnels de la peinture automobile.",
+    "categories": "Catégories",
+    "quickLinks": "Liens Rapides",
+    "contactUs": "Contactez-Nous",
+    "rights": "Tous droits réservés."
+  },
+  "common": {
+    "required": "Obligatoire",
+    "optional": "Optionnel",
+    "loading": "Chargement...",
+    "seeMore": "Voir Plus",
+    "back": "Retour"
+  }
+}

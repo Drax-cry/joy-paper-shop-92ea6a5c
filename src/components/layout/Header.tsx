@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { Menu, X, ChevronDown, Phone } from "lucide-react";
+import { useTranslation } from "react-i18next";
 import { Button } from "@/components/ui/button";
 import {
   DropdownMenu,
@@ -9,18 +10,20 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 import { categories, companyInfo } from "@/data/products";
+import LanguageSwitcher from "@/components/LanguageSwitcher";
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const location = useLocation();
+  const { t } = useTranslation();
 
   const isActive = (path: string) => location.pathname === path;
 
   const navLinks = [
-    { name: "Início", path: "/" },
-    { name: "Quem Somos", path: "/quem-somos" },
-    { name: "Catálogos", path: "/catalogos" },
-    { name: "Contato", path: "/contato" },
+    { name: t("nav.home"), path: "/" },
+    { name: t("nav.about"), path: "/quem-somos" },
+    { name: t("nav.catalogs"), path: "/catalogos" },
+    { name: t("nav.contact"), path: "/contato" },
   ];
 
   return (
@@ -38,8 +41,9 @@ const Header = () => {
                 {companyInfo.phone}
               </a>
             </div>
-            <div className="hidden md:flex items-center gap-4">
-              <span>{companyInfo.workingHours.weekdays}</span>
+            <div className="flex items-center gap-4">
+              <span className="hidden md:inline">{companyInfo.workingHours.weekdays}</span>
+              <LanguageSwitcher />
             </div>
           </div>
         </div>
@@ -81,7 +85,7 @@ const Header = () => {
             <DropdownMenu>
               <DropdownMenuTrigger asChild>
                 <button className="flex items-center gap-1 px-4 py-2 rounded-md font-medium text-primary-foreground hover:bg-primary-foreground/10 transition-colors">
-                  Produtos
+                  {t("nav.products")}
                   <ChevronDown className="h-4 w-4" />
                 </button>
               </DropdownMenuTrigger>
@@ -122,7 +126,7 @@ const Header = () => {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                Solicitar Orçamento
+                {t("nav.requestQuote")}
               </a>
             </Button>
           </div>
@@ -160,7 +164,7 @@ const Header = () => {
             {/* Mobile Products */}
             <div className="border-t border-primary-foreground/10 pt-2 mt-2">
               <span className="px-4 py-2 text-primary-foreground/70 text-sm font-medium">
-                Produtos
+                {t("nav.products")}
               </span>
               {categories.map((category) => (
                 <Link
@@ -180,7 +184,7 @@ const Header = () => {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                Solicitar Orçamento
+                {t("nav.requestQuote")}
               </a>
             </Button>
           </nav>

@@ -1,4 +1,5 @@
 import { Download, FileText } from "lucide-react";
+import { useTranslation } from "react-i18next";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import Layout from "@/components/layout/Layout";
@@ -55,6 +56,8 @@ const catalogs = [
 ];
 
 const Catalogos = () => {
+  const { t } = useTranslation();
+
   return (
     <Layout>
       {/* Hero Section */}
@@ -63,13 +66,13 @@ const Catalogos = () => {
         <div className="container-custom relative">
           <div className="max-w-3xl animate-fade-in">
             <span className="inline-block px-4 py-1 bg-accent text-accent-foreground text-sm font-semibold rounded-full mb-6">
-              Downloads
+              {t("catalogs.badge")}
             </span>
             <h1 className="text-4xl md:text-5xl font-heading font-bold text-primary-foreground mb-6">
-              Catálogos
+              {t("catalogs.title")}
             </h1>
             <p className="text-lg text-primary-foreground/80">
-              Baixe nossos catálogos em PDF e conheça toda a nossa linha de produtos.
+              {t("catalogs.subtitle")}
             </p>
           </div>
         </div>
@@ -96,7 +99,7 @@ const Catalogos = () => {
                     <div>
                       <h3 className="font-heading font-bold text-lg">{catalog.name}</h3>
                       <p className="text-sm text-muted-foreground mt-1">
-                        {catalog.pages} páginas • {catalog.size}
+                        {catalog.pages} {t("catalogs.pages")} • {catalog.size}
                       </p>
                     </div>
                   </div>
@@ -106,7 +109,7 @@ const Catalogos = () => {
                   <Button className="w-full btn-accent" asChild>
                     <a href="#" download>
                       <Download className="mr-2 h-4 w-4" />
-                      Baixar PDF
+                      {t("catalogs.download")}
                     </a>
                   </Button>
                 </CardContent>
@@ -122,14 +125,13 @@ const Catalogos = () => {
           <Card className="max-w-3xl mx-auto">
             <CardContent className="p-8 text-center">
               <h2 className="text-2xl font-heading font-bold mb-4">
-                Precisa de um catálogo impresso?
+                {t("catalogs.title")}
               </h2>
               <p className="text-muted-foreground mb-6">
-                Entre em contato conosco e solicite uma versão impressa dos nossos catálogos. 
-                Enviamos para todo o Brasil.
+                {t("catalogs.subtitle")}
               </p>
               <Button asChild>
-                <a href="/contato">Solicitar Catálogo Impresso</a>
+                <a href="/contato">{t("nav.contact")}</a>
               </Button>
             </CardContent>
           </Card>
