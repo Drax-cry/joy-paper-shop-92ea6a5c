@@ -32,7 +32,7 @@ const Contato = () => {
     setIsSubmitting(true);
 
     try {
-      const response = await fetch("https://formspree.io/f/xpwzgvkd", {
+      const response = await fetch("https://formspree.io/f/xykkyeak", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
