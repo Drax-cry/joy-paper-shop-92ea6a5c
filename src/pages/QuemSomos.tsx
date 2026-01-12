@@ -1,24 +1,27 @@
 import { Target, Eye, Heart, Award, Users, TrendingUp } from "lucide-react";
+import { useTranslation } from "react-i18next";
 import { Card, CardContent } from "@/components/ui/card";
 import Layout from "@/components/layout/Layout";
 import { companyInfo } from "@/data/products";
 
 const QuemSomos = () => {
+  const { t } = useTranslation();
+
   const values = [
     {
       icon: Award,
-      title: "Qualidade",
-      description: "Trabalhamos apenas com produtos de primeira linha, garantindo a satisfação dos nossos clientes.",
+      title: t("about.differential1"),
+      description: t("about.missionText"),
     },
     {
       icon: Users,
-      title: "Atendimento",
-      description: "Nossa equipe é treinada para oferecer o melhor suporte técnico e comercial.",
+      title: t("about.differential2"),
+      description: t("about.valuesText"),
     },
     {
       icon: TrendingUp,
-      title: "Inovação",
-      description: "Estamos sempre em busca das melhores novidades do mercado de pintura automotiva.",
+      title: t("about.differential3"),
+      description: t("about.visionText"),
     },
   ];
 
@@ -30,13 +33,13 @@ const QuemSomos = () => {
         <div className="container-custom relative">
           <div className="max-w-3xl animate-fade-in">
             <span className="inline-block px-4 py-1 bg-accent text-accent-foreground text-sm font-semibold rounded-full mb-6">
-              Quem Somos
+              {t("about.badge")}
             </span>
             <h1 className="text-4xl md:text-5xl font-heading font-bold text-primary-foreground mb-6">
-              Nossa História
+              {t("about.history")}
             </h1>
             <p className="text-lg text-primary-foreground/80">
-              Conheça a trajetória da {companyInfo.name} e nossa dedicação ao mercado de pintura automotiva.
+              {t("about.subtitle")}
             </p>
           </div>
         </div>
@@ -48,27 +51,10 @@ const QuemSomos = () => {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div className="order-2 lg:order-1">
               <h2 className="text-3xl md:text-4xl font-heading font-bold text-foreground mb-6">
-                Mais de 15 Anos de{" "}
-                <span className="text-accent">Excelência</span>
+                {t("about.historyText")}
               </h2>
               <div className="space-y-4 text-muted-foreground">
-                <p>
-                  A {companyInfo.name} nasceu em 2008 da visão de empreendedores apaixonados 
-                  pelo universo automotivo. Identificamos a necessidade do mercado por 
-                  produtos de qualidade e atendimento especializado para profissionais 
-                  de pintura e funilaria.
-                </p>
-                <p>
-                  Ao longo dos anos, construímos parcerias sólidas com as melhores marcas 
-                  do segmento, ampliamos nosso portfólio e investimos constantemente na 
-                  capacitação da nossa equipe para oferecer não apenas produtos, mas 
-                  soluções completas para nossos clientes.
-                </p>
-                <p>
-                  Hoje, somos referência na região, atendendo oficinas, funilarias e 
-                  centros automotivos com a mesma dedicação e compromisso do primeiro dia. 
-                  Nossa missão é ser o parceiro de confiança do profissional de pintura.
-                </p>
+                <p>{t("about.description")}</p>
               </div>
             </div>
             <div className="order-1 lg:order-2">
@@ -93,12 +79,8 @@ const QuemSomos = () => {
                 <div className="w-16 h-16 bg-accent/20 rounded-full flex items-center justify-center mx-auto mb-6">
                   <Target className="h-8 w-8 text-accent" />
                 </div>
-                <h3 className="text-xl font-heading font-bold mb-4">Missão</h3>
-                <p className="text-muted-foreground">
-                  Fornecer produtos de alta qualidade para profissionais de pintura 
-                  automotiva, contribuindo para o sucesso dos nossos clientes através 
-                  de um atendimento diferenciado.
-                </p>
+                <h3 className="text-xl font-heading font-bold mb-4">{t("about.mission")}</h3>
+                <p className="text-muted-foreground">{t("about.missionText")}</p>
               </CardContent>
             </Card>
 
@@ -107,12 +89,8 @@ const QuemSomos = () => {
                 <div className="w-16 h-16 bg-accent/20 rounded-full flex items-center justify-center mx-auto mb-6">
                   <Eye className="h-8 w-8 text-accent" />
                 </div>
-                <h3 className="text-xl font-heading font-bold mb-4">Visão</h3>
-                <p className="text-muted-foreground">
-                  Ser a empresa referência em produtos para mascaramento e pintura 
-                  automotiva, reconhecida pela qualidade, inovação e excelência 
-                  no atendimento.
-                </p>
+                <h3 className="text-xl font-heading font-bold mb-4">{t("about.vision")}</h3>
+                <p className="text-muted-foreground">{t("about.visionText")}</p>
               </CardContent>
             </Card>
 
@@ -121,12 +99,8 @@ const QuemSomos = () => {
                 <div className="w-16 h-16 bg-accent/20 rounded-full flex items-center justify-center mx-auto mb-6">
                   <Heart className="h-8 w-8 text-accent" />
                 </div>
-                <h3 className="text-xl font-heading font-bold mb-4">Valores</h3>
-                <p className="text-muted-foreground">
-                  Ética, transparência, compromisso com a qualidade, respeito 
-                  aos clientes e colaboradores, e busca constante pela melhoria 
-                  contínua.
-                </p>
+                <h3 className="text-xl font-heading font-bold mb-4">{t("about.values")}</h3>
+                <p className="text-muted-foreground">{t("about.valuesText")}</p>
               </CardContent>
             </Card>
           </div>
@@ -138,11 +112,8 @@ const QuemSomos = () => {
         <div className="container-custom">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-heading font-bold text-foreground mb-4">
-              Nossos Diferenciais
+              {t("about.differentials")}
             </h2>
-            <p className="text-muted-foreground max-w-2xl mx-auto">
-              O que nos torna a escolha certa para o seu negócio
-            </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -165,19 +136,19 @@ const QuemSomos = () => {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
             <div>
               <p className="text-4xl md:text-5xl font-heading font-bold text-accent mb-2">15+</p>
-              <p className="text-primary-foreground/80">Anos de experiência</p>
+              <p className="text-primary-foreground/80">{t("about.historyText").split(",")[0]}</p>
             </div>
             <div>
               <p className="text-4xl md:text-5xl font-heading font-bold text-accent mb-2">500+</p>
-              <p className="text-primary-foreground/80">Clientes atendidos</p>
+              <p className="text-primary-foreground/80">{t("about.differential2")}</p>
             </div>
             <div>
               <p className="text-4xl md:text-5xl font-heading font-bold text-accent mb-2">1000+</p>
-              <p className="text-primary-foreground/80">Produtos em estoque</p>
+              <p className="text-primary-foreground/80">{t("nav.products")}</p>
             </div>
             <div>
               <p className="text-4xl md:text-5xl font-heading font-bold text-accent mb-2">98%</p>
-              <p className="text-primary-foreground/80">Clientes satisfeitos</p>
+              <p className="text-primary-foreground/80">{t("about.differential1")}</p>
             </div>
           </div>
         </div>

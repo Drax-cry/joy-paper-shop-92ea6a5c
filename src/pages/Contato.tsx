@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Phone, Mail, MapPin, Clock, Send } from "lucide-react";
+import { useTranslation } from "react-i18next";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -10,6 +11,7 @@ import Layout from "@/components/layout/Layout";
 import { companyInfo } from "@/data/products";
 
 const Contato = () => {
+  const { t } = useTranslation();
   const { toast } = useToast();
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [formData, setFormData] = useState({
@@ -50,8 +52,8 @@ const Contato = () => {
 
       if (response.ok) {
         toast({
-          title: "Mensagem enviada!",
-          description: "Entraremos em contato em breve.",
+          title: t("contact.form.success"),
+          description: t("contact.form.successDescription"),
         });
 
         setFormData({
@@ -66,8 +68,8 @@ const Contato = () => {
       }
     } catch (error) {
       toast({
-        title: "Erro ao enviar",
-        description: "Tente novamente ou entre em contato por telefone.",
+        title: t("contact.form.error"),
+        description: t("contact.form.errorDescription"),
         variant: "destructive",
       });
     } finally {
@@ -83,13 +85,13 @@ const Contato = () => {
         <div className="container-custom relative">
           <div className="max-w-3xl animate-fade-in">
             <span className="inline-block px-4 py-1 bg-accent text-accent-foreground text-sm font-semibold rounded-full mb-6">
-              Contato
+              {t("contact.badge")}
             </span>
             <h1 className="text-4xl md:text-5xl font-heading font-bold text-primary-foreground mb-6">
-              Fale Conosco
+              {t("contact.title")}
             </h1>
             <p className="text-lg text-primary-foreground/80">
-              Entre em contato para solicitar orçamentos, tirar dúvidas ou conhecer nossos produtos.
+              {t("contact.subtitle")}
             </p>
           </div>
         </div>
@@ -101,7 +103,7 @@ const Contato = () => {
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
             {/* Contact Info */}
             <div className="lg:col-span-1">
-              <h2 className="text-2xl font-heading font-bold mb-6">Informações de Contato</h2>
+              <h2 className="text-2xl font-heading font-bold mb-6">{t("contact.info")}</h2>
               
               <div className="space-y-6">
                 <Card>
@@ -110,7 +112,7 @@ const Contato = () => {
                       <MapPin className="h-6 w-6 text-accent" />
                     </div>
                     <div>
-                      <h4 className="font-heading font-semibold mb-1">Endereço</h4>
+                      <h4 className="font-heading font-semibold mb-1">{t("contact.address")}</h4>
                       <p className="text-muted-foreground text-sm">
                         {companyInfo.address.street}, {companyInfo.address.neighborhood}
                         <br />
@@ -128,7 +130,7 @@ const Contato = () => {
                       <Phone className="h-6 w-6 text-accent" />
                     </div>
                     <div>
-                      <h4 className="font-heading font-semibold mb-1">Telefone / WhatsApp</h4>
+                      <h4 className="font-heading font-semibold mb-1">{t("contact.phone")}</h4>
                       <a
                         href={`tel:${companyInfo.phone}`}
                         className="text-muted-foreground text-sm hover:text-accent transition-colors block"
@@ -145,7 +147,7 @@ const Contato = () => {
                       <Mail className="h-6 w-6 text-accent" />
                     </div>
                     <div>
-                      <h4 className="font-heading font-semibold mb-1">E-mail</h4>
+                      <h4 className="font-heading font-semibold mb-1">{t("contact.email")}</h4>
                       <a
                         href={`mailto:${companyInfo.email}`}
                         className="text-muted-foreground text-sm hover:text-accent transition-colors block"
@@ -162,11 +164,11 @@ const Contato = () => {
                       <Clock className="h-6 w-6 text-accent" />
                     </div>
                     <div>
-                      <h4 className="font-heading font-semibold mb-1">Horário de Funcionamento</h4>
+                      <h4 className="font-heading font-semibold mb-1">{t("contact.hours")}</h4>
                       <div className="text-muted-foreground text-sm">
-                        <p>Seg-Sex: {companyInfo.workingHours.weekdays}</p>
-                        <p>Sábado: {companyInfo.workingHours.saturday}</p>
-                        <p>Domingo: {companyInfo.workingHours.sunday}</p>
+                        <p>{t("contact.weekdays")}: {companyInfo.workingHours.weekdays}</p>
+                        <p>{t("contact.saturday")}: {companyInfo.workingHours.saturday}</p>
+                        <p>{t("contact.sunday")}: {companyInfo.workingHours.sunday}</p>
                       </div>
                     </div>
                   </CardContent>
@@ -178,29 +180,29 @@ const Contato = () => {
             <div className="lg:col-span-2">
               <Card>
                 <CardContent className="p-8">
-                  <h2 className="text-2xl font-heading font-bold mb-6">Envie sua Mensagem</h2>
+                  <h2 className="text-2xl font-heading font-bold mb-6">{t("contact.form.title")}</h2>
                   <form onSubmit={handleSubmit} className="space-y-6">
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                       <div className="space-y-2">
-                        <Label htmlFor="name">Nome *</Label>
+                        <Label htmlFor="name">{t("contact.form.name")} *</Label>
                         <Input
                           id="name"
                           name="name"
                           value={formData.name}
                           onChange={handleChange}
-                          placeholder="Seu nome completo"
+                          placeholder={t("contact.form.namePlaceholder")}
                           required
                         />
                       </div>
                       <div className="space-y-2">
-                        <Label htmlFor="email">E-mail *</Label>
+                        <Label htmlFor="email">{t("contact.form.email")} *</Label>
                         <Input
                           id="email"
                           name="email"
                           type="email"
                           value={formData.email}
                           onChange={handleChange}
-                          placeholder="seu@email.com"
+                          placeholder={t("contact.form.emailPlaceholder")}
                           required
                         />
                       </div>
@@ -208,36 +210,36 @@ const Contato = () => {
 
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                       <div className="space-y-2">
-                        <Label htmlFor="phone">Telefone *</Label>
+                        <Label htmlFor="phone">{t("contact.form.phone")} *</Label>
                         <Input
                           id="phone"
                           name="phone"
                           value={formData.phone}
                           onChange={handleChange}
-                          placeholder="(00) 00000-0000"
+                          placeholder={t("contact.form.phonePlaceholder")}
                           required
                         />
                       </div>
                       <div className="space-y-2">
-                        <Label htmlFor="cnpj">CNPJ (opcional)</Label>
+                        <Label htmlFor="cnpj">{t("contact.form.cnpj")}</Label>
                         <Input
                           id="cnpj"
                           name="cnpj"
                           value={formData.cnpj}
                           onChange={handleChange}
-                          placeholder="00.000.000/0000-00"
+                          placeholder={t("contact.form.cnpjPlaceholder")}
                         />
                       </div>
                     </div>
 
                     <div className="space-y-2">
-                      <Label htmlFor="message">Mensagem *</Label>
+                      <Label htmlFor="message">{t("contact.form.message")} *</Label>
                       <Textarea
                         id="message"
                         name="message"
                         value={formData.message}
                         onChange={handleChange}
-                        placeholder="Descreva os produtos ou serviços que você precisa..."
+                        placeholder={t("contact.form.messagePlaceholder")}
                         rows={5}
                         required
                       />
@@ -245,10 +247,10 @@ const Contato = () => {
 
                     <Button type="submit" size="lg" className="w-full btn-accent" disabled={isSubmitting}>
                       {isSubmitting ? (
-                        "Enviando..."
+                        t("contact.form.sending")
                       ) : (
                         <>
-                          Enviar Mensagem
+                          {t("contact.form.submit")}
                           <Send className="ml-2 h-4 w-4" />
                         </>
                       )}
@@ -265,8 +267,8 @@ const Contato = () => {
       <section className="section-padding bg-secondary">
         <div className="container-custom">
           <div className="text-center mb-8">
-            <h2 className="text-2xl font-heading font-bold mb-2">Nossa Localização</h2>
-            <p className="text-muted-foreground">Venha nos visitar!</p>
+            <h2 className="text-2xl font-heading font-bold mb-2">{t("contact.location")}</h2>
+            <p className="text-muted-foreground">{t("contact.locationSubtitle")}</p>
           </div>
           <div className="aspect-video rounded-2xl overflow-hidden">
             <iframe

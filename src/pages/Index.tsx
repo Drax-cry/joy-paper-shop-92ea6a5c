@@ -1,11 +1,13 @@
 import { Link } from "react-router-dom";
 import { ArrowRight, Phone, MapPin, Download, ChevronRight } from "lucide-react";
+import { useTranslation } from "react-i18next";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import Layout from "@/components/layout/Layout";
 import { categories, products, companyInfo } from "@/data/products";
 
 const Index = () => {
+  const { t } = useTranslation();
   const featuredProducts = products.slice(0, 8);
   const mainCategories = categories.slice(0, 3);
 
@@ -25,16 +27,13 @@ const Index = () => {
         <div className="container-custom relative py-20 md:py-32">
           <div className="max-w-3xl animate-fade-in">
             <span className="inline-block px-4 py-1 bg-accent text-accent-foreground text-sm font-semibold rounded-full mb-6">
-              Qualidade Profissional
+              {t("hero.badge")}
             </span>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-heading font-bold text-primary-foreground mb-6 leading-tight">
-              Excelência em{" "}
-              <span className="text-accent">Mascaramento</span> e{" "}
-              <span className="text-accent">Pintura</span> Automotiva
+              {t("hero.title")}
             </h1>
             <p className="text-lg md:text-xl text-primary-foreground/80 mb-8 max-w-2xl">
-              Há mais de 15 anos fornecendo os melhores produtos para profissionais 
-              de pintura automotiva. Qualidade, variedade e atendimento especializado.
+              {t("hero.subtitle")}
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Button asChild size="lg" className="btn-accent text-lg px-8">
@@ -43,13 +42,13 @@ const Index = () => {
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  Solicitar Orçamento
+                  {t("nav.requestQuote")}
                   <ArrowRight className="ml-2 h-5 w-5" />
                 </a>
               </Button>
               <Button asChild size="lg" variant="outline" className="text-lg px-8 border-primary-foreground/30 text-primary-foreground hover:bg-primary-foreground/10">
                 <Link to="/catalogos">
-                  Ver Catálogos
+                  {t("nav.catalogs")}
                   <Download className="ml-2 h-5 w-5" />
                 </Link>
               </Button>
@@ -66,10 +65,10 @@ const Index = () => {
         <div className="container-custom">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-heading font-bold text-foreground mb-4">
-              Nossas Categorias
+              {t("categories.title")}
             </h2>
             <p className="text-muted-foreground max-w-2xl mx-auto">
-              Encontre tudo o que você precisa para mascaramento e pintura automotiva profissional
+              {t("categories.subtitle")}
             </p>
           </div>
 
@@ -99,7 +98,7 @@ const Index = () => {
                       {category.description}
                     </p>
                     <span className="text-accent font-semibold text-sm flex items-center gap-1 group-hover:gap-2 transition-all">
-                      Ver produtos
+                      {t("categories.viewProducts")}
                       <ChevronRight className="h-4 w-4" />
                     </span>
                   </CardContent>
@@ -132,26 +131,17 @@ const Index = () => {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div>
               <span className="inline-block px-4 py-1 bg-accent/20 text-accent-foreground text-sm font-semibold rounded-full mb-4">
-                Sobre Nós
+                {t("about.badge")}
               </span>
               <h2 className="text-3xl md:text-4xl font-heading font-bold text-foreground mb-6">
-                Tradição e Qualidade em{" "}
-                <span className="text-accent">Produtos para Pintura</span>
+                {t("about.title")}
               </h2>
               <p className="text-muted-foreground mb-6">
-                A {companyInfo.name} nasceu da paixão pelo universo automotivo e da necessidade 
-                de oferecer produtos de alta qualidade para profissionais do setor. 
-                Ao longo de mais de 15 anos, construímos uma reputação sólida baseada 
-                na excelência dos nossos produtos e no atendimento personalizado.
-              </p>
-              <p className="text-muted-foreground mb-8">
-                Trabalhamos com as melhores marcas do mercado e mantemos um estoque 
-                diversificado para atender todas as necessidades dos nossos clientes, 
-                desde pequenas oficinas até grandes centros automotivos.
+                {t("about.description")}
               </p>
               <Button asChild>
                 <Link to="/quem-somos">
-                  Conheça Nossa História
+                  {t("about.learnMore")}
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Link>
               </Button>
@@ -166,7 +156,7 @@ const Index = () => {
               </div>
               <div className="absolute -bottom-6 -left-6 bg-accent rounded-xl p-6 shadow-xl">
                 <p className="text-4xl font-heading font-bold text-accent-foreground">15+</p>
-                <p className="text-sm text-accent-foreground/80">Anos de experiência</p>
+                <p className="text-sm text-accent-foreground/80">{t("about.historyText").split(",")[0]}</p>
               </div>
             </div>
           </div>
@@ -179,17 +169,17 @@ const Index = () => {
           <div className="flex flex-col md:flex-row md:items-end justify-between mb-12">
             <div>
               <h2 className="text-3xl md:text-4xl font-heading font-bold text-foreground mb-4">
-                Produtos em Destaque
+                {t("products.title")}
               </h2>
               <p className="text-muted-foreground max-w-2xl">
-                Confira alguns dos nossos produtos mais procurados
+                {t("products.subtitle")}
               </p>
             </div>
             <Link
               to="/produtos/mascaramento-automotivo"
               className="text-accent font-semibold flex items-center gap-1 hover:gap-2 transition-all mt-4 md:mt-0"
             >
-              Ver todos os produtos
+              {t("products.viewAll")}
               <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
@@ -227,15 +217,11 @@ const Index = () => {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
             <div>
               <span className="inline-block px-4 py-1 bg-accent/20 text-accent-foreground text-sm font-semibold rounded-full mb-4">
-                Localização
+                {t("contact.location")}
               </span>
               <h2 className="text-3xl md:text-4xl font-heading font-bold text-foreground mb-6">
-                Como Chegar
+                {t("contact.locationSubtitle")}
               </h2>
-              <p className="text-muted-foreground mb-8">
-                Visite nossa loja física e conheça de perto todos os nossos produtos. 
-                Nossa equipe está pronta para atendê-lo.
-              </p>
 
               <div className="space-y-4 mb-8">
                 <div className="flex items-start gap-4">
@@ -243,7 +229,7 @@ const Index = () => {
                     <MapPin className="h-6 w-6 text-accent" />
                   </div>
                   <div>
-                    <h4 className="font-heading font-semibold mb-1">Endereço</h4>
+                    <h4 className="font-heading font-semibold mb-1">{t("contact.address")}</h4>
                     <p className="text-muted-foreground">
                       {companyInfo.address.street}, {companyInfo.address.neighborhood}
                       <br />
@@ -257,7 +243,7 @@ const Index = () => {
                     <Phone className="h-6 w-6 text-accent" />
                   </div>
                   <div>
-                    <h4 className="font-heading font-semibold mb-1">Telefone</h4>
+                    <h4 className="font-heading font-semibold mb-1">{t("contact.phone")}</h4>
                     <a
                       href={`tel:${companyInfo.phone}`}
                       className="text-muted-foreground hover:text-accent transition-colors"
@@ -302,11 +288,10 @@ const Index = () => {
       <section className="bg-primary section-padding">
         <div className="container-custom text-center">
           <h2 className="text-3xl md:text-4xl font-heading font-bold text-primary-foreground mb-4">
-            Pronto para fazer seu pedido?
+            {t("hero.cta")}
           </h2>
           <p className="text-primary-foreground/80 mb-8 max-w-2xl mx-auto">
-            Entre em contato conosco pelo WhatsApp e solicite seu orçamento. 
-            Atendimento rápido e personalizado para profissionais.
+            {t("hero.subtitle")}
           </p>
           <Button asChild size="lg" className="btn-accent text-lg px-8">
             <a
@@ -314,7 +299,7 @@ const Index = () => {
               target="_blank"
               rel="noopener noreferrer"
             >
-              Solicitar Orçamento
+              {t("nav.requestQuote")}
               <ArrowRight className="ml-2 h-5 w-5" />
             </a>
           </Button>

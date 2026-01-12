@@ -1,8 +1,11 @@
 import { Link } from "react-router-dom";
 import { Phone, Mail, MapPin, Clock, Instagram, Facebook, Youtube } from "lucide-react";
+import { useTranslation } from "react-i18next";
 import { categories, companyInfo } from "@/data/products";
 
 const Footer = () => {
+  const { t } = useTranslation();
+
   return (
     <footer className="bg-primary text-primary-foreground">
       {/* Main Footer */}
@@ -20,7 +23,7 @@ const Footer = () => {
               </div>
             </div>
             <p className="text-primary-foreground/80 text-sm mb-4">
-              {companyInfo.description}
+              {t("footer.description")}
             </p>
             <div className="flex gap-3">
               <a
@@ -55,7 +58,7 @@ const Footer = () => {
 
           {/* Products */}
           <div>
-            <h4 className="text-lg font-heading font-bold mb-4">Produtos</h4>
+            <h4 className="text-lg font-heading font-bold mb-4">{t("footer.categories")}</h4>
             <ul className="space-y-2">
               {categories.slice(0, 6).map((category) => (
                 <li key={category.id}>
@@ -72,7 +75,7 @@ const Footer = () => {
                   to="/produtos/mascaramento-automotivo"
                   className="text-accent font-medium text-sm hover:underline"
                 >
-                  Ver todos →
+                  {t("common.seeMore")} →
                 </Link>
               </li>
             </ul>
@@ -80,14 +83,14 @@ const Footer = () => {
 
           {/* Quick Links */}
           <div>
-            <h4 className="text-lg font-heading font-bold mb-4">Links Rápidos</h4>
+            <h4 className="text-lg font-heading font-bold mb-4">{t("footer.quickLinks")}</h4>
             <ul className="space-y-2">
               <li>
                 <Link
                   to="/"
                   className="text-primary-foreground/80 hover:text-accent transition-colors text-sm"
                 >
-                  Início
+                  {t("nav.home")}
                 </Link>
               </li>
               <li>
@@ -95,7 +98,7 @@ const Footer = () => {
                   to="/quem-somos"
                   className="text-primary-foreground/80 hover:text-accent transition-colors text-sm"
                 >
-                  Quem Somos
+                  {t("nav.about")}
                 </Link>
               </li>
               <li>
@@ -103,7 +106,7 @@ const Footer = () => {
                   to="/catalogos"
                   className="text-primary-foreground/80 hover:text-accent transition-colors text-sm"
                 >
-                  Catálogos
+                  {t("nav.catalogs")}
                 </Link>
               </li>
               <li>
@@ -111,7 +114,7 @@ const Footer = () => {
                   to="/contato"
                   className="text-primary-foreground/80 hover:text-accent transition-colors text-sm"
                 >
-                  Contato
+                  {t("nav.contact")}
                 </Link>
               </li>
             </ul>
@@ -119,7 +122,7 @@ const Footer = () => {
 
           {/* Contact Info */}
           <div>
-            <h4 className="text-lg font-heading font-bold mb-4">Contato</h4>
+            <h4 className="text-lg font-heading font-bold mb-4">{t("footer.contactUs")}</h4>
             <ul className="space-y-3">
               <li className="flex items-start gap-3">
                 <MapPin className="h-5 w-5 text-accent shrink-0 mt-0.5" />
@@ -152,9 +155,9 @@ const Footer = () => {
               <li className="flex items-start gap-3">
                 <Clock className="h-5 w-5 text-accent shrink-0 mt-0.5" />
                 <div className="text-sm text-primary-foreground/80">
-                  <p>Seg-Sex: {companyInfo.workingHours.weekdays}</p>
-                  <p>Sábado: {companyInfo.workingHours.saturday}</p>
-                  <p>Domingo: {companyInfo.workingHours.sunday}</p>
+                  <p>{t("contact.weekdays")}: {companyInfo.workingHours.weekdays}</p>
+                  <p>{t("contact.saturday")}: {companyInfo.workingHours.saturday}</p>
+                  <p>{t("contact.sunday")}: {companyInfo.workingHours.sunday}</p>
                 </div>
               </li>
             </ul>
@@ -166,7 +169,7 @@ const Footer = () => {
       <div className="border-t border-primary-foreground/10">
         <div className="container-custom py-4">
           <div className="flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-primary-foreground/60">
-            <p>© {new Date().getFullYear()} {companyInfo.name}. Todos os direitos reservados.</p>
+            <p>© {new Date().getFullYear()} {companyInfo.name}. {t("footer.rights")}</p>
             <p>Desenvolvido com ❤️ para profissionais de pintura</p>
           </div>
         </div>
