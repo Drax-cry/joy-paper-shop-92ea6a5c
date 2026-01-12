@@ -31,22 +31,48 @@ const Contato = () => {
     e.preventDefault();
     setIsSubmitting(true);
 
-    // Simula envio do formulário
-    await new Promise((resolve) => setTimeout(resolve, 1000));
+    try {
+      const response = await fetch("https://formspree.io/f/xpwzgvkd", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({
+          name: formData.name,
+          email: formData.email,
+          phone: formData.phone,
+          cnpj: formData.cnpj,
+          message: formData.message,
+          _replyto: formData.email,
+          _subject: `Nova mensagem de contato de ${formData.name}`,
+        }),
+      });
 
-    toast({
-      title: "Mensagem enviada!",
-      description: "Entraremos em contato em breve.",
-    });
+      if (response.ok) {
+        toast({
+          title: "Mensagem enviada!",
+          description: "Entraremos em contato em breve.",
+        });
 
-    setFormData({
-      name: "",
-      email: "",
-      phone: "",
-      cnpj: "",
-      message: "",
-    });
-    setIsSubmitting(false);
+        setFormData({
+          name: "",
+          email: "",
+          phone: "",
+          cnpj: "",
+          message: "",
+        });
+      } else {
+        throw new Error("Erro ao enviar");
+      }
+    } catch (error) {
+      toast({
+        title: "Erro ao enviar",
+        description: "Tente novamente ou entre em contato por telefone.",
+        variant: "destructive",
+      });
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   return (
