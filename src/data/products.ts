@@ -424,9 +424,9 @@ export const companyInfo = {
     zip: "01234-567",
   },
   socialMedia: {
-    instagram: "https://instagram.com/masterpaint",
-    facebook: "https://facebook.com/masterpaint",
-    youtube: "https://youtube.com/masterpaint",
+    instagram: "https://instagram.com/aleceuropa",
+    facebook: "https://facebook.com/aleceuropa",
+    youtube: "https://youtube.com/aleceuropa",
   },
   workingHours: {
     weekdays: "08:00 - 18:00",
