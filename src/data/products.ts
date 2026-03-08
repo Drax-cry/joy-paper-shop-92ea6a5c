@@ -242,23 +242,6 @@ export const products: Product[] = [
     specifications: ["Diâmetro: 3 polegadas", "Material: Lã", "Uso: Lustro"],
   },
   
-  // Coadores e Pistolas
-  {
-    id: "c1",
-    name: "Coador de Tinta 190 Mesh",
-    description: "Coador descartável para filtragem de tintas e vernizes.",
-    image: "https://images.unsplash.com/photo-1562259949-e8e7689d7828?w=400&h=300&fit=crop",
-    category: "coadores-pistolas",
-    specifications: ["Malha: 190 mesh", "Pacote: 100 unidades", "Material: Nylon"],
-  },
-  {
-    id: "c2",
-    name: "Pistola de Pintura HVLP 1.3",
-    description: "Pistola profissional HVLP para aplicação de base e verniz.",
-    image: "https://images.unsplash.com/photo-1562259949-e8e7689d7828?w=400&h=300&fit=crop",
-    category: "coadores-pistolas",
-    specifications: ["Bico: 1.3mm", "Tipo: HVLP", "Capacidade: 600ml"],
-  },
   
   // Diversos
   {
