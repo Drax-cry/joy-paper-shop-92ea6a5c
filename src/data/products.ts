@@ -24,6 +24,7 @@ export const categories: Category[] = [
     slug: "mascaramento-automotivo",
     description: "Fitas, papéis e acessórios para mascaramento profissional",
     image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop",
+    banner: "/images/banners/mascaramento-automotivo.jpg",
     icon: "Tape",
   },
   {
@@ -32,6 +33,7 @@ export const categories: Category[] = [
     slug: "abrasivos",
     description: "Lixas, discos e materiais abrasivos de alta qualidade",
     image: "https://images.unsplash.com/photo-1504222490345-c075b6008014?w=400&h=300&fit=crop",
+    banner: "/images/banners/abrasivos.jpg",
     icon: "CircleDot",
   },
   {
@@ -40,6 +42,7 @@ export const categories: Category[] = [
     slug: "boinas",
     description: "Boinas para polimento e acabamento automotivo",
     image: "https://images.unsplash.com/photo-1489824904134-891ab64532f1?w=400&h=300&fit=crop",
+    banner: "/images/banners/boinas.jpg",
     icon: "Circle",
   },
   {
@@ -48,6 +51,7 @@ export const categories: Category[] = [
     slug: "diversos",
     description: "Produtos complementares para pintura automotiva",
     image: "https://images.unsplash.com/photo-1530124566582-a618bc2615dc?w=400&h=300&fit=crop",
+    banner: "/images/banners/diversos.jpg",
     icon: "Package",
   },
   {
@@ -56,6 +60,7 @@ export const categories: Category[] = [
     slug: "filtros-cabine",
     description: "Filtros de alta eficiência para cabines de pintura",
     image: "https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400&h=300&fit=crop",
+    banner: "/images/banners/filtros-cabine.jpg",
     icon: "Filter",
   },
   {
@@ -64,6 +69,7 @@ export const categories: Category[] = [
     slug: "plastico-filme-capas",
     description: "Proteção completa para mascaramento de veículos",
     image: "https://images.unsplash.com/photo-1558618047-3c8c76ca3f0c?w=400&h=300&fit=crop",
+    banner: "/images/banners/plastico-filme-capas.jpg",
     icon: "Layers",
   },
   {
@@ -72,6 +78,7 @@ export const categories: Category[] = [
     slug: "polidores",
     description: "Compostos e polidores para acabamento perfeito",
     image: "https://images.unsplash.com/photo-1600880292089-90a7e086ee0c?w=400&h=300&fit=crop",
+    banner: "/images/banners/polidores.jpg",
     icon: "Sparkles",
   },
 ];
