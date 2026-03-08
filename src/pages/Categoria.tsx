@@ -26,17 +26,17 @@ const Categoria = () => {
 
   return (
     <Layout>
-      {/* Hero Section */}
-      <section className="relative bg-primary py-16 md:py-24">
-        <div className="absolute inset-0 bg-gradient-to-r from-primary via-primary to-blue-dark opacity-90" />
+      {/* Hero Banner */}
+      <section className="relative bg-primary py-20 md:py-28">
         <div 
-          className="absolute inset-0 opacity-10"
+          className="absolute inset-0"
           style={{
-            backgroundImage: `url("${category.image}")`,
+            backgroundImage: `url("${category.banner}")`,
             backgroundSize: "cover",
             backgroundPosition: "center",
           }}
         />
+        <div className="absolute inset-0 bg-gradient-to-r from-primary/85 via-primary/70 to-primary/50" />
         <div className="container-custom relative">
           {/* Breadcrumb */}
           <nav className="flex items-center gap-2 text-sm text-primary-foreground/70 mb-6">
