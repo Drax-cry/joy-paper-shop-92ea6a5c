@@ -415,7 +415,7 @@ export const companyInfo = {
   description: "Há mais de 15 anos fornecendo os melhores produtos para profissionais de pintura automotiva.",
   phone: "(11) 99999-9999",
   whatsapp: "5511999999999",
-  email: "contato@masterpaint.com.br",
+  email: "contato@aleceuropa.com.br",
   address: {
     street: "Rua dos Pintores, 123",
     neighborhood: "Centro",
