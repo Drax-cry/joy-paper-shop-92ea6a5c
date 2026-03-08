@@ -325,6 +325,14 @@ export const products: Product[] = [
     category: "diversos",
     specifications: ["Diâmetro: 4 polegadas", "Material: Borracha", "Fixação: Rosca"],
   },
+  {
+    id: "d8",
+    name: "Taco de Lixamento Vermelho com Presilha",
+    description: "Taco de lixamento vermelho com presilhas metálicas para fixação de lixa. Ergonômico e resistente.",
+    image: "/images/diversos/taco-vermelho.jpg",
+    category: "diversos",
+    specifications: ["Material: PVC/Metal", "Fixação: Presilha metálica", "Uso: Lixamento manual"],
+  },
   
   // Filtros para Cabine
   {
