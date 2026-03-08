@@ -78,7 +78,7 @@ export const categories: Category[] = [
     slug: "polidores",
     description: "Compostos e polidores para acabamento perfeito",
     image: "https://images.unsplash.com/photo-1600880292089-90a7e086ee0c?w=400&h=300&fit=crop",
-    banner: "/images/banners/polidores.jpg",
+    banner: "/images/banners/polidores-new.jpg",
     icon: "Sparkles",
   },
 ];
