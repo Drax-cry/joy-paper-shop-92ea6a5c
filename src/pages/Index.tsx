@@ -150,7 +150,7 @@ const Index = () => {
               <div className="aspect-square rounded-2xl overflow-hidden">
                 <img
                   src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&h=600&fit=crop"
-                  alt="Equipe MasterPaint"
+                  alt="Equipe AlecEuropa"
                   className="w-full h-full object-cover"
                 />
               </div>
