@@ -13,6 +13,7 @@ export interface Category {
   slug: string;
   description: string;
   image: string;
+  banner: string;
   icon: string;
 }
 
