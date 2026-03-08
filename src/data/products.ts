@@ -125,39 +125,6 @@ export const products: Product[] = [
     specifications: ["Largura: 18mm", "Comprimento: 55m", "Resistência: 120°C"],
   },
   
-  // Abrasivos
-  {
-    id: "a1",
-    name: "Lixa a Seco P320",
-    description: "Lixa de alta performance para lixamento a seco.",
-    image: "https://images.unsplash.com/photo-1504222490345-c075b6008014?w=400&h=300&fit=crop",
-    category: "abrasivos",
-    specifications: ["Granulação: P320", "Dimensões: 225x75mm", "Tipo: A seco"],
-  },
-  {
-    id: "a2",
-    name: "Lixa a Seco P400",
-    description: "Lixa de alta performance para lixamento a seco.",
-    image: "https://images.unsplash.com/photo-1504222490345-c075b6008014?w=400&h=300&fit=crop",
-    category: "abrasivos",
-    specifications: ["Granulação: P400", "Dimensões: 225x75mm", "Tipo: A seco"],
-  },
-  {
-    id: "a3",
-    name: "Lixa D'água P600",
-    description: "Lixa para lixamento à água com acabamento fino.",
-    image: "https://images.unsplash.com/photo-1504222490345-c075b6008014?w=400&h=300&fit=crop",
-    category: "abrasivos",
-    specifications: ["Granulação: P600", "Dimensões: 230x280mm", "Tipo: À água"],
-  },
-  {
-    id: "a4",
-    name: "Disco Abrasivo P80",
-    description: "Disco abrasivo para lixadeira orbital.",
-    image: "https://images.unsplash.com/photo-1504222490345-c075b6008014?w=400&h=300&fit=crop",
-    category: "abrasivos",
-    specifications: ["Granulação: P80", "Diâmetro: 150mm", "Fixação: Velcro"],
-  },
   
   // Boinas
   {
