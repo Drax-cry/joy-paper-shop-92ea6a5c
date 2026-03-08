@@ -410,7 +410,7 @@ export const getCategoryBySlug = (slug: string): Category | undefined => {
 };
 
 export const companyInfo = {
-  name: "MasterPaint",
+  name: "AlecEuropa",
   slogan: "Excelência em Mascaramento e Pintura Automotiva",
   description: "Há mais de 15 anos fornecendo os melhores produtos para profissionais de pintura automotiva.",
   phone: "(11) 99999-9999",
