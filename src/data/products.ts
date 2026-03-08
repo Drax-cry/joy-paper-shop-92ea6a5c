@@ -59,7 +59,7 @@ export const categories: Category[] = [
     name: "Filtros para Cabine de Pintura",
     slug: "filtros-cabine",
     description: "Filtros de alta eficiência para cabines de pintura",
-    image: "https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400&h=300&fit=crop",
+    image: "/images/filtros-cabine/filtro-cabine.jpg",
     banner: "/images/banners/filtros-cabine.jpg",
     icon: "Filter",
   },
