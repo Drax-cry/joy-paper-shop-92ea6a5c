@@ -358,7 +358,15 @@ export const products: Product[] = [
     category: "filtros-cabine",
     specifications: ["Largura: 66cm", "Material: Fibra de vidro", "Eficiência: Alta"],
   },
-  
+  {
+    id: "f6",
+    name: "Filtro de Teto para Cabine de Pintura",
+    description: "Filtro de teto de alta eficiência para cabine de pintura. Filtragem superior para garantir acabamento perfeito.",
+    image: "/images/filtros-cabine/filtro-cabine.jpg",
+    category: "filtros-cabine",
+    specifications: ["Dimensões: 2x20m", "Eficiência: 99%", "Classe: F5"],
+  },
+
   // Plástico Filme e Capas
   {
     id: "p1",
