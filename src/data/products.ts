@@ -355,11 +355,11 @@ export const products: Product[] = [
   // Plástico Filme e Capas
   {
     id: "p1",
-    name: "Plástico Filme para Mascaramento",
-    description: "Filme plástico antiestático para proteção de veículos.",
-    image: "https://images.unsplash.com/photo-1558618047-3c8c76ca3f0c?w=400&h=300&fit=crop",
+    name: "Masking Film ALEC Europa 4m x 300m",
+    description: "Filme plástico antiestático para mascaramento automotivo. Marca ALEC Europa.",
+    image: "/images/plastico-filme/masking-film-4x300.jpg",
     category: "plastico-filme-capas",
-    specifications: ["Largura: 4m", "Comprimento: 150m", "Espessura: 7 micras"],
+    specifications: ["Largura: 4m", "Comprimento: 300m", "Marca: ALEC Europa"],
   },
   {
     id: "p2",
