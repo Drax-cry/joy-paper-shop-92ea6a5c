@@ -41,7 +41,7 @@ export const categories: Category[] = [
     name: "Boinas",
     slug: "boinas",
     description: "Boinas para polimento e acabamento automotivo",
-    image: "https://images.unsplash.com/photo-1489824904134-891ab64532f1?w=400&h=300&fit=crop",
+    image: "/images/boinas/categoria-boinas.jpg",
     banner: "/images/banners/boinas.jpg",
     icon: "Circle",
   },
