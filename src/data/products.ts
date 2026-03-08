@@ -28,15 +28,6 @@ export const categories: Category[] = [
     icon: "Tape",
   },
   {
-    id: "2",
-    name: "Abrasivos",
-    slug: "abrasivos",
-    description: "Lixas, discos e materiais abrasivos de alta qualidade",
-    image: "https://images.unsplash.com/photo-1504222490345-c075b6008014?w=400&h=300&fit=crop",
-    banner: "/images/banners/abrasivos.jpg",
-    icon: "CircleDot",
-  },
-  {
     id: "3",
     name: "Boinas",
     slug: "boinas",
