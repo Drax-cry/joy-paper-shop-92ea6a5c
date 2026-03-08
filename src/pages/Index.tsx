@@ -277,7 +277,7 @@ const Index = () => {
                 allowFullScreen
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                title="Localização MasterPaint"
+                title="Localização AlecEuropa"
               />
             </div>
           </div>

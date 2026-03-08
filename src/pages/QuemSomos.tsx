@@ -61,7 +61,7 @@ const QuemSomos = () => {
               <div className="aspect-[4/3] rounded-2xl overflow-hidden">
                 <img
                   src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=800&h=600&fit=crop"
-                  alt="Equipe MasterPaint"
+                  alt="Equipe AlecEuropa"
                   className="w-full h-full object-cover"
                 />
               </div>
