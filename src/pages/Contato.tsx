@@ -81,7 +81,15 @@ const Contato = () => {
     <Layout>
       {/* Hero Section */}
       <section className="relative bg-primary py-20 md:py-28">
-        <div className="absolute inset-0 bg-gradient-to-r from-primary via-primary to-blue-dark opacity-90" />
+        <div 
+          className="absolute inset-0"
+          style={{
+            backgroundImage: `url("/images/banners/contato.jpg")`,
+            backgroundSize: "cover",
+            backgroundPosition: "center",
+          }}
+        />
+        <div className="absolute inset-0 bg-gradient-to-r from-primary/85 via-primary/70 to-primary/50" />
         <div className="container-custom relative">
           <div className="max-w-3xl animate-fade-in">
             <span className="inline-block px-4 py-1 bg-accent text-accent-foreground text-sm font-semibold rounded-full mb-6">
