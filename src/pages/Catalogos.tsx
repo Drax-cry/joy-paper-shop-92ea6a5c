@@ -8,7 +8,7 @@ const catalogs = [
   {
     id: "1",
     name: "Catálogo Geral 2024",
-    description: "Catálogo completo com todos os produtos da linha MasterPaint.",
+    description: "Catálogo completo com todos os produtos da linha AlecEuropa.",
     pages: 48,
     size: "12.5 MB",
     image: "https://images.unsplash.com/photo-1568702846914-96b305d2uj8d?w=400&h=300&fit=crop",

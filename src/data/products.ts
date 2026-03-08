@@ -410,12 +410,12 @@ export const getCategoryBySlug = (slug: string): Category | undefined => {
 };
 
 export const companyInfo = {
-  name: "MasterPaint",
+  name: "AlecEuropa",
   slogan: "Excelência em Mascaramento e Pintura Automotiva",
   description: "Há mais de 15 anos fornecendo os melhores produtos para profissionais de pintura automotiva.",
   phone: "(11) 99999-9999",
   whatsapp: "5511999999999",
-  email: "contato@masterpaint.com.br",
+  email: "contato@aleceuropa.com.br",
   address: {
     street: "Rua dos Pintores, 123",
     neighborhood: "Centro",
@@ -424,9 +424,9 @@ export const companyInfo = {
     zip: "01234-567",
   },
   socialMedia: {
-    instagram: "https://instagram.com/masterpaint",
-    facebook: "https://facebook.com/masterpaint",
-    youtube: "https://youtube.com/masterpaint",
+    instagram: "https://instagram.com/aleceuropa",
+    facebook: "https://facebook.com/aleceuropa",
+    youtube: "https://youtube.com/aleceuropa",
   },
   workingHours: {
     weekdays: "08:00 - 18:00",
