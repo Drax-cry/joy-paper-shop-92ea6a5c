@@ -100,6 +100,14 @@ export const products: Product[] = [
     category: "mascaramento-automotivo",
     specifications: ["Resistência: 100°C", "Cor: Amarela vibrante", "Marca: ALEC Europa"],
   },
+  {
+    id: "m4",
+    name: "Fita Castanha ALEC Europa",
+    description: "Fita de mascaramento castanha de alta aderência. Ideal para fixação de papel de mascaramento e proteção de superfícies.",
+    image: "/images/mascaramento/fita-castanha.jpg",
+    category: "mascaramento-automotivo",
+    specifications: ["Cor: Castanha", "Alta aderência", "Marca: ALEC Europa"],
+  },
   
   
   // Boinas
