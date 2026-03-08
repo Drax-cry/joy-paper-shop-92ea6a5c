@@ -9,7 +9,7 @@ import { categories, products, companyInfo } from "@/data/products";
 const Index = () => {
   const { t } = useTranslation();
   const featuredProducts = products.slice(0, 8);
-  const mainCategories = categories.slice(0, 3);
+  const mainCategories = categories.filter(c => ["mascaramento-automotivo", "filtros-cabine", "boinas"].includes(c.slug));
 
   return (
     <Layout>
