@@ -42,14 +42,6 @@ export const categories: Category[] = [
     icon: "Circle",
   },
   {
-    id: "4",
-    name: "Coadores e Pistolas",
-    slug: "coadores-pistolas",
-    description: "Equipamentos para aplicação de tintas e vernizes",
-    image: "https://images.unsplash.com/photo-1562259949-e8e7689d7828?w=400&h=300&fit=crop",
-    icon: "Pipette",
-  },
-  {
     id: "5",
     name: "Diversos",
     slug: "diversos",
