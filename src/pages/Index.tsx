@@ -16,14 +16,15 @@ const Index = () => {
       {/* Hero Section */}
       <section className="relative bg-primary overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-r from-primary via-primary to-blue-dark opacity-90" />
-        <div 
-          className="absolute inset-0 opacity-10"
-          style={{
-            backgroundImage: `url("https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1920&h=800&fit=crop")`,
-            backgroundSize: "cover",
-            backgroundPosition: "center",
-          }}
-        />
+        <video
+          className="absolute inset-0 w-full h-full object-cover opacity-30"
+          autoPlay
+          muted
+          loop
+          playsInline
+        >
+          <source src="/videos/hero-bg.mp4" type="video/mp4" />
+        </video>
         <div className="container-custom relative py-20 md:py-32">
           <div className="max-w-3xl animate-fade-in">
             <span className="inline-block px-4 py-1 bg-accent text-accent-foreground text-sm font-semibold rounded-full mb-6">
