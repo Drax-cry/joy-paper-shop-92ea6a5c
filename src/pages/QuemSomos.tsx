@@ -1,29 +1,10 @@
-import { Target, Eye, Heart, Award, Users, TrendingUp } from "lucide-react";
+import { Target, Eye, Heart, Award, Users, TrendingUp, Globe, Shield } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { Card, CardContent } from "@/components/ui/card";
 import Layout from "@/components/layout/Layout";
-import { companyInfo } from "@/data/products";
 
 const QuemSomos = () => {
   const { t } = useTranslation();
-
-  const values = [
-    {
-      icon: Award,
-      title: t("about.differential1"),
-      description: t("about.missionText"),
-    },
-    {
-      icon: Users,
-      title: t("about.differential2"),
-      description: t("about.valuesText"),
-    },
-    {
-      icon: TrendingUp,
-      title: t("about.differential3"),
-      description: t("about.visionText"),
-    },
-  ];
 
   return (
     <Layout>
@@ -48,24 +29,21 @@ const QuemSomos = () => {
       {/* History Section */}
       <section className="section-padding">
         <div className="container-custom">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-            <div className="order-2 lg:order-1">
-              <h2 className="text-3xl md:text-4xl font-heading font-bold text-foreground mb-6">
-                {t("about.historyText")}
-              </h2>
-              <div className="space-y-4 text-muted-foreground">
-                <p>{t("about.description")}</p>
-              </div>
-            </div>
-            <div className="order-1 lg:order-2">
-              <div className="aspect-[4/3] rounded-2xl overflow-hidden">
-                <img
-                  src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=800&h=600&fit=crop"
-                  alt="Equipe AlecEuropa"
-                  className="w-full h-full object-cover"
-                />
-              </div>
-            </div>
+          <div className="text-center mb-12">
+            <h2 className="text-3xl md:text-4xl font-heading font-bold text-foreground mb-4">
+              {t("about.historyTitle")}
+            </h2>
+            <p className="text-lg text-accent font-semibold">
+              {t("about.description")}
+            </p>
+          </div>
+
+          <div className="max-w-4xl mx-auto space-y-6 text-muted-foreground leading-relaxed">
+            <p>{t("about.historyText1")}</p>
+            <p>{t("about.historyText2")}</p>
+            <p>{t("about.historyText3")}</p>
+            <p className="font-semibold text-foreground">{t("about.historyText4")}</p>
+            <p className="italic text-foreground/80">{t("about.historyText5")}</p>
           </div>
         </div>
       </section>
@@ -74,7 +52,7 @@ const QuemSomos = () => {
       <section className="section-padding bg-secondary">
         <div className="container-custom">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <Card className="card-hover">
+            <Card className="card-hover border-t-4 border-t-accent">
               <CardContent className="p-8 text-center">
                 <div className="w-16 h-16 bg-accent/20 rounded-full flex items-center justify-center mx-auto mb-6">
                   <Target className="h-8 w-8 text-accent" />
@@ -84,7 +62,7 @@ const QuemSomos = () => {
               </CardContent>
             </Card>
 
-            <Card className="card-hover">
+            <Card className="card-hover border-t-4 border-t-accent">
               <CardContent className="p-8 text-center">
                 <div className="w-16 h-16 bg-accent/20 rounded-full flex items-center justify-center mx-auto mb-6">
                   <Eye className="h-8 w-8 text-accent" />
@@ -94,7 +72,7 @@ const QuemSomos = () => {
               </CardContent>
             </Card>
 
-            <Card className="card-hover">
+            <Card className="card-hover border-t-4 border-t-accent">
               <CardContent className="p-8 text-center">
                 <div className="w-16 h-16 bg-accent/20 rounded-full flex items-center justify-center mx-auto mb-6">
                   <Heart className="h-8 w-8 text-accent" />
@@ -116,14 +94,18 @@ const QuemSomos = () => {
             </h2>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {values.map((value, index) => (
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            {[
+              { icon: Award, title: t("about.differential1") },
+              { icon: Users, title: t("about.differential2") },
+              { icon: TrendingUp, title: t("about.differential3") },
+              { icon: Globe, title: t("about.differential4") },
+            ].map((item, index) => (
               <div key={index} className="text-center">
                 <div className="w-20 h-20 bg-primary rounded-2xl flex items-center justify-center mx-auto mb-6">
-                  <value.icon className="h-10 w-10 text-accent" />
+                  <item.icon className="h-10 w-10 text-accent" />
                 </div>
-                <h3 className="text-xl font-heading font-bold mb-3">{value.title}</h3>
-                <p className="text-muted-foreground">{value.description}</p>
+                <h3 className="text-lg font-heading font-bold">{item.title}</h3>
               </div>
             ))}
           </div>
@@ -135,20 +117,20 @@ const QuemSomos = () => {
         <div className="container-custom">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
             <div>
-              <p className="text-4xl md:text-5xl font-heading font-bold text-accent mb-2">15+</p>
-              <p className="text-primary-foreground/80">{t("about.historyText").split(",")[0]}</p>
+              <p className="text-4xl md:text-5xl font-heading font-bold text-accent mb-2">23+</p>
+              <p className="text-primary-foreground/80">{t("about.yearsExperience")}</p>
             </div>
             <div>
               <p className="text-4xl md:text-5xl font-heading font-bold text-accent mb-2">500+</p>
-              <p className="text-primary-foreground/80">{t("about.differential2")}</p>
+              <p className="text-primary-foreground/80">{t("about.satisfiedClients")}</p>
             </div>
             <div>
               <p className="text-4xl md:text-5xl font-heading font-bold text-accent mb-2">1000+</p>
-              <p className="text-primary-foreground/80">{t("nav.products")}</p>
+              <p className="text-primary-foreground/80">{t("about.availableProducts")}</p>
             </div>
             <div>
               <p className="text-4xl md:text-5xl font-heading font-bold text-accent mb-2">98%</p>
-              <p className="text-primary-foreground/80">{t("about.differential1")}</p>
+              <p className="text-primary-foreground/80">{t("about.satisfaction")}</p>
             </div>
           </div>
         </div>
