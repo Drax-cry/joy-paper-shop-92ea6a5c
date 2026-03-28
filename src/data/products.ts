@@ -337,6 +337,14 @@ export const products: Product[] = [
     category: "plastico-filme-capas",
     specifications: ["Material: Plástico", "Tipo: Descartável", "Uso: Proteção de bancos"],
   },
+  {
+    id: "p4",
+    name: "Plástico para Volantes",
+    description: "Filme plástico stretch com aplicador manual para proteção de volantes durante serviços de pintura e manutenção automotiva.",
+    image: "/images/plastico-filme/plastico-volantes.png",
+    category: "plastico-filme-capas",
+    specifications: ["Material: Plástico stretch", "Aplicador manual incluso", "Uso: Proteção de volantes"],
+  },
   
   // Polidores
   {
