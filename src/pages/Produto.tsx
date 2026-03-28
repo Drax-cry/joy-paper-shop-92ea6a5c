@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { ChevronRight, Home, MessageCircle, ArrowLeft } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -8,6 +9,7 @@ import { getProductById, getProductsByCategory, companyInfo } from "@/data/produ
 const Produto = () => {
   const { id } = useParams<{ id: string }>();
   const product = getProductById(id || "");
+  const [selectedImage, setSelectedImage] = useState(0);
   
   if (!product) {
     return (
@@ -23,6 +25,8 @@ const Produto = () => {
       </Layout>
     );
   }
+
+  const allImages = product.images && product.images.length > 0 ? product.images : [product.image];
 
   const relatedProducts = getProductsByCategory(product.category)
     .filter((p) => p.id !== product.id)
@@ -67,13 +71,36 @@ const Produto = () => {
           </Link>
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
-            {/* Product Image */}
-            <div className="aspect-square rounded-2xl overflow-hidden bg-muted">
-              <img
-                src={product.image}
-                alt={product.name}
-                className="w-full h-full object-cover"
-              />
+            {/* Product Images */}
+            <div className="space-y-4">
+              <div className="aspect-square rounded-2xl overflow-hidden bg-muted">
+                <img
+                  src={allImages[selectedImage]}
+                  alt={product.name}
+                  className="w-full h-full object-cover"
+                />
+              </div>
+              {allImages.length > 1 && (
+                <div className="flex gap-3">
+                  {allImages.map((img, index) => (
+                    <button
+                      key={index}
+                      onClick={() => setSelectedImage(index)}
+                      className={`w-20 h-20 rounded-lg overflow-hidden border-2 transition-all ${
+                        selectedImage === index
+                          ? "border-accent ring-2 ring-accent/30"
+                          : "border-border hover:border-accent/50"
+                      }`}
+                    >
+                      <img
+                        src={img}
+                        alt={`${product.name} - ${index + 1}`}
+                        className="w-full h-full object-cover"
+                      />
+                    </button>
+                  ))}
+                </div>
+              )}
             </div>
 
             {/* Product Info */}
