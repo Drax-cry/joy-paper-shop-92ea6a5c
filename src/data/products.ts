@@ -259,6 +259,14 @@ export const products: Product[] = [
     category: "diversos",
     specifications: ["Material: PVC/Metal", "Fixação: Presilha metálica", "Uso: Lixamento manual"],
   },
+  {
+    id: "d9",
+    name: "Pano Pega Pó ALEC Paper",
+    description: "Pano pega pó profissional para limpeza de superfícies antes da pintura. Remove partículas e impurezas para um acabamento perfeito.",
+    image: "/images/diversos/pano-pega-po.png",
+    category: "diversos",
+    specifications: ["Marca: ALEC Paper", "Uso: Limpeza pré-pintura", "Remove partículas e poeira"],
+  },
   
   // Filtros para Cabine
   {
