@@ -320,11 +320,19 @@ export const products: Product[] = [
   },
   {
     id: "p2",
-    name: "Capa para Carro Completo",
-    description: "Capa de proteção completa para veículos.",
-    image: "https://images.unsplash.com/photo-1558618047-3c8c76ca3f0c?w=400&h=300&fit=crop",
+    name: "Masking Film ALEC Europa 4m x 150m",
+    description: "Filme plástico antiestático para mascaramento automotivo. Marca ALEC Europa.",
+    image: "/images/plastico-filme/masking-film-4x150.png",
     category: "plastico-filme-capas",
-    specifications: ["Tamanho: Universal", "Material: TNT", "Reutilizável: Sim"],
+    specifications: ["Largura: 4m", "Comprimento: 150m", "Marca: ALEC Europa"],
+  },
+  {
+    id: "p3",
+    name: "Capa de Banco Descartável",
+    description: "Capa plástica descartável para proteção de bancos de veículos durante serviços de pintura e manutenção.",
+    image: "/images/plastico-filme/capa-banco.jpg",
+    category: "plastico-filme-capas",
+    specifications: ["Material: Plástico", "Tipo: Descartável", "Uso: Proteção de bancos"],
   },
   
   // Polidores
