@@ -22,7 +22,6 @@ const Header = () => {
   const navLinks = [
     { name: t("nav.home"), path: "/" },
     { name: t("nav.about"), path: "/quem-somos" },
-    { name: t("nav.catalogs"), path: "/catalogos" },
     { name: t("nav.contact"), path: "/contato" },
   ];
 
