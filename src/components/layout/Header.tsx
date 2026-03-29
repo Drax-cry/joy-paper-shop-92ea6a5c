@@ -141,7 +141,7 @@ const Header = () => {
 
       {/* Mobile Navigation */}
       {isMenuOpen && (
-        <div className="lg:hidden bg-primary border-t border-primary-foreground/10 animate-fade-in">
+        <div className="lg:hidden bg-accent border-t border-accent-foreground/10 animate-fade-in">
           <nav className="container-custom py-4 flex flex-col gap-2">
             {navLinks.map((link) => (
               <Link
