@@ -55,10 +55,10 @@ const Header = () => {
           <Link to="/" className="flex items-center gap-2">
             <img src="/images/logo-alec.png" alt="AlecEuropa" className="h-10 w-10 rounded-lg object-cover" />
             <div className="hidden sm:block">
-              <h1 className="text-xl font-heading font-bold text-primary-foreground">
+              <h1 className="text-xl font-heading font-bold text-accent-foreground">
                 {companyInfo.name}
               </h1>
-              <p className="text-xs text-primary-foreground/70">Mascaramento & Pintura</p>
+              <p className="text-xs text-accent-foreground/70">Mascaramento & Pintura</p>
             </div>
           </Link>
 
