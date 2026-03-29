@@ -28,7 +28,7 @@ const Header = () => {
   return (
     <header className="sticky top-0 z-50 bg-accent shadow-lg">
       {/* Top bar */}
-      <div className="bg-primary/90 border-b border-primary-foreground/10">
+      <div className="bg-accent/90 border-b border-accent-foreground/10">
         <div className="container-custom py-2">
           <div className="flex items-center justify-between text-sm text-primary-foreground/80">
             <div className="flex items-center gap-4">
