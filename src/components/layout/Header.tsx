@@ -26,7 +26,7 @@ const Header = () => {
   ];
 
   return (
-    <header className="sticky top-0 z-50 bg-primary shadow-lg">
+    <header className="sticky top-0 z-50 bg-accent shadow-lg">
       {/* Top bar */}
       <div className="bg-primary/90 border-b border-primary-foreground/10">
         <div className="container-custom py-2">
