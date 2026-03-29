@@ -81,7 +81,7 @@ const Header = () => {
             {/* Products Dropdown */}
             <DropdownMenu>
               <DropdownMenuTrigger asChild>
-                <button className="flex items-center gap-1 px-4 py-2 rounded-md font-medium text-primary-foreground hover:bg-primary-foreground/10 transition-colors">
+                <button className="flex items-center gap-1 px-4 py-2 rounded-md font-medium text-accent-foreground hover:bg-accent-foreground/10 transition-colors">
                   {t("nav.products")}
                   <ChevronDown className="h-4 w-4" />
                 </button>
