@@ -168,7 +168,7 @@ const Header = () => {
                   key={category.id}
                   to={`/produtos/${category.slug}`}
                   onClick={() => setIsMenuOpen(false)}
-                  className="block px-4 py-2 text-primary-foreground hover:bg-primary-foreground/10 rounded-md transition-colors"
+                  className="block px-4 py-2 text-accent-foreground hover:bg-accent-foreground/10 rounded-md transition-colors"
                 >
                   {category.name}
                 </Link>
