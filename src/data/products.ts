@@ -313,9 +313,9 @@ export const products: Product[] = [
     id: "f6",
     name: "Filtro de Teto para Cabine de Pintura",
     description: "Filtro de teto de alta eficiência para cabine de pintura. Filtragem superior para garantir acabamento perfeito.",
-    image: "/images/filtros-cabine/filtro-cabine.jpg",
+    image: "/images/filtros-cabine/filtro-teto.jpg",
     category: "filtros-cabine",
-    specifications: ["Dimensões: 2x20m", "Eficiência: 99%", "Classe: F5"],
+    specifications: ["Modelo: FC-560G", "Classe: FS-EU5", "Certificação: UL-900 / EN779"],
   },
 
   // Plástico Filme e Capas
