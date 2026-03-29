@@ -14,9 +14,7 @@ const Footer = () => {
           {/* Company Info */}
           <div>
             <div className="flex items-center gap-2 mb-4">
-              <div className="bg-accent rounded-lg p-2">
-                <span className="text-xl font-heading font-bold text-accent-foreground">MP</span>
-              </div>
+              <img src="/images/logo-alec.png" alt="AlecEuropa" className="h-10 w-10 rounded-lg object-cover" />
               <div>
                 <h3 className="text-lg font-heading font-bold">{companyInfo.name}</h3>
                 <p className="text-xs text-primary-foreground/70">Mascaramento & Pintura</p>
