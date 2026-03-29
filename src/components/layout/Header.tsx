@@ -26,22 +26,22 @@ const Header = () => {
   ];
 
   return (
-    <header className="sticky top-0 z-50 bg-primary shadow-lg">
+    <header className="sticky top-0 z-50 bg-accent shadow-lg">
       {/* Top bar */}
-      <div className="bg-primary/90 border-b border-primary-foreground/10">
+      <div className="bg-accent/90 border-b border-accent-foreground/10">
         <div className="container-custom py-2">
-          <div className="flex items-center justify-between text-sm text-primary-foreground/80">
+          <div className="flex items-center justify-between text-sm text-accent-foreground/80">
             <div className="flex items-center gap-4">
               <a
                 href={`tel:${companyInfo.phone}`}
-                className="flex items-center gap-1 hover:text-accent transition-colors"
+                className="flex items-center gap-1 hover:text-primary transition-colors"
               >
                 <Phone className="h-3 w-3" />
                 {companyInfo.phone}
               </a>
             </div>
             <div className="flex items-center gap-4">
-              <span className="hidden md:inline">{companyInfo.workingHours.weekdays}</span>
+              <span className="hidden md:inline text-accent-foreground/80">{companyInfo.workingHours.weekdays}</span>
               <LanguageSwitcher />
             </div>
           </div>
@@ -55,10 +55,10 @@ const Header = () => {
           <Link to="/" className="flex items-center gap-2">
             <img src="/images/logo-alec.png" alt="AlecEuropa" className="h-10 w-10 rounded-lg object-cover" />
             <div className="hidden sm:block">
-              <h1 className="text-xl font-heading font-bold text-primary-foreground">
+              <h1 className="text-xl font-heading font-bold text-accent-foreground">
                 {companyInfo.name}
               </h1>
-              <p className="text-xs text-primary-foreground/70">Mascaramento & Pintura</p>
+              <p className="text-xs text-accent-foreground/70">Mascaramento & Pintura</p>
             </div>
           </Link>
 
@@ -70,8 +70,8 @@ const Header = () => {
                 to={link.path}
                 className={`px-4 py-2 rounded-md font-medium transition-colors ${
                   isActive(link.path)
-                    ? "bg-accent text-accent-foreground"
-                    : "text-primary-foreground hover:bg-primary-foreground/10"
+                    ? "bg-primary text-primary-foreground"
+                    : "text-accent-foreground hover:bg-accent-foreground/10"
                 }`}
               >
                 {link.name}
@@ -81,7 +81,7 @@ const Header = () => {
             {/* Products Dropdown */}
             <DropdownMenu>
               <DropdownMenuTrigger asChild>
-                <button className="flex items-center gap-1 px-4 py-2 rounded-md font-medium text-primary-foreground hover:bg-primary-foreground/10 transition-colors">
+                <button className="flex items-center gap-1 px-4 py-2 rounded-md font-medium text-accent-foreground hover:bg-accent-foreground/10 transition-colors">
                   {t("nav.products")}
                   <ChevronDown className="h-4 w-4" />
                 </button>
@@ -106,8 +106,8 @@ const Header = () => {
                 to={link.path}
                 className={`px-4 py-2 rounded-md font-medium transition-colors ${
                   isActive(link.path)
-                    ? "bg-accent text-accent-foreground"
-                    : "text-primary-foreground hover:bg-primary-foreground/10"
+                    ? "bg-primary text-primary-foreground"
+                    : "text-accent-foreground hover:bg-accent-foreground/10"
                 }`}
               >
                 {link.name}
@@ -131,7 +131,7 @@ const Header = () => {
           {/* Mobile Menu Button */}
           <button
             onClick={() => setIsMenuOpen(!isMenuOpen)}
-            className="lg:hidden p-2 text-primary-foreground"
+            className="lg:hidden p-2 text-accent-foreground"
             aria-label="Toggle menu"
           >
             {isMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
@@ -141,7 +141,7 @@ const Header = () => {
 
       {/* Mobile Navigation */}
       {isMenuOpen && (
-        <div className="lg:hidden bg-primary border-t border-primary-foreground/10 animate-fade-in">
+        <div className="lg:hidden bg-accent border-t border-accent-foreground/10 animate-fade-in">
           <nav className="container-custom py-4 flex flex-col gap-2">
             {navLinks.map((link) => (
               <Link
@@ -150,8 +150,8 @@ const Header = () => {
                 onClick={() => setIsMenuOpen(false)}
                 className={`px-4 py-3 rounded-md font-medium transition-colors ${
                   isActive(link.path)
-                    ? "bg-accent text-accent-foreground"
-                    : "text-primary-foreground hover:bg-primary-foreground/10"
+                    ? "bg-primary text-primary-foreground"
+                    : "text-accent-foreground hover:bg-accent-foreground/10"
                 }`}
               >
                 {link.name}
@@ -159,8 +159,8 @@ const Header = () => {
             ))}
 
             {/* Mobile Products */}
-            <div className="border-t border-primary-foreground/10 pt-2 mt-2">
-              <span className="px-4 py-2 text-primary-foreground/70 text-sm font-medium">
+            <div className="border-t border-accent-foreground/10 pt-2 mt-2">
+              <span className="px-4 py-2 text-accent-foreground/70 text-sm font-medium">
                 {t("nav.products")}
               </span>
               {categories.map((category) => (
@@ -168,7 +168,7 @@ const Header = () => {
                   key={category.id}
                   to={`/produtos/${category.slug}`}
                   onClick={() => setIsMenuOpen(false)}
-                  className="block px-4 py-2 text-primary-foreground hover:bg-primary-foreground/10 rounded-md transition-colors"
+                  className="block px-4 py-2 text-accent-foreground hover:bg-accent-foreground/10 rounded-md transition-colors"
                 >
                   {category.name}
                 </Link>
