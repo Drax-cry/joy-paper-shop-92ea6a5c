@@ -41,7 +41,7 @@ const Header = () => {
               </a>
             </div>
             <div className="flex items-center gap-4">
-              <span className="hidden md:inline">{companyInfo.workingHours.weekdays}</span>
+              <span className="hidden md:inline text-accent-foreground/80">{companyInfo.workingHours.weekdays}</span>
               <LanguageSwitcher />
             </div>
           </div>
