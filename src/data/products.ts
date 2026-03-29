@@ -1,3 +1,8 @@
+export interface ProductVariant {
+  label: string;
+  value: string;
+}
+
 export interface Product {
   id: string;
   name: string;
@@ -6,6 +11,7 @@ export interface Product {
   images?: string[];
   category: string;
   specifications?: string[];
+  variants?: ProductVariant[];
 }
 
 export interface Category {
@@ -271,43 +277,18 @@ export const products: Product[] = [
   // Filtros para Cabine
   {
     id: "f1",
-    name: "Filtro para Cabine de Pintura - 1 metro",
-    description: "Filtro de fibra de vidro de alta eficiência para cabine de pintura. Disponível na medida de 1 metro de largura.",
+    name: "Filtro para Cabine de Pintura",
+    description: "Filtro de fibra de vidro de alta eficiência para cabine de pintura. Disponível em diversas medidas de largura.",
     image: "/images/filtros-cabine/filtro-cabine.jpg",
     category: "filtros-cabine",
-    specifications: ["Largura: 1 metro", "Material: Fibra de vidro", "Eficiência: Alta"],
-  },
-  {
-    id: "f2",
-    name: "Filtro para Cabine de Pintura - 80cm",
-    description: "Filtro de fibra de vidro de alta eficiência para cabine de pintura. Disponível na medida de 80cm de largura.",
-    image: "/images/filtros-cabine/filtro-cabine.jpg",
-    category: "filtros-cabine",
-    specifications: ["Largura: 80cm", "Material: Fibra de vidro", "Eficiência: Alta"],
-  },
-  {
-    id: "f3",
-    name: "Filtro para Cabine de Pintura - 75cm",
-    description: "Filtro de fibra de vidro de alta eficiência para cabine de pintura. Disponível na medida de 75cm de largura.",
-    image: "/images/filtros-cabine/filtro-cabine.jpg",
-    category: "filtros-cabine",
-    specifications: ["Largura: 75cm", "Material: Fibra de vidro", "Eficiência: Alta"],
-  },
-  {
-    id: "f4",
-    name: "Filtro para Cabine de Pintura - 70cm",
-    description: "Filtro de fibra de vidro de alta eficiência para cabine de pintura. Disponível na medida de 70cm de largura.",
-    image: "/images/filtros-cabine/filtro-cabine.jpg",
-    category: "filtros-cabine",
-    specifications: ["Largura: 70cm", "Material: Fibra de vidro", "Eficiência: Alta"],
-  },
-  {
-    id: "f5",
-    name: "Filtro para Cabine de Pintura - 66cm",
-    description: "Filtro de fibra de vidro de alta eficiência para cabine de pintura. Disponível na medida de 66cm de largura.",
-    image: "/images/filtros-cabine/filtro-cabine.jpg",
-    category: "filtros-cabine",
-    specifications: ["Largura: 66cm", "Material: Fibra de vidro", "Eficiência: Alta"],
+    specifications: ["Material: Fibra de vidro", "Eficiência: Alta", "Diversas larguras disponíveis"],
+    variants: [
+      { label: "1 metro", value: "1m" },
+      { label: "80cm", value: "80cm" },
+      { label: "75cm", value: "75cm" },
+      { label: "70cm", value: "70cm" },
+      { label: "66cm", value: "66cm" },
+    ],
   },
   {
     id: "f6",

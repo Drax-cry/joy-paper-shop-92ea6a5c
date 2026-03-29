@@ -10,6 +10,7 @@ const Produto = () => {
   const { id } = useParams<{ id: string }>();
   const product = getProductById(id || "");
   const [selectedImage, setSelectedImage] = useState(0);
+  const [selectedVariant, setSelectedVariant] = useState(0);
   
   if (!product) {
     return (
@@ -32,8 +33,11 @@ const Produto = () => {
     .filter((p) => p.id !== product.id)
     .slice(0, 4);
 
+  const variantText = product?.variants && product.variants.length > 0
+    ? ` - Medida: ${product.variants[selectedVariant].label}`
+    : "";
   const whatsappMessage = encodeURIComponent(
-    `Olá! Gostaria de saber mais sobre o produto: ${product.name}`
+    `Olá! Gostaria de saber mais sobre o produto: ${product?.name}${variantText}`
   );
 
   return (
@@ -111,6 +115,29 @@ const Produto = () => {
               <p className="text-muted-foreground text-lg mb-8">
                 {product.description}
               </p>
+
+              {product.variants && product.variants.length > 0 && (
+                <div className="mb-8">
+                  <h3 className="font-heading font-semibold text-lg mb-4">
+                    Medidas Disponíveis
+                  </h3>
+                  <div className="flex flex-wrap gap-3">
+                    {product.variants.map((variant, index) => (
+                      <button
+                        key={index}
+                        onClick={() => setSelectedVariant(index)}
+                        className={`px-4 py-2 rounded-lg border-2 font-medium transition-all ${
+                          selectedVariant === index
+                            ? "border-accent bg-accent text-accent-foreground"
+                            : "border-border hover:border-accent/50 text-foreground"
+                        }`}
+                      >
+                        {variant.label}
+                      </button>
+                    ))}
+                  </div>
+                </div>
+              )}
 
               {product.specifications && product.specifications.length > 0 && (
                 <div className="mb-8">
