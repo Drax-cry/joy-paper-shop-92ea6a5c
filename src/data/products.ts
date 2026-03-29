@@ -1,3 +1,8 @@
+export interface ProductVariant {
+  label: string;
+  value: string;
+}
+
 export interface Product {
   id: string;
   name: string;
@@ -6,6 +11,7 @@ export interface Product {
   images?: string[];
   category: string;
   specifications?: string[];
+  variants?: ProductVariant[];
 }
 
 export interface Category {
