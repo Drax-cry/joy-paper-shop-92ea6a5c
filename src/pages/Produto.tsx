@@ -33,8 +33,11 @@ const Produto = () => {
     .filter((p) => p.id !== product.id)
     .slice(0, 4);
 
+  const variantText = product?.variants && product.variants.length > 0
+    ? ` - Medida: ${product.variants[selectedVariant].label}`
+    : "";
   const whatsappMessage = encodeURIComponent(
-    `Olá! Gostaria de saber mais sobre o produto: ${product.name}`
+    `Olá! Gostaria de saber mais sobre o produto: ${product?.name}${variantText}`
   );
 
   return (
