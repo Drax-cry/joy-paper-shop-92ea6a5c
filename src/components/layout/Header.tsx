@@ -150,8 +150,8 @@ const Header = () => {
                 onClick={() => setIsMenuOpen(false)}
                 className={`px-4 py-3 rounded-md font-medium transition-colors ${
                   isActive(link.path)
-                    ? "bg-accent text-accent-foreground"
-                    : "text-primary-foreground hover:bg-primary-foreground/10"
+                    ? "bg-primary text-primary-foreground"
+                    : "text-accent-foreground hover:bg-accent-foreground/10"
                 }`}
               >
                 {link.name}
