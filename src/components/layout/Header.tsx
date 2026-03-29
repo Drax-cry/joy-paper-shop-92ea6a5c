@@ -34,7 +34,7 @@ const Header = () => {
             <div className="flex items-center gap-4">
               <a
                 href={`tel:${companyInfo.phone}`}
-                className="flex items-center gap-1 hover:text-accent transition-colors"
+                className="flex items-center gap-1 hover:text-primary transition-colors"
               >
                 <Phone className="h-3 w-3" />
                 {companyInfo.phone}
