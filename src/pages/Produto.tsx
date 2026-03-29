@@ -113,6 +113,29 @@ const Produto = () => {
                 {product.description}
               </p>
 
+              {product.variants && product.variants.length > 0 && (
+                <div className="mb-8">
+                  <h3 className="font-heading font-semibold text-lg mb-4">
+                    Medidas Disponíveis
+                  </h3>
+                  <div className="flex flex-wrap gap-3">
+                    {product.variants.map((variant, index) => (
+                      <button
+                        key={index}
+                        onClick={() => setSelectedVariant(index)}
+                        className={`px-4 py-2 rounded-lg border-2 font-medium transition-all ${
+                          selectedVariant === index
+                            ? "border-accent bg-accent text-accent-foreground"
+                            : "border-border hover:border-accent/50 text-foreground"
+                        }`}
+                      >
+                        {variant.label}
+                      </button>
+                    ))}
+                  </div>
+                </div>
+              )}
+
               {product.specifications && product.specifications.length > 0 && (
                 <div className="mb-8">
                   <h3 className="font-heading font-semibold text-lg mb-4">
