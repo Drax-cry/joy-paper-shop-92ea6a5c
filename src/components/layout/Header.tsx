@@ -159,8 +159,8 @@ const Header = () => {
             ))}
 
             {/* Mobile Products */}
-            <div className="border-t border-primary-foreground/10 pt-2 mt-2">
-              <span className="px-4 py-2 text-primary-foreground/70 text-sm font-medium">
+            <div className="border-t border-accent-foreground/10 pt-2 mt-2">
+              <span className="px-4 py-2 text-accent-foreground/70 text-sm font-medium">
                 {t("nav.products")}
               </span>
               {categories.map((category) => (
