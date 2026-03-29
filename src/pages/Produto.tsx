@@ -10,6 +10,7 @@ const Produto = () => {
   const { id } = useParams<{ id: string }>();
   const product = getProductById(id || "");
   const [selectedImage, setSelectedImage] = useState(0);
+  const [selectedVariant, setSelectedVariant] = useState(0);
   
   if (!product) {
     return (
