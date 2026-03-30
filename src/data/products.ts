@@ -30,7 +30,7 @@ export const categories: Category[] = [
     name: "Mascaramento Automotivo",
     slug: "mascaramento-automotivo",
     description: "Fitas, papéis e acessórios para mascaramento profissional",
-    image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop",
+    image: "/images/banners/mascaramento-automotivo.jpg",
     banner: "/images/banners/mascaramento-automotivo.jpg",
     icon: "Tape",
   },
