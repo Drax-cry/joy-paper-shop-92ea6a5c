@@ -298,6 +298,22 @@ export const products: Product[] = [
     category: "filtros-cabine",
     specifications: ["Modelo: FC-560G", "Classe: FS-EU5", "Certificação: UL-900 / EN779"],
   },
+  {
+    id: "f7",
+    name: "Filtro Plissado Sem Manta",
+    description: "Filtro plissado de alta eficiência sem manta para cabine de pintura. Excelente capacidade de retenção de partículas.",
+    image: "/images/filtros-cabine/filtro-plissado-sem-manta.png",
+    category: "filtros-cabine",
+    specifications: ["Tipo: Plissado", "Sem manta", "Alta eficiência de filtragem"],
+  },
+  {
+    id: "f8",
+    name: "Filtro Plissado Com Manta",
+    description: "Filtro plissado de alta eficiência com manta para cabine de pintura. Dupla camada para máxima retenção de partículas.",
+    image: "/images/filtros-cabine/filtro-plissado-com-manta.png",
+    category: "filtros-cabine",
+    specifications: ["Tipo: Plissado", "Com manta", "Dupla camada de filtragem"],
+  },
 
   // Plástico Filme e Capas
   {
