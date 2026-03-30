@@ -66,7 +66,7 @@ export const categories: Category[] = [
     name: "Plástico Filme e Capas",
     slug: "plastico-filme-capas",
     description: "Proteção completa para mascaramento de veículos",
-    image: "https://images.unsplash.com/photo-1558618047-3c8c76ca3f0c?w=400&h=300&fit=crop",
+    image: "/images/banners/plastico-filme-capas.jpg",
     banner: "/images/banners/plastico-filme-capas.jpg",
     icon: "Layers",
   },
