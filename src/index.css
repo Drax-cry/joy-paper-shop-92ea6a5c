@@ -32,8 +32,8 @@
     --muted: 210 20% 96%;
     --muted-foreground: 215 20% 45%;
 
-    /* Amarelo como accent (destaque) */
-    --accent: 45 100% 50%;
+    /* Amarelo como accent (destaque) - tom dourado da logo */
+    --accent: 48 85% 45%;
     --accent-foreground: 215 50% 15%;
 
     --destructive: 0 84% 60%;
