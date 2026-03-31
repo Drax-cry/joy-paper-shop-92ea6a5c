@@ -150,8 +150,12 @@ const Index = () => {
                 />
               </div>
               <div className="absolute -bottom-6 -left-6 bg-accent rounded-xl p-6 shadow-xl">
-                <p className="text-4xl font-heading font-bold text-accent-foreground">15+</p>
-                <p className="text-sm text-accent-foreground/80">{t("about.historyText").split(",")[0]}</p>
+                <p className="text-4xl font-heading font-bold text-accent-foreground">6+</p>
+                <p className="text-sm text-accent-foreground/80">Anos na Europa</p>
+              </div>
+              <div className="absolute -top-6 -right-6 bg-primary rounded-xl p-6 shadow-xl">
+                <p className="text-4xl font-heading font-bold text-accent">25+</p>
+                <p className="text-sm text-primary-foreground/80">Anos no Brasil</p>
               </div>
             </div>
           </div>
