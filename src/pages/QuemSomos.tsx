@@ -42,8 +42,6 @@ const QuemSomos = () => {
             <p>{t("about.historyText1")}</p>
             <p>{t("about.historyText2")}</p>
             <p>{t("about.historyText3")}</p>
-            <p className="font-semibold text-foreground">{t("about.historyText4")}</p>
-            <p className="italic text-foreground/80">{t("about.historyText5")}</p>
           </div>
         </div>
       </section>
