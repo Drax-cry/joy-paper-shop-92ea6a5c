@@ -10,8 +10,8 @@ const QuemSomos = () => {
     <Layout>
       {/* Hero Section */}
       <section className="relative bg-primary py-20 md:py-28 overflow-hidden">
-        <img src="/images/banners/quem-somos.jpg" alt="Brasil e Europa" className="absolute inset-0 w-full h-full object-cover opacity-40" />
-        <div className="absolute inset-0 bg-gradient-to-r from-primary via-primary/80 to-primary/60" />
+        <img src="/images/banners/quem-somos.jpg" alt="Brasil e Europa" className="absolute inset-0 w-full h-full object-cover opacity-70" />
+        <div className="absolute inset-0 bg-gradient-to-r from-primary/70 via-primary/50 to-primary/30" />
         <div className="container-custom relative">
           <div className="max-w-3xl animate-fade-in">
             <span className="inline-block px-4 py-1 bg-accent text-accent-foreground text-sm font-semibold rounded-full mb-6">
