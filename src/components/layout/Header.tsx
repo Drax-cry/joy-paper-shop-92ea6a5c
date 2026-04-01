@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { Menu, X, ChevronDown, Phone } from "lucide-react";
+import { Menu, X, ChevronDown, Phone, ExternalLink } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { Button } from "@/components/ui/button";
 import {
@@ -117,15 +117,16 @@ const Header = () => {
 
           {/* CTA Buttons */}
           <div className="hidden md:flex items-center gap-3">
-            <Button asChild variant="outline" className="border-accent-foreground/30 text-accent-foreground hover:bg-accent-foreground/10">
-              <a
-                href="https://www.alecpaper.com.br"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                🇧🇷 AlecPaper Brasil
-              </a>
-            </Button>
+            <a
+              href="https://www.alecpaper.com.br"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group flex items-center gap-2 px-4 py-2 rounded-full bg-green-600 hover:bg-green-700 text-white text-sm font-semibold shadow-md hover:shadow-lg transition-all duration-300 hover:scale-105"
+            >
+              <span className="text-base">🇧🇷</span>
+              <span>AlecPaper Brasil</span>
+              <ExternalLink className="h-3.5 w-3.5 opacity-70 group-hover:opacity-100 transition-opacity" />
+            </a>
             <Button asChild className="btn-accent">
               <a
                 href={`https://wa.me/${companyInfo.whatsapp}`}
