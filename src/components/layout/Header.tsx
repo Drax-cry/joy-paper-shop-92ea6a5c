@@ -115,8 +115,17 @@ const Header = () => {
             ))}
           </nav>
 
-          {/* CTA Button */}
-          <div className="hidden md:block">
+          {/* CTA Buttons */}
+          <div className="hidden md:flex items-center gap-3">
+            <Button asChild variant="outline" className="border-accent-foreground/30 text-accent-foreground hover:bg-accent-foreground/10">
+              <a
+                href="https://www.alecpaper.com.br"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                🇧🇷 AlecPaper Brasil
+              </a>
+            </Button>
             <Button asChild className="btn-accent">
               <a
                 href={`https://wa.me/${companyInfo.whatsapp}`}
