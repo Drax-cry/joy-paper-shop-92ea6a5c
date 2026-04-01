@@ -121,9 +121,8 @@ const Header = () => {
               href="https://www.alecpaper.com.br"
               target="_blank"
               rel="noopener noreferrer"
-              className="group flex items-center gap-2 px-4 py-2 rounded-full bg-green-600 hover:bg-green-700 text-white text-sm font-semibold shadow-md hover:shadow-lg transition-all duration-300 hover:scale-105"
+              className="group flex items-center gap-2 px-4 py-2 rounded-full bg-primary hover:bg-primary/80 text-primary-foreground text-sm font-semibold shadow-md hover:shadow-lg transition-all duration-300 hover:scale-105"
             >
-              <span className="text-base">🇧🇷</span>
               <span>AlecPaper Brasil</span>
               <ExternalLink className="h-3.5 w-3.5 opacity-70 group-hover:opacity-100 transition-opacity" />
             </a>
