@@ -102,21 +102,6 @@ const Index = () => {
             ))}
           </div>
 
-          <div className="grid grid-cols-2 md:grid-cols-5 gap-4">
-            {categories.slice(3).map((category) => (
-              <Link
-                key={category.id}
-                to={`/produtos/${category.slug}`}
-                className="group"
-              >
-                <Card className="card-hover text-center p-4">
-                  <h4 className="font-heading font-semibold text-sm group-hover:text-accent transition-colors">
-                    {category.name}
-                  </h4>
-                </Card>
-              </Link>
-            ))}
-          </div>
         </div>
       </section>
 
