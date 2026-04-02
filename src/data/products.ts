@@ -116,6 +116,11 @@ export const products: Product[] = [
     image: "/images/mascaramento/fita-amarela.jpg",
     category: "mascaramento-automotivo",
     specifications: ["Resistência: 100°C", "Cor: Amarela vibrante", "Marca: ALEC Europa"],
+    variants: [
+      { label: "24mm x 45m", value: "24x45" },
+      { label: "36mm x 45m", value: "36x45" },
+      { label: "48mm x 45m", value: "48x45" },
+    ],
   },
   {
     id: "m4",
