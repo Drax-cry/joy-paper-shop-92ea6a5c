@@ -117,7 +117,7 @@ const Index = () => {
                 {t("about.title")}
               </h2>
               <p className="text-muted-foreground mb-6">
-                {t("about.description")}
+                A Alec Europa nasce da expansão internacional da marca Alec, com mais de duas décadas de experiência em soluções para repintura automóvel e mascaramento. Levamos inovação, eficiência e confiança aos profissionais do setor europeu.
               </p>
               <Button asChild>
                 <Link to="/quem-somos">
