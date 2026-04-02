@@ -121,6 +121,7 @@ export const products: Product[] = [
     category: "mascaramento-automotivo",
     specifications: ["Resistência: 100°C", "Cor: Amarela vibrante", "Marca: ALEC Europa"],
     variants: [
+      { label: "18mm x 45m", value: "18x45" },
       { label: "24mm x 45m", value: "24x45" },
       { label: "36mm x 45m", value: "36x45" },
       { label: "48mm x 45m", value: "48x45" },
