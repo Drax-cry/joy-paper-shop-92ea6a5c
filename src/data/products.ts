@@ -122,6 +122,7 @@ export const products: Product[] = [
       { label: "24mm x 45m", value: "24x45" },
       { label: "36mm x 45m", value: "36x45" },
       { label: "48mm x 45m", value: "48x45" },
+      { label: "Outras medidas", value: "outras" },
     ],
   },
   {
