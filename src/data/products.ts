@@ -418,8 +418,8 @@ export const companyInfo = {
   name: "AlecEuropa",
   slogan: "Excelência em Mascaramento e Pintura Automotiva",
   description: "Há mais de 15 anos fornecendo os melhores produtos para profissionais de pintura automotiva.",
-  phone: "(11) 99999-9999",
-  whatsapp: "5511999999999",
+  phone: "+351 912 593 087",
+  whatsapp: "351912593087",
   email: "contato@aleceuropa.com.br",
   address: {
     street: "Rua dos Pintores, 123",
