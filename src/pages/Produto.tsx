@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link, useParams } from "react-router-dom";
-import { ChevronRight, Home, MessageCircle, ArrowLeft } from "lucide-react";
+import { ChevronRight, Home, Mail, ArrowLeft } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import Layout from "@/components/layout/Layout";
@@ -36,8 +36,9 @@ const Produto = () => {
   const variantText = product?.variants && product.variants.length > 0
     ? ` - Medida: ${product.variants[selectedVariant].label}`
     : "";
-  const whatsappMessage = encodeURIComponent(
-    `Olá! Gostaria de saber mais sobre o produto: ${product?.name}${variantText}`
+  const emailSubject = encodeURIComponent(`Orçamento - ${product?.name}${variantText}`);
+  const emailBody = encodeURIComponent(
+    `Olá!\n\nGostaria de solicitar um orçamento para o seguinte produto:\n\nProduto: ${product?.name}${variantText}\n\nAguardo o vosso contacto.\n\nObrigado.`
   );
 
   return (
@@ -161,11 +162,9 @@ const Produto = () => {
               <div className="flex flex-col sm:flex-row gap-4">
                 <Button asChild size="lg" className="btn-accent flex-1">
                   <a
-                    href={`https://wa.me/${companyInfo.whatsapp}?text=${whatsappMessage}`}
-                    target="_blank"
-                    rel="noopener noreferrer"
+                    href={`mailto:${companyInfo.email}?subject=${emailSubject}&body=${emailBody}`}
                   >
-                    <MessageCircle className="mr-2 h-5 w-5" />
+                    <Mail className="mr-2 h-5 w-5" />
                     Solicitar Orçamento
                   </a>
                 </Button>
