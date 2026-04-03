@@ -36,8 +36,9 @@ const Produto = () => {
   const variantText = product?.variants && product.variants.length > 0
     ? ` - Medida: ${product.variants[selectedVariant].label}`
     : "";
-  const whatsappMessage = encodeURIComponent(
-    `Olá! Gostaria de saber mais sobre o produto: ${product?.name}${variantText}`
+  const emailSubject = encodeURIComponent(`Orçamento - ${product?.name}${variantText}`);
+  const emailBody = encodeURIComponent(
+    `Olá!\n\nGostaria de solicitar um orçamento para o seguinte produto:\n\nProduto: ${product?.name}${variantText}\n\nAguardo o vosso contacto.\n\nObrigado.`
   );
 
   return (
