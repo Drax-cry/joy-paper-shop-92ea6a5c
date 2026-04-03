@@ -128,9 +128,7 @@ const Header = () => {
             </a>
             <Button asChild className="btn-accent">
               <a
-                href={`https://wa.me/${companyInfo.whatsapp}`}
-                target="_blank"
-                rel="noopener noreferrer"
+                href={`mailto:${companyInfo.email}?subject=${encodeURIComponent('Pedido de Orçamento')}`}
               >
                 {t("nav.requestQuote")}
               </a>
