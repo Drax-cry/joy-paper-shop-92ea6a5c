@@ -102,11 +102,11 @@ const Categoria = () => {
                       className="group"
                     >
                       <Card className="overflow-hidden card-hover h-full">
-                        <div className="aspect-square overflow-hidden">
+                        <div className="aspect-square overflow-hidden bg-muted/30">
                           <img
                             src={product.image}
                             alt={product.name}
-                            className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                            className="w-full h-full object-contain p-4 transition-transform duration-500 group-hover:scale-110"
                           />
                         </div>
                         <CardContent className="p-4">
