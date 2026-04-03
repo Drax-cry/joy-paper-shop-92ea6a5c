@@ -162,11 +162,9 @@ const Produto = () => {
               <div className="flex flex-col sm:flex-row gap-4">
                 <Button asChild size="lg" className="btn-accent flex-1">
                   <a
-                    href={`https://wa.me/${companyInfo.whatsapp}?text=${whatsappMessage}`}
-                    target="_blank"
-                    rel="noopener noreferrer"
+                    href={`mailto:${companyInfo.email}?subject=${emailSubject}&body=${emailBody}`}
                   >
-                    <MessageCircle className="mr-2 h-5 w-5" />
+                    <Mail className="mr-2 h-5 w-5" />
                     Solicitar Orçamento
                   </a>
                 </Button>

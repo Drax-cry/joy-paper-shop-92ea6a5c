@@ -277,9 +277,7 @@ const Index = () => {
           </p>
           <Button asChild size="lg" className="btn-accent text-lg px-8">
             <a
-              href={`https://wa.me/${companyInfo.whatsapp}`}
-              target="_blank"
-              rel="noopener noreferrer"
+              href={`mailto:${companyInfo.email}?subject=${encodeURIComponent('Pedido de Orçamento')}&body=${encodeURIComponent('Olá!\n\nGostaria de solicitar um orçamento.\n\nObrigado.')}`}
             >
               {t("nav.requestQuote")}
               <ArrowRight className="ml-2 h-5 w-5" />
