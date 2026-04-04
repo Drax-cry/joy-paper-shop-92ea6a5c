@@ -305,11 +305,11 @@ export const products: Product[] = [
   // Filtros para Cabine
   {
     id: "f1",
-    name: "Filtro para Cabine de Pintura",
-    description: "Filtro de fibra de vidro de alta eficiência para cabine de pintura. Disponível em diversas medidas de largura.",
+    name: "Filtro de Chão para Cabine de Pintura",
+    description: "Filtro tipo manta, com meio filtrante em fibras de vidro de densidade progressiva, não propaga fogo, para retenção de névoa de tinta, modelo FV-500.",
     image: "/images/filtros-cabine/filtro-cabine.jpg",
     category: "filtros-cabine",
-    specifications: ["Material: Fibra de vidro", "Eficiência: Alta", "Diversas larguras disponíveis"],
+    specifications: ["Vazão: 7.200m³/h/m²", "Eficiência de retenção de Over Spray: 94,0%", "Perda de Pressão Inicial: 1,5 mmCA", "Perda de Pressão Final de Pó: 25mmCA", "Perda de Pressão Final de Tinta: 25mmCA", "Poder de Acumulação de Pó: 1.491,84g/m²", "Poder de Acumulação de Tinta: 3.413,5g/m²"],
     variants: [
       { label: "1 metro", value: "1m" },
       { label: "80cm", value: "80cm" },
