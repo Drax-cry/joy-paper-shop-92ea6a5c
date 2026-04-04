@@ -364,8 +364,8 @@ export const products: Product[] = [
   },
   {
     id: "p3",
-    name: "Capa de Banco Descartável",
-    description: "Capa plástica descartável para proteção de bancos de veículos durante serviços de pintura e manutenção.",
+    name: "Rolo de Capa para Banco",
+    description: "Proteção para bancos de veículos durante serviços de pintura e manutenção.",
     image: "/images/plastico-filme/capa-banco.jpg",
     category: "plastico-filme-capas",
     specifications: ["Material: Plástico", "Tipo: Descartável", "Uso: Proteção de bancos"],
