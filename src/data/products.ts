@@ -424,7 +424,7 @@ export const companyInfo = {
   description: "Há mais de 15 anos fornecendo os melhores produtos para profissionais de pintura automotiva.",
   phone: "+351 912 593 087",
   whatsapp: "351912593087",
-  email: "contato@aleceuropa.com.br",
+  email: "geral@aleceuropa.pt",
   address: {
     street: "Rua dos Pintores, 123",
     neighborhood: "Centro",
