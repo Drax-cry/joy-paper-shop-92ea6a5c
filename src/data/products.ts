@@ -116,10 +116,10 @@ export const products: Product[] = [
   {
     id: "m3",
     name: "Fita Premium 100 Graus ALEC Europa",
-    description: "Fita de mascaramento premium com resistência a temperaturas de até 100°C. Alta aderência e remoção limpa.",
+    description: "Fita para Mascarar de alta temperatura produzida em papel semi-crepe e adesivo de borracha natural. É adequada para pintura em spray com ciclos de secagem a altas temperaturas de até 110°C, permitindo sobreposição da fita com papel e filme de mascarar com excelente poder de fixação e adaptando-se à maioria das superfícies. O suporte colorido especial melhora a visibilidade durante o processo de pintura e mascara, facilitando a remoção limpa em até 3 dias.",
     image: "/images/mascaramento/fita-amarela.jpg",
     category: "mascaramento-automotivo",
-    specifications: ["Resistência: 100°C", "Cor: Amarela vibrante", "Marca: ALEC Europa"],
+    specifications: ["Resistência: 110°C", "Cor: Amarela", "Marca: ALEC Europa"],
     variants: [
       { label: "18mm x 45m", value: "18x45" },
       { label: "24mm x 45m", value: "24x45" },
