@@ -346,8 +346,8 @@ export const products: Product[] = [
   // Plástico Filme e Capas
   {
     id: "p1",
-    name: "Masking Film ALEC Europa 4m x 300m",
-    description: "Filme plástico antiestático para mascaramento automotivo. Marca ALEC Europa.",
+    name: "Filme Eletrostático ALEC 4m x 300m",
+    description: "Com propriedades eletrostáticas, o Filme Plástico ALEC Europa é fácil de manusear e usar. Uma proteção rápida e fácil para proteção na hora da pintura ou nas áreas externas para não contaminar o veículo com poeira úmida ou seca. Nosso filme tem o tratamento corona que aumenta absorção da tinta ou verniz, não deixando passar para peça e não deixa escorrer. Produzido com Polietileno de alta densidade 9 mic m² transparente, o Filme ALEC tem alta resistência a tensões mecânicas e a altas temperaturas do interior da cabine de pintura.",
     image: "/images/plastico-filme/masking-film-4x300.jpg",
     images: ["/images/plastico-filme/masking-film-4x300.jpg", "/images/plastico-filme/masking-film-plastico.png"],
     category: "plastico-filme-capas",
@@ -355,8 +355,8 @@ export const products: Product[] = [
   },
   {
     id: "p2",
-    name: "Masking Film ALEC Europa 4m x 150m",
-    description: "Filme plástico antiestático para mascaramento automotivo. Marca ALEC Europa.",
+    name: "Filme Eletrostático ALEC 4m x 150m",
+    description: "Com propriedades eletrostáticas, o Filme Plástico ALEC Europa é fácil de manusear e usar. Uma proteção rápida e fácil para proteção na hora da pintura ou nas áreas externas para não contaminar o veículo com poeira úmida ou seca. Nosso filme tem o tratamento corona que aumenta absorção da tinta ou verniz, não deixando passar para peça e não deixa escorrer. Produzido com Polietileno de alta densidade 9 mic m² transparente, o Filme ALEC tem alta resistência a tensões mecânicas e a altas temperaturas do interior da cabine de pintura.",
     image: "/images/plastico-filme/masking-film-4x150.png",
     images: ["/images/plastico-filme/masking-film-4x150.png", "/images/plastico-filme/masking-film-plastico.png"],
     category: "plastico-filme-capas",
