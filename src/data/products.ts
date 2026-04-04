@@ -101,7 +101,7 @@ export const products: Product[] = [
   {
     id: "m2",
     name: "Fita Amarela 80 Graus ALEC Europa",
-    description: "Fita de mascaramento amarela com resistência a temperaturas de até 80°C. Ideal para pintura automotiva geral.",
+    description: "Fita adesiva automotiva profissional com papel crepe e adesivo de borracha natural, projetada para qualquer tipo de pintura e aplicações com ciclos de secagem em alta temperatura de até 80°C (60 min.). Nossa Fita Adesiva da ALEC possui alta adaptabilidade a superfícies irregulares e garante bordas limpas. Apresenta excelente sobreposição com papel e filme de mascaramento, com boa aderência. Remoção fácil e limpa, sem deixar resíduos de adesivo na superfície de aplicação.",
     image: "/images/mascaramento/fita-amarela-clara.jpg",
     category: "mascaramento-automotivo",
     specifications: ["Resistência: 80°C", "Cor: Amarela", "Marca: ALEC Europa"],
