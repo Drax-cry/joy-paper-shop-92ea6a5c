@@ -322,10 +322,10 @@ export const products: Product[] = [
   {
     id: "f6",
     name: "Filtro de Teto para Cabine de Pintura",
-    description: "Filtro de teto de alta eficiência para cabine de pintura. Filtragem superior para garantir acabamento perfeito.",
+    description: "Elemento filtrante para ser o último na sequência de filtragem no Insuflamento da cabine de pintura, quando é necessário um alto grau de retenção de poeiras. Desenvolvido com Fibras sintéticas longas e com Densidade Progressiva. Toda sua camada é impregnada com adesivo liquido não secativo, possibilitando maior eficiência na retenção de micropartículas. Fazendo uma distribuição homogênea do ar dentro da Cabine.",
     image: "/images/filtros-cabine/filtro-teto.jpg",
     category: "filtros-cabine",
-    specifications: ["Modelo: FC-560G", "Classe: FS-EU5", "Certificação: UL-900 / EN779"],
+    specifications: ["Classe de Filtragem: M5", "Velocidade Nominal: 0,25m/s", "Fluxo Nominal: 900m³/h", "Resistência Inicial: 25Pa", "Resistência Final: 450Pa"],
   },
   {
     id: "f7",
