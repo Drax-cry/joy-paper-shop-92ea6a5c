@@ -86,10 +86,10 @@ export const products: Product[] = [
   {
     id: "m1",
     name: "Papel de Mascaramento ALEC Europa",
-    description: "Papel kraft para mascaramento automotivo de alta gramatura. Ideal para proteção durante o processo de pintura.",
+    description: "Produzido com Celulose pura com 40g m², o Papel para Mascaramento ALEC é referência no mercado de repintura. Resistente a solventes, tintas e vernizes e com grande resistência mecânica (não arrebenta) e não desprende pó, é o papel com a melhor qualidade no mercado Europeu.",
     image: "/images/mascaramento/fita-marrom.jpg",
     category: "mascaramento-automotivo",
-    specifications: ["Material: Papel kraft", "Alta gramatura", "Uso: Mascaramento automotivo"],
+    specifications: ["Material: Papel Kraft 40g m²", "Alta resistência mecânica (não arrebenta)", "Uso: Isolamento, para pinturas de carros, imobiliária, naval e industrial"],
     variants: [
       { label: "18mm x 45m", value: "18x45" },
       { label: "24mm x 45m", value: "24x45" },
