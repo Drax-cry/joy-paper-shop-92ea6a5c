@@ -70,15 +70,6 @@ export const categories: Category[] = [
     banner: "/images/banners/plastico-filme-capas.jpg",
     icon: "Layers",
   },
-  {
-    id: "8",
-    name: "Polidores",
-    slug: "polidores",
-    description: "Compostos e polidores para acabamento perfeito",
-    image: "https://images.unsplash.com/photo-1600880292089-90a7e086ee0c?w=400&h=300&fit=crop",
-    banner: "/images/banners/polidores-new.jpg",
-    icon: "Sparkles",
-  },
 ];
 
 export const products: Product[] = [
@@ -379,31 +370,15 @@ export const products: Product[] = [
     category: "plastico-filme-capas",
     specifications: ["Material: Plástico stretch", "Aplicador manual incluso", "Uso: Proteção de volantes"],
   },
-  
-  // Polidores
+
+  // Massa de Polir
   {
-    id: "po1",
-    name: "Polidor de Corte",
-    description: "Composto polidor para remoção de riscos profundos.",
+    id: "d6",
+    name: "Massa de Polir",
+    description: "Massa de polir profissional para acabamento automotivo.",
     image: "/images/polidores/betume-poliester.jpg",
-    category: "polidores",
-    specifications: ["Volume: 500ml", "Abrasividade: Alta", "Uso: Profissional"],
-  },
-  {
-    id: "po2",
-    name: "Polidor de Refino",
-    description: "Composto polidor para acabamento intermediário.",
-    image: "/images/polidores/betume-poliester.jpg",
-    category: "polidores",
-    specifications: ["Volume: 500ml", "Abrasividade: Média", "Uso: Profissional"],
-  },
-  {
-    id: "po3",
-    name: "Lustrador Final",
-    description: "Composto para brilho final e proteção.",
-    image: "/images/polidores/betume-poliester.jpg",
-    category: "polidores",
-    specifications: ["Volume: 500ml", "Abrasividade: Baixa", "Uso: Acabamento"],
+    category: "diversos",
+    specifications: ["Uso: Profissional", "Tipo: Massa de polir"],
   },
 ];
 
