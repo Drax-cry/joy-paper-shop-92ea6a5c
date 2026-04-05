@@ -427,11 +427,11 @@ export const companyInfo = {
   whatsapp: "351912593087",
   email: "geral@aleceuropa.pt",
   address: {
-    street: "Rua dos Pintores, 123",
-    neighborhood: "Centro",
-    city: "São Paulo",
-    state: "SP",
-    zip: "01234-567",
+    street: "Travessa de São José, Número 11",
+    neighborhood: "Zona Industrial de Oleiros",
+    city: "Oleiros Vvd",
+    state: "",
+    zip: "4730-325",
   },
   socialMedia: {
     instagram: "https://instagram.com/aleceuropa",
