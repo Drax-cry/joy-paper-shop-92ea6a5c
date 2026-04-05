@@ -252,7 +252,7 @@ const Index = () => {
 
             <div className="aspect-video lg:aspect-square rounded-2xl overflow-hidden bg-muted">
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.1975!2d-46.6388!3d-23.5505!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjPCsDMzJzAxLjgiUyA0NsKwMzgnMTkuNyJX!5e0!3m2!1spt-BR!2sbr!4v1234567890"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2983.295443967461!2d-8.501708200000001!3d41.606122500000005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd25aab4bea0bd7b%3A0x168673feec6d446e!2sTv.%20De%20S%C3%A3o%20Jos%C3%A9%2011%2C%204730-325!5e0!3m2!1spt-PT!2spt!4v1775413455238!5m2!1spt-PT!2spt"
                 width="100%"
                 height="100%"
                 style={{ border: 0 }}
@@ -260,6 +260,7 @@ const Index = () => {
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
                 title="Localização AlecEuropa"
+                
               />
             </div>
           </div>
