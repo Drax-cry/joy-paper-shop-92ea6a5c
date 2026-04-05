@@ -18,7 +18,7 @@ const Contato = () => {
     name: "",
     email: "",
     phone: "",
-    cnpj: "",
+    nif: "",
     message: "",
   });
 
