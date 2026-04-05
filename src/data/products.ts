@@ -422,7 +422,7 @@ export const getCategoryBySlug = (slug: string): Category | undefined => {
 export const companyInfo = {
   name: "AlecEuropa",
   slogan: "Excelência em Mascaramento e Pintura Automotiva",
-  description: "Há mais de 15 anos fornecendo os melhores produtos para profissionais de pintura automotiva.",
+  description: "Há mais de 25 anos fornecendo os melhores produtos de mascaramento para profissionais de pintura de automoveis.",
   phone: "+351 912 593 087",
   whatsapp: "351912593087",
   email: "geral@aleceuropa.pt",
