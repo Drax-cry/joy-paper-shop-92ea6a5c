@@ -43,7 +43,7 @@ const Contato = () => {
           name: formData.name,
           email: formData.email,
           phone: formData.phone,
-          cnpj: formData.cnpj,
+          nif: formData.nif,
           message: formData.message,
           _replyto: formData.email,
           _subject: `Nova mensagem de contato de ${formData.name}`,
@@ -60,7 +60,7 @@ const Contato = () => {
           name: "",
           email: "",
           phone: "",
-          cnpj: "",
+          nif: "",
           message: "",
         });
       } else {
@@ -229,11 +229,11 @@ const Contato = () => {
                         />
                       </div>
                       <div className="space-y-2">
-                        <Label htmlFor="cnpj">{t("contact.form.cnpj")}</Label>
+                        <Label htmlFor="nif">{t("contact.form.cnpj")}</Label>
                         <Input
-                          id="cnpj"
-                          name="cnpj"
-                          value={formData.cnpj}
+                          id="nif"
+                          name="nif"
+                          value={formData.nif}
                           onChange={handleChange}
                           placeholder={t("contact.form.cnpjPlaceholder")}
                         />
