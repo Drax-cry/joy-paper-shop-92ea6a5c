@@ -56,7 +56,7 @@ const Header = () => {
             <img src="/images/logo-alec.png" alt="AlecEuropa" className="h-10 w-10 rounded-lg object-cover" />
             <div className="hidden sm:block">
               <h1 className="text-2xl md:text-3xl font-heading font-bold text-accent-foreground">
-                {companyInfo.name}
+                ALEC EUROPA
               </h1>
               <p className="text-xs text-accent-foreground/70">Mascaramento & Pintura</p>
             </div>
