@@ -9,8 +9,8 @@
   },
   "hero": {
     "badge": "Qualité et Tradition",
-    "title": "Excellence en Masquage et Peinture Automobile",
-    "subtitle": "Depuis plus de 15 ans, nous fournissons les meilleurs produits aux professionnels de la peinture automobile.",
+    "title": "Excellence en Masquage de Peinture Automobile",
+    "subtitle": "Depuis plus de 25 ans, nous fournissons les meilleurs produits de masquage pour les professionnels de la peinture automobile.",
     "cta": "Découvrez Nos Produits",
     "contact": "Contactez-Nous"
   },
@@ -28,24 +28,33 @@
     "polidores": "Produits de Polissage"
   },
   "about": {
-    "badge": "À Propos",
+    "badge": "Plus de deux décennies sur le marché",
     "title": "Qui Sommes-Nous",
-    "subtitle": "Découvrez notre histoire et notre engagement envers la qualité",
-    "description": "Nous sommes une entreprise spécialisée dans la fourniture de matériaux de haute qualité pour la peinture automobile. Notre mission est de fournir aux professionnels les meilleurs outils et fournitures pour obtenir des résultats exceptionnels.",
+    "subtitle": "Apporter innovation, efficacité et confiance aux professionnels du masquage automobile en Europe.",
+    "description": "Solutions de qualité pour la repeinture et le masquage automobile",
     "learnMore": "En Savoir Plus",
     "history": "Notre Histoire",
-    "historyText": "Fondée il y a plus de 15 ans, AlecEuropa est née d'une passion pour l'excellence en peinture automobile.",
+    "historyTitle": "Alec Europa",
+    "historyText1": "Alec Europa naît de l'expansion internationale de la marque Alec, une entreprise avec plus de deux décennies d'expérience dans le secteur des solutions de repeinture et de masquage automobile. Notre parcours a commencé avec l'engagement d'offrir des produits de qualité et, au fil des années, nous nous sommes consolidés comme une référence sur le marché.",
+    "historyText2": "Avec notre arrivée sur le marché européen, Alec Europa a pour objectif d'apporter innovation, efficacité et confiance aux professionnels du masquage automobile. Nous travaillons quotidiennement pour développer des solutions qui optimisent les processus de production, garantissant performance, sécurité et excellence des résultats.",
+    "historyText3": "Nous croyons que le succès réside dans les relations que nous construisons. C'est pourquoi nous valorisons la proximité avec nos clients, en offrant un service personnalisé et des produits qui répondent à leurs besoins réels.",
+    "historyText4": "",
+    "historyText5": "",
     "mission": "Mission",
-    "missionText": "Fournir des produits de haute qualité qui permettent aux professionnels d'obtenir des résultats exceptionnels.",
+    "missionText": "Fournir des produits de haute qualité, en promouvant des relations de confiance et de professionnalisme.",
     "vision": "Vision",
-    "visionText": "Être une référence nationale en matière de produits de masquage et de peinture automobile.",
+    "visionText": "Être une référence sur le marché européen, en nous distinguant par l'innovation, la qualité et l'engagement.",
     "values": "Valeurs",
-    "valuesText": "Qualité, engagement, innovation et respect du client.",
+    "valuesText": "Honnêteté, transparence, dévouement et excellence — des principes qui soutiennent tout ce que nous faisons.",
     "differentials": "Nos Atouts",
     "differential1": "Produits de Haute Qualité",
     "differential2": "Service Personnalisé",
     "differential3": "Livraison Rapide",
-    "differential4": "Prix Compétitifs"
+    "differential4": "Référence Nationale",
+    "yearsExperience": "Années d'Expérience",
+    "satisfiedClients": "Clients Satisfaits",
+    "availableProducts": "Produits Disponibles",
+    "satisfaction": "Satisfaction"
   },
   "products": {
     "title": "Produits en Vedette",
@@ -102,7 +111,7 @@
     "pages": "pages"
   },
   "footer": {
-    "description": "Depuis plus de 25 ans, nous fournissons les meilleurs produits de masquage aux professionnels de la peinture automobile.",
+    "description": "Depuis plus de 25 ans, nous fournissons les meilleurs produits de masquage pour les professionnels de la peinture automobile.",
     "categories": "Catégories",
     "quickLinks": "Liens Rapides",
     "contactUs": "Contactez-Nous",
