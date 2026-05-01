@@ -27,6 +27,58 @@
     "plastico": "Plastic Film and Covers",
     "polidores": "Polishers"
   },
+  "categoryDescriptions": {
+    "mascaramento": "Tapes, papers and accessories for professional masking",
+    "boinas": "Buffing pads for automotive polishing and finishing",
+    "diversos": "Complementary products for automotive painting",
+    "filtros": "High-efficiency filters for paint booths",
+    "plastico": "Complete protection for vehicle masking"
+  },
+  "categoryPage": {
+    "notFound": "Category not found",
+    "backHome": "Back to home page",
+    "sidebar": "Categories",
+    "productsCount_one": "{{count}} product found",
+    "productsCount_other": "{{count}} products found",
+    "noProducts": "No products found in this category."
+  },
+  "productPage": {
+    "notFound": "Product not found",
+    "backHome": "Back to home page",
+    "backToCategory": "Back to category",
+    "availableSizes": "Available Sizes",
+    "specifications": "Specifications",
+    "requestQuote": "Request Quote",
+    "call": "Call",
+    "related": "Related Products",
+    "emailSubject": "Quote",
+    "emailSize": "Size",
+    "emailGreeting": "Hello!",
+    "emailIntro": "I would like to request a quote for the following product:",
+    "emailProduct": "Product",
+    "emailFooter": "I look forward to your reply.",
+    "emailThanks": "Thank you."
+  },
+  "home": {
+    "yearsEurope": "Years in Europe",
+    "yearsBrazil": "Years in Brazil",
+    "viewMaps": "View on Google Maps",
+    "aboutShort": "Alec Europa is born from the international expansion of the Alec brand, with over two decades of experience in automotive repainting and masking solutions. We bring innovation, efficiency and trust to professionals across the European industry."
+  },
+  "quemSomos": {
+    "guideTitle": "What guides us",
+    "guideSubtitle": "The pillars that sustain our presence in the European market",
+    "differentialsSubtitle": "What sets us apart in the market",
+    "ctaTitle": "Ready to work with us?",
+    "ctaText": "Get in touch and discover how Alec Europa can help your business with quality products."
+  },
+  "whatsapp": {
+    "message": "Hello! I would like to know more about your products.",
+    "label": "Contact Us"
+  },
+  "header": {
+    "tagline": "Masking & Painting"
+  },
   "about": {
     "badge": "Over two decades in the market",
     "title": "Who We Are",
@@ -115,7 +167,9 @@
     "categories": "Categories",
     "quickLinks": "Quick Links",
     "contactUs": "Contact Us",
-    "rights": "All rights reserved."
+    "rights": "All rights reserved.",
+    "tagline": "Masking & Painting",
+    "developed": "Made with ❤️ for paint professionals"
   },
   "common": {
     "required": "Required",
