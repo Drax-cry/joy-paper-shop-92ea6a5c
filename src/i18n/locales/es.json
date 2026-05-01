@@ -27,6 +27,58 @@
     "plastico": "Película Plástica y Fundas",
     "polidores": "Pulidores"
   },
+  "categoryDescriptions": {
+    "mascaramento": "Cintas, papeles y accesorios para enmascarado profesional",
+    "boinas": "Esponjas para pulido y acabado automotriz",
+    "diversos": "Productos complementarios para pintura automotriz",
+    "filtros": "Filtros de alta eficiencia para cabinas de pintura",
+    "plastico": "Protección completa para enmascarado de vehículos"
+  },
+  "categoryPage": {
+    "notFound": "Categoría no encontrada",
+    "backHome": "Volver a la página principal",
+    "sidebar": "Categorías",
+    "productsCount_one": "{{count}} producto encontrado",
+    "productsCount_other": "{{count}} productos encontrados",
+    "noProducts": "No se encontraron productos en esta categoría."
+  },
+  "productPage": {
+    "notFound": "Producto no encontrado",
+    "backHome": "Volver a la página principal",
+    "backToCategory": "Volver a la categoría",
+    "availableSizes": "Medidas Disponibles",
+    "specifications": "Especificaciones",
+    "requestQuote": "Solicitar Presupuesto",
+    "call": "Llamar",
+    "related": "Productos Relacionados",
+    "emailSubject": "Presupuesto",
+    "emailSize": "Medida",
+    "emailGreeting": "¡Hola!",
+    "emailIntro": "Me gustaría solicitar un presupuesto para el siguiente producto:",
+    "emailProduct": "Producto",
+    "emailFooter": "Espero su contacto.",
+    "emailThanks": "Gracias."
+  },
+  "home": {
+    "yearsEurope": "Años en Europa",
+    "yearsBrazil": "Años en Brasil",
+    "viewMaps": "Ver en Google Maps",
+    "aboutShort": "Alec Europa nace de la expansión internacional de la marca Alec, con más de dos décadas de experiencia en soluciones para repintura y enmascarado automotriz. Llevamos innovación, eficiencia y confianza a los profesionales del sector europeo."
+  },
+  "quemSomos": {
+    "guideTitle": "Lo que nos guía",
+    "guideSubtitle": "Los pilares que sustentan nuestra actuación en el mercado europeo",
+    "differentialsSubtitle": "Lo que nos diferencia en el mercado",
+    "ctaTitle": "¿Listo para trabajar con nosotros?",
+    "ctaText": "Póngase en contacto y descubra cómo Alec Europa puede ayudar a su negocio con productos de calidad."
+  },
+  "whatsapp": {
+    "message": "¡Hola! Me gustaría saber más sobre los productos.",
+    "label": "Contáctenos"
+  },
+  "header": {
+    "tagline": "Enmascarado y Pintura"
+  },
   "about": {
     "badge": "Más de dos décadas en el mercado",
     "title": "Quiénes Somos",
@@ -115,7 +167,9 @@
     "categories": "Categorías",
     "quickLinks": "Enlaces Rápidos",
     "contactUs": "Contáctenos",
-    "rights": "Todos los derechos reservados."
+    "rights": "Todos los derechos reservados.",
+    "tagline": "Enmascarado y Pintura",
+    "developed": "Hecho con ❤️ para profesionales de pintura"
   },
   "common": {
     "required": "Obligatorio",
