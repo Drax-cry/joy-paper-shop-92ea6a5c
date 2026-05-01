@@ -76,10 +76,6 @@
     "message": "Olá! Gostaria de saber mais sobre os produtos.",
     "label": "Fale Conosco"
   },
-  "footer": {
-    "tagline": "Mascaramento & Pintura",
-    "developed": "Desenvolvido com ❤️ para profissionais de pintura"
-  },
   "header": {
     "tagline": "Mascaramento & Pintura"
   },
@@ -171,7 +167,9 @@
     "categories": "Categorias",
     "quickLinks": "Links Rápidos",
     "contactUs": "Fale Conosco",
-    "rights": "Todos os direitos reservados."
+    "rights": "Todos os direitos reservados.",
+    "tagline": "Mascaramento & Pintura",
+    "developed": "Desenvolvido com ❤️ para profissionais de pintura"
   },
   "common": {
     "required": "Obrigatório",
