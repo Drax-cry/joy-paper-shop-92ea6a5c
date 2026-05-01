@@ -1,12 +1,15 @@
 import { useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { ChevronRight, Home, Mail, ArrowLeft } from "lucide-react";
+import { useTranslation } from "react-i18next";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import Layout from "@/components/layout/Layout";
 import { getProductById, getProductsByCategory, companyInfo } from "@/data/products";
+import { categoryNameKey } from "@/lib/categoryI18n";
 
 const Produto = () => {
+  const { t } = useTranslation();
   const { id } = useParams<{ id: string }>();
   const product = getProductById(id || "");
   const [selectedImage, setSelectedImage] = useState(0);
@@ -17,9 +20,9 @@ const Produto = () => {
       <Layout>
         <div className="section-padding">
           <div className="container-custom text-center">
-            <h1 className="text-3xl font-heading font-bold mb-4">Produto não encontrado</h1>
+            <h1 className="text-3xl font-heading font-bold mb-4">{t("productPage.notFound")}</h1>
             <Link to="/" className="text-accent hover:underline">
-              Voltar para a página inicial
+              {t("productPage.backHome")}
             </Link>
           </div>
         </div>
@@ -34,11 +37,11 @@ const Produto = () => {
     .slice(0, 4);
 
   const variantText = product?.variants && product.variants.length > 0
-    ? ` - Medida: ${product.variants[selectedVariant].label}`
+    ? ` - ${t("productPage.emailSize")}: ${product.variants[selectedVariant].label}`
     : "";
-  const emailSubject = encodeURIComponent(`Orçamento - ${product?.name}${variantText}`);
+  const emailSubject = encodeURIComponent(`${t("productPage.emailSubject")} - ${product?.name}${variantText}`);
   const emailBody = encodeURIComponent(
-    `Olá!\n\nGostaria de solicitar um orçamento para o seguinte produto:\n\nProduto: ${product?.name}${variantText}\n\nAguardo o vosso contacto.\n\nObrigado.`
+    `${t("productPage.emailGreeting")}\n\n${t("productPage.emailIntro")}\n\n${t("productPage.emailProduct")}: ${product?.name}${variantText}\n\n${t("productPage.emailFooter")}\n\n${t("productPage.emailThanks")}`
   );
 
   return (
@@ -49,14 +52,14 @@ const Produto = () => {
           <nav className="flex items-center gap-2 text-sm text-muted-foreground">
             <Link to="/" className="hover:text-accent transition-colors flex items-center gap-1">
               <Home className="h-4 w-4" />
-              Início
+              {t("nav.home")}
             </Link>
             <ChevronRight className="h-4 w-4" />
             <Link
               to={`/produtos/${product.category}`}
               className="hover:text-accent transition-colors"
             >
-              {product.category.split("-").map((word) => word.charAt(0).toUpperCase() + word.slice(1)).join(" ")}
+              {t(categoryNameKey(product.category))}
             </Link>
             <ChevronRight className="h-4 w-4" />
             <span className="text-foreground">{product.name}</span>
@@ -72,7 +75,7 @@ const Produto = () => {
             className="inline-flex items-center gap-2 text-muted-foreground hover:text-accent transition-colors mb-8"
           >
             <ArrowLeft className="h-4 w-4" />
-            Voltar para categoria
+            {t("productPage.backToCategory")}
           </Link>
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
@@ -120,7 +123,7 @@ const Produto = () => {
               {product.variants && product.variants.length > 0 && (
                 <div className="mb-8">
                   <h3 className="font-heading font-semibold text-lg mb-4">
-                    Medidas Disponíveis
+                    {t("productPage.availableSizes")}
                   </h3>
                   <div className="flex flex-wrap gap-3">
                     {product.variants.map((variant, index) => (
@@ -143,7 +146,7 @@ const Produto = () => {
               {product.specifications && product.specifications.length > 0 && (
                 <div className="mb-8">
                   <h3 className="font-heading font-semibold text-lg mb-4">
-                    Especificações
+                    {t("productPage.specifications")}
                   </h3>
                   <ul className="space-y-2">
                     {product.specifications.map((spec, index) => (
@@ -165,12 +168,12 @@ const Produto = () => {
                     href={`mailto:${companyInfo.email}?subject=${emailSubject}&body=${emailBody}`}
                   >
                     <Mail className="mr-2 h-5 w-5" />
-                    Solicitar Orçamento
+                    {t("productPage.requestQuote")}
                   </a>
                 </Button>
                 <Button asChild size="lg" variant="outline" className="flex-1">
                   <a href={`tel:${companyInfo.phone}`}>
-                    Ligar: {companyInfo.phone}
+                    {t("productPage.call")}: {companyInfo.phone}
                   </a>
                 </Button>
               </div>
@@ -184,7 +187,7 @@ const Produto = () => {
         <section className="section-padding bg-secondary">
           <div className="container-custom">
             <h2 className="text-2xl font-heading font-bold mb-8">
-              Produtos Relacionados
+              {t("productPage.related")}
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
               {relatedProducts.map((relatedProduct) => (

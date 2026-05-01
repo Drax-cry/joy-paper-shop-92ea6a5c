@@ -56,11 +56,11 @@ const QuemSomos = () => {
             <div className="grid grid-cols-2 gap-6">
               <div className="bg-primary rounded-2xl p-8 text-center shadow-xl">
                 <p className="text-5xl font-heading font-bold text-accent mb-2">25+</p>
-                <p className="text-primary-foreground/80 text-sm">Anos no Brasil</p>
+                <p className="text-primary-foreground/80 text-sm">{t("home.yearsBrazil")}</p>
               </div>
               <div className="bg-accent rounded-2xl p-8 text-center shadow-xl">
                 <p className="text-5xl font-heading font-bold text-accent-foreground mb-2">6+</p>
-                <p className="text-accent-foreground/80 text-sm">Anos na Europa</p>
+                <p className="text-accent-foreground/80 text-sm">{t("home.yearsEurope")}</p>
               </div>
               <div className="bg-secondary rounded-2xl p-8 text-center shadow-xl col-span-2">
                 <p className="text-5xl font-heading font-bold text-accent mb-2">500+</p>
@@ -76,10 +76,10 @@ const QuemSomos = () => {
         <div className="container-custom">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-heading font-bold text-foreground mb-4">
-              O que nos guia
+              {t("quemSomos.guideTitle")}
             </h2>
             <p className="text-muted-foreground max-w-2xl mx-auto">
-              Os pilares que sustentam a nossa atuação no mercado europeu
+              {t("quemSomos.guideSubtitle")}
             </p>
           </div>
 
@@ -128,7 +128,7 @@ const QuemSomos = () => {
               {t("about.differentials")}
             </h2>
             <p className="text-muted-foreground max-w-2xl mx-auto">
-              O que nos diferencia no mercado
+              {t("quemSomos.differentialsSubtitle")}
             </p>
           </div>
 
@@ -154,10 +154,10 @@ const QuemSomos = () => {
       <section className="bg-primary section-padding">
         <div className="container-custom text-center">
           <h2 className="text-3xl md:text-4xl font-heading font-bold text-primary-foreground mb-4">
-            Pronto para trabalhar connosco?
+            {t("quemSomos.ctaTitle")}
           </h2>
           <p className="text-primary-foreground/80 mb-8 max-w-2xl mx-auto">
-            Entre em contacto e descubra como a Alec Europa pode ajudar o seu negócio com produtos de qualidade.
+            {t("quemSomos.ctaText")}
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button asChild size="lg" className="btn-accent text-lg px-8">

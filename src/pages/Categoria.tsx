@@ -1,10 +1,13 @@
 import { Link, useParams } from "react-router-dom";
 import { ChevronRight, Home } from "lucide-react";
+import { useTranslation } from "react-i18next";
 import { Card, CardContent } from "@/components/ui/card";
 import Layout from "@/components/layout/Layout";
 import { getProductsByCategory, getCategoryBySlug, categories } from "@/data/products";
+import { categoryNameKey, categoryDescKey } from "@/lib/categoryI18n";
 
 const Categoria = () => {
+  const { t } = useTranslation();
   const { slug } = useParams<{ slug: string }>();
   const category = getCategoryBySlug(slug || "");
   const products = getProductsByCategory(slug || "");
@@ -14,15 +17,18 @@ const Categoria = () => {
       <Layout>
         <div className="section-padding">
           <div className="container-custom text-center">
-            <h1 className="text-3xl font-heading font-bold mb-4">Categoria não encontrada</h1>
+            <h1 className="text-3xl font-heading font-bold mb-4">{t("categoryPage.notFound")}</h1>
             <Link to="/" className="text-accent hover:underline">
-              Voltar para a página inicial
+              {t("categoryPage.backHome")}
             </Link>
           </div>
         </div>
       </Layout>
     );
   }
+
+  const catName = t(categoryNameKey(category.slug));
+  const catDesc = t(categoryDescKey(category.slug));
 
   return (
     <Layout>
@@ -42,18 +48,18 @@ const Categoria = () => {
           <nav className="flex items-center gap-2 text-sm text-primary-foreground/70 mb-6">
             <Link to="/" className="hover:text-accent transition-colors flex items-center gap-1">
               <Home className="h-4 w-4" />
-              Início
+              {t("nav.home")}
             </Link>
             <ChevronRight className="h-4 w-4" />
-            <span className="text-primary-foreground">{category.name}</span>
+            <span className="text-primary-foreground">{catName}</span>
           </nav>
 
           <div className="max-w-3xl animate-fade-in">
             <h1 className="text-3xl md:text-4xl lg:text-5xl font-heading font-bold text-primary-foreground mb-4">
-              {category.name}
+              {catName}
             </h1>
             <p className="text-lg text-primary-foreground/80">
-              {category.description}
+              {catDesc}
             </p>
           </div>
         </div>
@@ -66,7 +72,7 @@ const Categoria = () => {
             {/* Sidebar - Categories */}
             <aside className="lg:w-64 shrink-0">
               <div className="sticky top-24">
-                <h3 className="font-heading font-bold text-lg mb-4">Categorias</h3>
+                <h3 className="font-heading font-bold text-lg mb-4">{t("categoryPage.sidebar")}</h3>
                 <nav className="space-y-2">
                   {categories.map((cat) => (
                     <Link
@@ -78,7 +84,7 @@ const Categoria = () => {
                           : "hover:bg-muted"
                       }`}
                     >
-                      {cat.name}
+                      {t(categoryNameKey(cat.slug))}
                     </Link>
                   ))}
                 </nav>
@@ -89,7 +95,7 @@ const Categoria = () => {
             <div className="flex-1">
               <div className="flex items-center justify-between mb-6">
                 <p className="text-muted-foreground">
-                  {products.length} produto{products.length !== 1 ? "s" : ""} encontrado{products.length !== 1 ? "s" : ""}
+                  {t("categoryPage.productsCount", { count: products.length })}
                 </p>
               </div>
 
@@ -125,7 +131,7 @@ const Categoria = () => {
               ) : (
                 <div className="text-center py-12">
                   <p className="text-muted-foreground">
-                    Nenhum produto encontrado nesta categoria.
+                    {t("categoryPage.noProducts")}
                   </p>
                 </div>
               )}

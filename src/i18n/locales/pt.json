@@ -27,6 +27,58 @@
     "plastico": "Plástico Filme e Capas",
     "polidores": "Polidores"
   },
+  "categoryDescriptions": {
+    "mascaramento": "Fitas, papéis e acessórios para mascaramento profissional",
+    "boinas": "Boinas para polimento e acabamento automotivo",
+    "diversos": "Produtos complementares para pintura automotiva",
+    "filtros": "Filtros de alta eficiência para cabines de pintura",
+    "plastico": "Proteção completa para mascaramento de veículos"
+  },
+  "categoryPage": {
+    "notFound": "Categoria não encontrada",
+    "backHome": "Voltar para a página inicial",
+    "sidebar": "Categorias",
+    "productsCount_one": "{{count}} produto encontrado",
+    "productsCount_other": "{{count}} produtos encontrados",
+    "noProducts": "Nenhum produto encontrado nesta categoria."
+  },
+  "productPage": {
+    "notFound": "Produto não encontrado",
+    "backHome": "Voltar para a página inicial",
+    "backToCategory": "Voltar para categoria",
+    "availableSizes": "Medidas Disponíveis",
+    "specifications": "Especificações",
+    "requestQuote": "Solicitar Orçamento",
+    "call": "Ligar",
+    "related": "Produtos Relacionados",
+    "emailSubject": "Orçamento",
+    "emailSize": "Medida",
+    "emailGreeting": "Olá!",
+    "emailIntro": "Gostaria de solicitar um orçamento para o seguinte produto:",
+    "emailProduct": "Produto",
+    "emailFooter": "Aguardo o vosso contacto.",
+    "emailThanks": "Obrigado."
+  },
+  "home": {
+    "yearsEurope": "Anos na Europa",
+    "yearsBrazil": "Anos no Brasil",
+    "viewMaps": "Ver no Google Maps",
+    "aboutShort": "A Alec Europa nasce da expansão internacional da marca Alec, com mais de duas décadas de experiência em soluções para repintura automóvel e mascaramento. Levamos inovação, eficiência e confiança aos profissionais do setor europeu."
+  },
+  "quemSomos": {
+    "guideTitle": "O que nos guia",
+    "guideSubtitle": "Os pilares que sustentam a nossa atuação no mercado europeu",
+    "differentialsSubtitle": "O que nos diferencia no mercado",
+    "ctaTitle": "Pronto para trabalhar connosco?",
+    "ctaText": "Entre em contacto e descubra como a Alec Europa pode ajudar o seu negócio com produtos de qualidade."
+  },
+  "whatsapp": {
+    "message": "Olá! Gostaria de saber mais sobre os produtos.",
+    "label": "Fale Conosco"
+  },
+  "header": {
+    "tagline": "Mascaramento & Pintura"
+  },
   "about": {
     "badge": "Há mais de duas décadas no mercado",
     "title": "Quem Somos",
@@ -115,7 +167,9 @@
     "categories": "Categorias",
     "quickLinks": "Links Rápidos",
     "contactUs": "Fale Conosco",
-    "rights": "Todos os direitos reservados."
+    "rights": "Todos os direitos reservados.",
+    "tagline": "Mascaramento & Pintura",
+    "developed": "Desenvolvido com ❤️ para profissionais de pintura"
   },
   "common": {
     "required": "Obrigatório",

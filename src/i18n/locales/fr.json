@@ -27,6 +27,58 @@
     "plastico": "Film Plastique et Housses",
     "polidores": "Produits de Polissage"
   },
+  "categoryDescriptions": {
+    "mascaramento": "Rubans, papiers et accessoires pour masquage professionnel",
+    "boinas": "Tampons de polissage et finition automobile",
+    "diversos": "Produits complémentaires pour la peinture automobile",
+    "filtros": "Filtres haute efficacité pour cabines de peinture",
+    "plastico": "Protection complète pour le masquage des véhicules"
+  },
+  "categoryPage": {
+    "notFound": "Catégorie introuvable",
+    "backHome": "Retour à la page d'accueil",
+    "sidebar": "Catégories",
+    "productsCount_one": "{{count}} produit trouvé",
+    "productsCount_other": "{{count}} produits trouvés",
+    "noProducts": "Aucun produit trouvé dans cette catégorie."
+  },
+  "productPage": {
+    "notFound": "Produit introuvable",
+    "backHome": "Retour à la page d'accueil",
+    "backToCategory": "Retour à la catégorie",
+    "availableSizes": "Tailles Disponibles",
+    "specifications": "Spécifications",
+    "requestQuote": "Demander un Devis",
+    "call": "Appeler",
+    "related": "Produits Connexes",
+    "emailSubject": "Devis",
+    "emailSize": "Taille",
+    "emailGreeting": "Bonjour !",
+    "emailIntro": "Je souhaiterais demander un devis pour le produit suivant :",
+    "emailProduct": "Produit",
+    "emailFooter": "Dans l'attente de votre retour.",
+    "emailThanks": "Merci."
+  },
+  "home": {
+    "yearsEurope": "Années en Europe",
+    "yearsBrazil": "Années au Brésil",
+    "viewMaps": "Voir sur Google Maps",
+    "aboutShort": "Alec Europa est née de l'expansion internationale de la marque Alec, avec plus de deux décennies d'expérience dans les solutions de repeinture et de masquage automobile. Nous apportons innovation, efficacité et confiance aux professionnels du secteur européen."
+  },
+  "quemSomos": {
+    "guideTitle": "Ce qui nous guide",
+    "guideSubtitle": "Les piliers qui soutiennent notre présence sur le marché européen",
+    "differentialsSubtitle": "Ce qui nous distingue sur le marché",
+    "ctaTitle": "Prêt à travailler avec nous ?",
+    "ctaText": "Contactez-nous et découvrez comment Alec Europa peut aider votre entreprise avec des produits de qualité."
+  },
+  "whatsapp": {
+    "message": "Bonjour ! J'aimerais en savoir plus sur les produits.",
+    "label": "Contactez-Nous"
+  },
+  "header": {
+    "tagline": "Masquage et Peinture"
+  },
   "about": {
     "badge": "Plus de deux décennies sur le marché",
     "title": "Qui Sommes-Nous",
@@ -115,7 +167,9 @@
     "categories": "Catégories",
     "quickLinks": "Liens Rapides",
     "contactUs": "Contactez-Nous",
-    "rights": "Tous droits réservés."
+    "rights": "Tous droits réservés.",
+    "tagline": "Masquage et Peinture",
+    "developed": "Fait avec ❤️ pour les professionnels de peinture"
   },
   "common": {
     "required": "Obligatoire",

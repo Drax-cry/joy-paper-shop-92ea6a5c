@@ -5,11 +5,14 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import Layout from "@/components/layout/Layout";
 import { categories, products, companyInfo } from "@/data/products";
+import { categoryNameKey, categoryDescKey } from "@/lib/categoryI18n";
 
 const Index = () => {
   const { t } = useTranslation();
   const featuredProducts = products.slice(0, 8);
   const mainCategories = categories.filter(c => ["mascaramento-automotivo", "filtros-cabine", "plastico-filme-capas"].includes(c.slug));
+  const quoteSubject = encodeURIComponent(t("nav.requestQuote"));
+  const quoteBody = encodeURIComponent(`${t("productPage.emailGreeting")}\n\n${t("productPage.emailIntro")}\n\n${t("productPage.emailThanks")}`);
 
   return (
     <Layout>
@@ -39,7 +42,7 @@ const Index = () => {
             <div className="flex flex-col sm:flex-row gap-4">
               <Button asChild size="lg" className="btn-accent text-lg px-8">
                 <a
-                  href={`mailto:${companyInfo.email}?subject=${encodeURIComponent('Pedido de Orçamento')}&body=${encodeURIComponent('Olá!\n\nGostaria de solicitar um orçamento.\n\nObrigado.')}`}
+                  href={`mailto:${companyInfo.email}?subject=${quoteSubject}&body=${quoteBody}`}
                 >
                   {t("nav.requestQuote")}
                   <ArrowRight className="ml-2 h-5 w-5" />
@@ -76,19 +79,19 @@ const Index = () => {
                   <div className="relative h-48 overflow-hidden">
                     <img
                       src={category.image}
-                      alt={category.name}
+                      alt={t(categoryNameKey(category.slug))}
                       className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent" />
                     <div className="absolute bottom-4 left-4 right-4">
                       <h3 className="text-xl font-heading font-bold text-primary-foreground">
-                        {category.name}
+                        {t(categoryNameKey(category.slug))}
                       </h3>
                     </div>
                   </div>
                   <CardContent className="p-4">
                     <p className="text-muted-foreground text-sm mb-3">
-                      {category.description}
+                      {t(categoryDescKey(category.slug))}
                     </p>
                     <span className="text-accent font-semibold text-sm flex items-center gap-1 group-hover:gap-2 transition-all">
                       {t("categories.viewProducts")}
@@ -115,7 +118,7 @@ const Index = () => {
                 {t("about.title")}
               </h2>
               <p className="text-muted-foreground mb-6">
-                A Alec Europa nasce da expansão internacional da marca Alec, com mais de duas décadas de experiência em soluções para repintura automóvel e mascaramento. Levamos inovação, eficiência e confiança aos profissionais do setor europeu.
+                {t("home.aboutShort")}
               </p>
               <Button asChild>
                 <Link to="/quem-somos">
@@ -134,11 +137,11 @@ const Index = () => {
               </div>
               <div className="absolute -bottom-6 -left-6 bg-accent rounded-xl p-6 shadow-xl">
                 <p className="text-4xl font-heading font-bold text-accent-foreground">6+</p>
-                <p className="text-sm text-accent-foreground/80">Anos na Europa</p>
+                <p className="text-sm text-accent-foreground/80">{t("home.yearsEurope")}</p>
               </div>
               <div className="absolute -top-6 -right-6 bg-primary rounded-xl p-6 shadow-xl">
                 <p className="text-4xl font-heading font-bold text-accent">25+</p>
-                <p className="text-sm text-primary-foreground/80">Anos no Brasil</p>
+                <p className="text-sm text-primary-foreground/80">{t("home.yearsBrazil")}</p>
               </div>
             </div>
           </div>
@@ -244,7 +247,7 @@ const Index = () => {
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  Ver no Google Maps
+                  {t("home.viewMaps")}
                   <MapPin className="ml-2 h-4 w-4" />
                 </a>
               </Button>
@@ -278,7 +281,7 @@ const Index = () => {
           </p>
           <Button asChild size="lg" className="btn-accent text-lg px-8">
             <a
-              href={`mailto:${companyInfo.email}?subject=${encodeURIComponent('Pedido de Orçamento')}&body=${encodeURIComponent('Olá!\n\nGostaria de solicitar um orçamento.\n\nObrigado.')}`}
+              href={`mailto:${companyInfo.email}?subject=${quoteSubject}&body=${quoteBody}`}
             >
               {t("nav.requestQuote")}
               <ArrowRight className="ml-2 h-5 w-5" />

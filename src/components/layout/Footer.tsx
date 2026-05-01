@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import { Phone, Mail, MapPin, Clock, Instagram, Facebook, Youtube } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { categories, companyInfo } from "@/data/products";
+import { categoryNameKey } from "@/lib/categoryI18n";
 
 const Footer = () => {
   const { t } = useTranslation();
@@ -17,7 +18,7 @@ const Footer = () => {
               <img src="/images/logo-alec.png" alt="AlecEuropa" className="h-10 w-10 rounded-lg object-cover" />
               <div>
                 <h3 className="text-lg font-heading font-bold">{companyInfo.name}</h3>
-                <p className="text-xs text-primary-foreground/70">Mascaramento & Pintura</p>
+                <p className="text-xs text-primary-foreground/70">{t("footer.tagline")}</p>
               </div>
             </div>
             <p className="text-primary-foreground/80 text-sm mb-4">
@@ -64,7 +65,7 @@ const Footer = () => {
                     to={`/produtos/${category.slug}`}
                     className="text-primary-foreground/80 hover:text-accent transition-colors text-sm"
                   >
-                    {category.name}
+                    {t(categoryNameKey(category.slug))}
                   </Link>
                 </li>
               ))}
@@ -168,7 +169,7 @@ const Footer = () => {
         <div className="container-custom py-4">
           <div className="flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-primary-foreground/60">
             <p>© {new Date().getFullYear()} {companyInfo.name}. {t("footer.rights")}</p>
-            <p>Desenvolvido com ❤️ para profissionais de pintura</p>
+            <p>{t("footer.developed")}</p>
           </div>
         </div>
       </div>
