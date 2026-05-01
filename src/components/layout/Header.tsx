@@ -11,6 +11,7 @@ import {
 } from "@/components/ui/dropdown-menu";
 import { categories, companyInfo } from "@/data/products";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
+import { categoryNameKey } from "@/lib/categoryI18n";
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -58,7 +59,7 @@ const Header = () => {
               <h1 className="text-xl font-heading font-bold text-accent-foreground">
                 ALEC EUROPA
               </h1>
-              <p className="text-xs text-accent-foreground/70">Mascaramento & Pintura</p>
+            <p className="text-xs text-accent-foreground/70">{t("header.tagline")}</p>
             </div>
           </Link>
 
@@ -93,7 +94,7 @@ const Header = () => {
                       to={`/produtos/${category.slug}`}
                       className="w-full cursor-pointer"
                     >
-                      {category.name}
+                      {t(categoryNameKey(category.slug))}
                     </Link>
                   </DropdownMenuItem>
                 ))}
@@ -177,7 +178,7 @@ const Header = () => {
                   onClick={() => setIsMenuOpen(false)}
                   className="block px-4 py-2 text-accent-foreground hover:bg-accent-foreground/10 rounded-md transition-colors"
                 >
-                  {category.name}
+                  {t(categoryNameKey(category.slug))}
                 </Link>
               ))}
             </div>
