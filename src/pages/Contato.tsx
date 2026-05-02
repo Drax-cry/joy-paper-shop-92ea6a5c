@@ -292,6 +292,44 @@ const Contato = () => {
           </div>
         </div>
       </section>
+
+      {/* Products Banner Section */}
+      <section className="section-padding">
+        <div className="container-custom">
+          <div className="text-center mb-10">
+            <h2 className="text-3xl md:text-4xl font-heading font-bold mb-3">
+              {t("contact.productsBanner.title")}
+            </h2>
+            <p className="text-muted-foreground max-w-2xl mx-auto">
+              {t("contact.productsBanner.subtitle")}
+            </p>
+          </div>
+          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
+            {[
+              { src: "/images/mascaramento/fitas-grupo.png", label: t("categories.mascaramento") },
+              { src: "/images/mascaramento/papel-rolos.png", label: t("categories.mascaramento") },
+              { src: "/images/filtros-cabine/filtro-plissado-com-manta.png", label: t("categories.filtros") },
+              { src: "/images/filtros-cabine/filtro-teto.jpg", label: t("categories.filtros") },
+              { src: "/images/plastico-filme/masking-film-plastico.png", label: t("categories.plastico") },
+              { src: "/images/plastico-filme/capa-banco.jpg", label: t("categories.plastico") },
+            ].map((p, i) => (
+              <Card key={i} className="overflow-hidden card-hover">
+                <div className="aspect-square bg-white flex items-center justify-center p-4">
+                  <img
+                    src={p.src}
+                    alt={p.label}
+                    className="w-full h-full object-contain"
+                    loading="lazy"
+                  />
+                </div>
+                <div className="p-3 text-center text-sm font-medium bg-secondary">
+                  {p.label}
+                </div>
+              </Card>
+            ))}
+          </div>
+        </div>
+      </section>
     </Layout>
   );
 };
