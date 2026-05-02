@@ -153,11 +153,7 @@
       "errorDescription": "Veuillez réessayer ou nous contacter par téléphone."
     },
     "location": "Notre Emplacement",
-    "locationSubtitle": "Venez nous rendre visite !",
-    "productsBanner": {
-      "title": "Nos Produits",
-      "subtitle": "Découvrez notre gamme complète de produits de masquage professionnel"
-    }
+    "locationSubtitle": "Venez nous rendre visite !"
   },
   "catalogs": {
     "badge": "Catalogues",

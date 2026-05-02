@@ -153,11 +153,7 @@
       "errorDescription": "Please try again or contact us by phone."
     },
     "location": "Our Location",
-    "locationSubtitle": "Come visit us!",
-    "productsBanner": {
-      "title": "Our Products",
-      "subtitle": "Discover our complete line of professional masking products"
-    }
+    "locationSubtitle": "Come visit us!"
   },
   "catalogs": {
     "badge": "Catalogs",

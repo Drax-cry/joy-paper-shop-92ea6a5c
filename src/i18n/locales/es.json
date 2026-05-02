@@ -153,11 +153,7 @@
       "errorDescription": "Inténtalo de nuevo o contáctanos por teléfono."
     },
     "location": "Nuestra Ubicación",
-    "locationSubtitle": "¡Ven a visitarnos!",
-    "productsBanner": {
-      "title": "Nuestros Productos",
-      "subtitle": "Descubre nuestra línea completa de productos para enmascarado profesional"
-    }
+    "locationSubtitle": "¡Ven a visitarnos!"
   },
   "catalogs": {
     "badge": "Catálogos",
