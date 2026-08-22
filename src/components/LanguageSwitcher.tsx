@@ -20,6 +20,9 @@ const LanguageSwitcher = () => {
   const currentLanguage = languages.find((lang) => lang.code === i18n.language) || languages[0];
 
   const changeLanguage = (code: string) => {
+    try {
+      localStorage.setItem(MANUAL_LANG_KEY, code);
+    } catch {}
     i18n.changeLanguage(code);
   };
 
