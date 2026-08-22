@@ -7,28 +7,45 @@ import en from "./locales/en.json";
 import es from "./locales/es.json";
 import fr from "./locales/fr.json";
 
-const getLanguageFromHost = (): string | undefined => {
-  if (typeof window === "undefined") return undefined;
+export const MANUAL_LANG_KEY = "alec_lang_manual";
+
+// Location-based language: Portugal -> pt, Spain -> es, everywhere else -> en
+const getLanguageFromLocation = (): string => {
+  if (typeof window === "undefined") return "en";
+
+  // 1) Domain still wins when present (alecpaper.pt / .es / .com)
   const host = window.location.hostname.toLowerCase();
-  // Ignore preview/lovable domains
-  if (host.endsWith(".lovable.app") || host.endsWith(".lovable.dev") || host === "localhost") {
-    return undefined;
+  const isPreview =
+    host.endsWith(".lovable.app") || host.endsWith(".lovable.dev") || host === "localhost";
+  if (!isPreview) {
+    if (host.endsWith(".pt")) return "pt";
+    if (host.endsWith(".es")) return "es";
+    if (host.endsWith(".com") || host.endsWith(".com.br")) return "en";
   }
-  if (host.endsWith(".com") || host.endsWith(".com.br")) return "en";
-  if (host.endsWith(".pt")) return "pt";
-  if (host.endsWith(".es")) return "es";
-  if (host.endsWith(".fr")) return "fr";
-  return undefined;
+
+  // 2) Timezone (best proxy for the visitor's country)
+  try {
+    const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
+    if (["Europe/Lisbon", "Atlantic/Madeira", "Atlantic/Azores"].includes(tz)) return "pt";
+    if (["Europe/Madrid", "Africa/Ceuta", "Atlantic/Canary"].includes(tz)) return "es";
+  } catch {}
+
+  // 3) Browser locale as fallback signal
+  const locale = (navigator.language || "").toLowerCase();
+  if (locale === "pt-pt" || locale.startsWith("pt-pt")) return "pt";
+  if (locale.startsWith("es")) return "es";
+
+  return "en";
 };
 
-const domainLang = getLanguageFromHost();
-if (domainLang && typeof window !== "undefined") {
-  // Override any previously stored language so the TLD takes precedence on first load
+const manualLang =
+  typeof window !== "undefined" ? localStorage.getItem(MANUAL_LANG_KEY) || undefined : undefined;
+
+const initialLang = manualLang || getLanguageFromLocation();
+
+if (typeof window !== "undefined") {
   try {
-    const stored = localStorage.getItem("i18nextLng");
-    if (!stored || stored !== domainLang) {
-      localStorage.setItem("i18nextLng", domainLang);
-    }
+    localStorage.setItem("i18nextLng", initialLang);
   } catch {}
 }
 
@@ -42,8 +59,9 @@ i18n
       es: { translation: es },
       fr: { translation: fr },
     },
-    lng: domainLang,
-    fallbackLng: "pt",
+    lng: initialLang,
+    fallbackLng: "en",
+
     interpolation: {
       escapeValue: false,
     },
