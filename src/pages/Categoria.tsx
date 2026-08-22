@@ -1,7 +1,6 @@
 import { Link, useParams } from "react-router-dom";
 import { ChevronRight, Home } from "lucide-react";
 import { useTranslation } from "react-i18next";
-import { Card, CardContent } from "@/components/ui/card";
 import Layout from "@/components/layout/Layout";
 import { getProductsByCategory, getCategoryBySlug, categories } from "@/data/products";
 import { categoryNameKey, categoryDescKey } from "@/lib/categoryI18n";
