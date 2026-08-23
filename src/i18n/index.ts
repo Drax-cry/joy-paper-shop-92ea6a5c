@@ -63,7 +63,7 @@ i18n
       fr: { translation: fr },
     },
     lng: initialLang,
-    fallbackLng: "en",
+    fallbackLng: "es",
 
     interpolation: {
       escapeValue: false,
