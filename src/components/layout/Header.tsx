@@ -201,8 +201,6 @@ const Header = () => {
         )}
       </div>
 
-      {/* Tape stripe divider */}
-      <div className="h-1.5 tape-stripes" />
     </header>
   );
 };
