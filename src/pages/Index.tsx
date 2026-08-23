@@ -191,7 +191,7 @@ const Index = () => {
                 to={`/produto/${product.id}`}
                 className="group block"
               >
-                <div className="aspect-square bg-secondary mb-4 flex items-center justify-center p-6 transition-all duration-300 group-hover:shadow-xl group-hover:-translate-y-1">
+                <div className="aspect-square bg-white border border-border/60 mb-4 flex items-center justify-center p-6 transition-all duration-300 group-hover:shadow-xl group-hover:-translate-y-1">
                   <img
                     src={product.image}
                     alt={product.name}
