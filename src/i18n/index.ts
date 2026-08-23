@@ -9,9 +9,9 @@ import fr from "./locales/fr.json";
 
 export const MANUAL_LANG_KEY = "alec_lang_manual";
 
-// Location-based language: Portugal -> pt, Spain -> es, everywhere else -> en
+// Location-based language: Portugal -> pt, Spain -> es, everywhere else -> es (priority)
 const getLanguageFromLocation = (): string => {
-  if (typeof window === "undefined") return "en";
+  if (typeof window === "undefined") return "es";
 
   // 1) Domain still wins when present (alecpaper.pt / .es / .com)
   const host = window.location.hostname.toLowerCase();
@@ -21,6 +21,8 @@ const getLanguageFromLocation = (): string => {
     if (host.endsWith(".pt")) return "pt";
     if (host.endsWith(".es")) return "es";
     if (host.endsWith(".com") || host.endsWith(".com.br")) return "en";
+    // Any other domain defaults to Spanish (priority language)
+    return "es";
   }
 
   // 2) Timezone (best proxy for the visitor's country)
@@ -35,7 +37,8 @@ const getLanguageFromLocation = (): string => {
   if (locale === "pt-pt" || locale.startsWith("pt-pt")) return "pt";
   if (locale.startsWith("es")) return "es";
 
-  return "en";
+  // Spanish is now the site priority / default language
+  return "es";
 };
 
 const manualLang =
@@ -60,7 +63,7 @@ i18n
       fr: { translation: fr },
     },
     lng: initialLang,
-    fallbackLng: "en",
+    fallbackLng: "es",
 
     interpolation: {
       escapeValue: false,
