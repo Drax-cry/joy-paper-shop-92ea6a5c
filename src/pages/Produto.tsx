@@ -81,11 +81,11 @@ const Produto = () => {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
             {/* Product Images */}
             <div className="space-y-4">
-              <div className="aspect-square rounded-2xl overflow-hidden bg-muted">
+              <div className="aspect-square rounded-2xl overflow-hidden bg-white border border-border/60 p-6">
                 <img
                   src={allImages[selectedImage]}
                   alt={product.name}
-                  className="w-full h-full object-cover"
+                  className="w-full h-full object-contain"
                 />
               </div>
               {allImages.length > 1 && (
@@ -103,7 +103,7 @@ const Produto = () => {
                       <img
                         src={img}
                         alt={`${product.name} - ${index + 1}`}
-                        className="w-full h-full object-cover"
+                        className="w-full h-full object-contain bg-white p-1"
                       />
                     </button>
                   ))}
@@ -196,12 +196,12 @@ const Produto = () => {
                   to={`/produto/${relatedProduct.id}`}
                   className="group"
                 >
-                  <Card className="overflow-hidden card-hover h-full">
-                    <div className="aspect-square overflow-hidden">
+                  <Card className="overflow-hidden card-hover h-full bg-white border-border/60">
+                    <div className="aspect-square overflow-hidden bg-white border-b border-border/60 p-4 flex items-center justify-center">
                       <img
                         src={relatedProduct.image}
                         alt={relatedProduct.name}
-                        className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                        className="max-h-full max-w-full object-contain transition-transform duration-500 group-hover:scale-105"
                       />
                     </div>
                     <CardContent className="p-4">
