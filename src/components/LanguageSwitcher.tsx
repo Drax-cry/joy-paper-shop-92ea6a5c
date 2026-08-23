@@ -6,6 +6,7 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 import { Globe } from "lucide-react";
+import { MANUAL_LANG_KEY } from "@/i18n";
 
 const languages = [
   { code: "pt", name: "Português", flag: "🇧🇷" },
