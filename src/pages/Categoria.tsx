@@ -102,7 +102,7 @@ const Categoria = () => {
                 <div className="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-6">
                   {products.map((product) => (
                     <Link key={product.id} to={`/produto/${product.id}`} className="group block">
-                      <div className="aspect-square bg-secondary flex items-center justify-center p-6 transition-all duration-300 group-hover:shadow-xl group-hover:-translate-y-1">
+                      <div className="aspect-square bg-white border border-border/60 flex items-center justify-center p-6 transition-all duration-300 group-hover:shadow-xl group-hover:-translate-y-1">
                         <img
                           src={product.image}
                           alt={product.name}
