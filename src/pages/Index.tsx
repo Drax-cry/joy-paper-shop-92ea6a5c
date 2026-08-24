@@ -36,9 +36,18 @@ const Index = () => {
             <h1 className="text-5xl md:text-6xl lg:text-7xl font-heading font-extrabold text-primary-foreground leading-[1.05] tracking-tight mb-8">
               {t("hero.title")}
             </h1>
-            <p className="text-lg md:text-xl text-primary-foreground/80 mb-10 max-w-2xl leading-relaxed">
+            <p className="text-lg md:text-xl text-primary-foreground/80 mb-4 max-w-2xl leading-relaxed">
               {t("hero.subtitle")}
             </p>
+            <p className="flex items-start gap-2 text-base text-primary-foreground/90 mb-10 max-w-2xl">
+              <MapPin className="h-5 w-5 text-accent shrink-0 mt-0.5" />
+              <span>
+                <strong className="text-accent">{t("seo.andalusia")}</strong>
+                <br />
+                {t("seo.forRetailers")}
+              </span>
+            </p>
+
             <div className="flex flex-col sm:flex-row gap-4">
               <Button asChild size="lg" className="btn-accent text-base px-8 py-6 font-bold uppercase tracking-widest">
                 <a href={`mailto:${companyInfo.email}?subject=${quoteSubject}&body=${quoteBody}`}>
