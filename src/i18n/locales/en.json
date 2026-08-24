@@ -188,5 +188,10 @@
     "loading": "Loading...",
     "seeMore": "See More",
     "back": "Back"
+  },
+  "seo": {
+    "andalusia": "Distribution across Andalusia (Spain) and the whole Peninsula",
+    "andalusiaLong": "Based in Andalusia: direct supply to automotive paint supply shops, distributors and body shops in Seville, Malaga, Cordoba, Granada, Almeria, Cadiz, Huelva and Jaen.",
+    "forRetailers": "Wholesale pricing for shops and distributors"
   }
 }
