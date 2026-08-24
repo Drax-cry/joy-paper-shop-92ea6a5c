@@ -244,6 +244,12 @@ const Index = () => {
                       <br />
                       {companyInfo.address.city} - {companyInfo.address.state}, {companyInfo.address.zip}
                     </p>
+                    <p className="mt-3 text-primary-foreground/90">
+                      <strong className="text-accent">{t("seo.andalusia")}</strong>
+                      <br />
+                      {t("seo.andalusiaLong")}
+                    </p>
+
                   </div>
                 </div>
 
