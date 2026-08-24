@@ -188,5 +188,10 @@
     "loading": "Chargement...",
     "seeMore": "Voir Plus",
     "back": "Retour"
+  },
+  "seo": {
+    "andalusia": "Distribution en Andalousie (Espagne) et dans toute la Péninsule",
+    "andalusiaLong": "Basés en Andalousie : fourniture directe aux magasins, distributeurs et ateliers de peinture automobile à Séville, Malaga, Cordoue, Grenade, Almeria, Cadix, Huelva et Jaén.",
+    "forRetailers": "Tarifs de gros pour magasins et distributeurs"
   }
 }

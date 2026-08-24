@@ -188,5 +188,10 @@
     "loading": "Cargando...",
     "seeMore": "Ver Más",
     "back": "Volver"
+  },
+  "seo": {
+    "andalusia": "Distribución en Andalucía (España) y toda la Península",
+    "andalusiaLong": "Base en Andalucía: suministro directo a tiendas, distribuidores y talleres de material de pintura automotriz en Sevilla, Málaga, Córdoba, Granada, Almería, Cádiz, Huelva y Jaén.",
+    "forRetailers": "Precios mayoristas para tiendas y distribuidores"
   }
 }

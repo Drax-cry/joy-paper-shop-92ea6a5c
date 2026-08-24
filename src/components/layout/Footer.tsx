@@ -131,7 +131,10 @@ const Footer = () => {
                   {companyInfo.address.city} - {companyInfo.address.state}
                   <br />
                   CEP: {companyInfo.address.zip}
+                  <br />
+                  <span className="text-accent font-semibold">{t("seo.andalusia")}</span>
                 </span>
+
               </li>
               <li className="flex items-center gap-3">
                 <Phone className="h-5 w-5 text-accent shrink-0" />
