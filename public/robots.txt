@@ -13,4 +13,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://joy-paper-shop.lovable.app/sitemap.xml
+Sitemap: https://aleceuropa.es/sitemap.xml
