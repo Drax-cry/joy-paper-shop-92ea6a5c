@@ -14,20 +14,51 @@
     <link rel="alternate" hreflang="en" href="https://aleceuropa.com/" />
     <link rel="alternate" hreflang="x-default" href="https://aleceuropa.es/" />
     <script>
-      // Cada domínio deve ser canónico de si próprio (evita que .pt e .com
-      // sejam removidos do Google por apontarem para o .es)
+      // Cada domínio é canónico de si próprio e serve o seu idioma
+      // (.es espanhol, .pt português, .com inglês)
       (function () {
         var host = location.hostname.replace(/^www\./, '');
         if (!/^aleceuropa\.(es|pt|com)$/.test(host)) return;
         var url = 'https://' + host + location.pathname;
-        var c = document.querySelector('link[rel="canonical"]');
-        if (c) c.setAttribute('href', url);
-        var og = document.querySelector('meta[property="og:url"]');
-        if (og) og.setAttribute('content', url);
         var lang = host.endsWith('.pt') ? 'pt' : host.endsWith('.es') ? 'es' : 'en';
+        var meta = {
+          es: {
+            title: 'Alec Europa | Material de pintura automotriz en Andalucía',
+            desc: 'Mayorista de material de pintura automotriz en Andalucía: cintas de enmascarar, papel, film y fundas, filtros de cabina y abrasivos. Precios para tiendas, distribuidores y talleres.'
+          },
+          pt: {
+            title: 'Alec Europa | Material de pintura automóvel em Portugal',
+            desc: 'Grossista de material de pintura automóvel: fitas de mascarar, papel, filme e capas, filtros de cabine e abrasivos. Preços para lojas, distribuidores e oficinas.'
+          },
+          en: {
+            title: 'Alec Europa | Automotive Paint Supplies Wholesaler',
+            desc: 'Wholesale automotive refinishing supplies: masking tapes, masking paper, film and covers, spray booth filters and abrasives for stores, distributors and body shops.'
+          }
+        }[lang];
         document.documentElement.setAttribute('lang', lang);
+        document.title = meta.title;
+        var set = function (sel, attr, value) {
+          var el = document.querySelector(sel);
+          if (el) el.setAttribute(attr, value);
+        };
+        set('link[rel="canonical"]', 'href', url);
+        set('meta[property="og:url"]', 'content', url);
+        set('meta[name="description"]', 'content', meta.desc);
+        set('meta[property="og:title"]', 'content', meta.title);
+        set('meta[property="og:description"]', 'content', meta.desc);
+        set('meta[name="twitter:title"]', 'content', meta.title);
+        set('meta[name="twitter:description"]', 'content', meta.desc);
+        var ld = document.querySelector('script[type="application/ld+json"]');
+        if (ld) {
+          try {
+            var data = JSON.parse(ld.textContent);
+            data.url = url;
+            ld.textContent = JSON.stringify(data);
+          } catch (e) {}
+        }
       })();
     </script>
+
 
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://aleceuropa.es/" />
