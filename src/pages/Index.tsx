@@ -45,11 +45,17 @@ const Index = () => {
                 <strong className="text-accent">{t("seo.andalusia")}</strong>
               </span>
             </p>
-            <p className="flex items-start gap-2 text-base text-primary-foreground/90 mb-10 max-w-2xl">
+            <p className="flex items-start gap-2 text-base text-primary-foreground/90 mb-3 max-w-2xl">
               <MapPin className="h-5 w-5 text-accent shrink-0 mt-0.5" />
               <span>
                 <strong className="text-accent">{t("seo.portugal")}</strong>
                 <br />
+                {t("seo.france")} · {t("seo.morocco")}
+              </span>
+            </p>
+            <p className="flex items-start gap-2 text-base text-primary-foreground/90 mb-10 max-w-2xl">
+              <MapPin className="h-5 w-5 text-accent shrink-0 mt-0.5" />
+              <span>
                 {t("seo.forRetailers")}
               </span>
             </p>
@@ -259,6 +265,16 @@ const Index = () => {
                       <strong className="text-accent">{t("seo.portugal")}</strong>
                       <br />
                       {t("seo.portugalLong")}
+                    </p>
+                    <p className="mt-3 text-primary-foreground/90">
+                      <strong className="text-accent">{t("seo.france")}</strong>
+                      <br />
+                      {t("seo.franceLong")}
+                    </p>
+                    <p className="mt-3 text-primary-foreground/90">
+                      <strong className="text-accent">{t("seo.morocco")}</strong>
+                      <br />
+                      {t("seo.moroccoLong")}
                     </p>
 
                   </div>

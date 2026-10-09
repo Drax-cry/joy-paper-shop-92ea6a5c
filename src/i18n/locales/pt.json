@@ -10,7 +10,7 @@
   "hero": {
     "badge": "Qualidade e Tradição",
     "title": "Papel Kraft, Fitas de Mascarar e Plástico para Pintura de Carros",
-    "subtitle": "Distribuidor grossista com mais de 25 anos de experiência: papel kraft de mascaramento, fitas para pintura de automóveis, plástico filme e capas, filtros de cabine e abrasivos para profissionais da pintura automóvel.",
+    "subtitle": "Fábrica com mais de 25 anos de experiência: papel kraft de mascaramento, fitas para pintura de automóveis, plástico filme e capas, filtros de cabine e abrasivos para profissionais da pintura automóvel.",
     "cta": "Conheça Nossos Produtos",
     "contact": "Fale Conosco"
   },
@@ -79,9 +79,11 @@
     "flowmaxDesc": "Fabricante de filtros e soluções para cabines de pintura, referência em qualidade no Brasil.",
     "alecEuropaDesc": "Braço europeu do grupo, levando inovação e qualidade aos profissionais de mascaramento e repintura automóvel.",
     "coverageTitle": "Onde Atendemos",
-    "coverageSubtitle": "Presença consolidada no Brasil e em Portugal",
+    "coverageSubtitle": "Presença consolidada no Brasil, Portugal, França e Marrocos",
     "brazilRegions": "Regiões do Brasil",
-    "portugalRegions": "Regiões de Portugal"
+    "portugalRegions": "Regiões de Portugal",
+    "franceRegions": "Regiões de França",
+    "moroccoRegions": "Regiões de Marrocos"
   },
   "whatsapp": {
     "message": "Olá! Gostaria de saber mais sobre os produtos.",
@@ -194,6 +196,10 @@
     "andalusiaLong": "Base na Andaluzia: fornecimento direto a lojas, distribuidores e oficinas de material de pintura automotiva em Sevilha, Málaga, Córdova, Granada, Almeria, Cádis, Huelva e Jaén.",
     "portugal": "Distribuição em todo Portugal",
     "portugalLong": "Entregas em todas as regiões de Portugal — Norte, Centro, Lisboa, Alentejo e Algarve, incluindo Madeira e Açores — para lojas, distribuidores e oficinas de pintura automóvel.",
+    "france": "Distribuição em toda a França",
+    "franceLong": "Entregas em todas as regiões de França — para lojas, distribuidores e oficinas de pintura automóvel.",
+    "morocco": "Distribuição em todo Marrocos",
+    "moroccoLong": "Entregas em todas as regiões de Marrocos — para lojas, distribuidores e oficinas de pintura automóvel.",
     "forRetailers": "Preços de grossista para lojas e distribuidores"
   }
 }

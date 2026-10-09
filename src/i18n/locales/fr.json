@@ -79,9 +79,11 @@
     "flowmaxDesc": "Fabricant de filtres et de solutions pour cabines de peinture, référence qualité au Brésil.",
     "alecEuropaDesc": "Branche européenne du groupe, apportant innovation et qualité aux professionnels du masquage et de la peinture automobile.",
     "coverageTitle": "Où nous intervenons",
-    "coverageSubtitle": "Une présence consolidée au Brésil et au Portugal",
+    "coverageSubtitle": "Une présence consolidée au Brésil, au Portugal, en France et au Maroc",
     "brazilRegions": "Régions du Brésil",
-    "portugalRegions": "Régions du Portugal"
+    "portugalRegions": "Régions du Portugal",
+    "franceRegions": "Régions de France",
+    "moroccoRegions": "Régions du Maroc"
   },
   "whatsapp": {
     "message": "Bonjour ! J'aimerais en savoir plus sur les produits.",
@@ -194,6 +196,10 @@
     "andalusiaLong": "Basés en Andalousie : fourniture directe aux magasins, distributeurs et ateliers de peinture automobile à Séville, Malaga, Cordoue, Grenade, Almeria, Cadix, Huelva et Jaén.",
     "portugal": "Distribution dans tout le Portugal",
     "portugalLong": "Livraisons dans toutes les régions du Portugal — Nord, Centre, Lisbonne, Alentejo et Algarve, y compris Madère et les Açores — pour magasins, distributeurs et ateliers de peinture automobile.",
+    "france": "Distribution dans toute la France",
+    "franceLong": "Livraisons dans toutes les régions de France pour magasins, distributeurs et ateliers de peinture automobile.",
+    "morocco": "Distribution dans tout le Maroc",
+    "moroccoLong": "Livraisons dans toutes les régions du Maroc pour magasins, distributeurs et ateliers de peinture automobile.",
     "forRetailers": "Tarifs de gros pour magasins et distributeurs"
   }
 }

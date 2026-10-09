@@ -10,7 +10,7 @@
   "hero": {
     "badge": "Quality and Tradition",
     "title": "Kraft Paper, Masking Tape & Plastic Film for Car Painting",
-    "subtitle": "Wholesale distributor with over 25 years of experience: masking kraft paper, automotive paint masking tapes, plastic film and protective covers, spray booth filters and abrasives for professional car painters.",
+    "subtitle": "Factory with over 25 years of experience: masking kraft paper, automotive paint masking tapes, plastic film and protective covers, spray booth filters and abrasives for professional car painters.",
     "cta": "Discover Our Products",
     "contact": "Contact Us"
   },
@@ -79,9 +79,11 @@
     "flowmaxDesc": "Manufacturer of filters and solutions for paint booths, a quality benchmark in Brazil.",
     "alecEuropaDesc": "The group's European arm, bringing innovation and quality to automotive masking and refinish professionals.",
     "coverageTitle": "Where We Operate",
-    "coverageSubtitle": "A consolidated presence in Brazil and Portugal",
+    "coverageSubtitle": "A consolidated presence in Brazil, Portugal, France and Morocco",
     "brazilRegions": "Regions of Brazil",
-    "portugalRegions": "Regions of Portugal"
+    "portugalRegions": "Regions of Portugal",
+    "franceRegions": "Regions of France",
+    "moroccoRegions": "Regions of Morocco"
   },
   "whatsapp": {
     "message": "Hello! I would like to know more about your products.",
@@ -194,6 +196,10 @@
     "andalusiaLong": "Based in Andalusia: direct supply to automotive paint supply shops, distributors and body shops in Seville, Malaga, Cordoba, Granada, Almeria, Cadiz, Huelva and Jaen.",
     "portugal": "Distribution throughout Portugal",
     "portugalLong": "Deliveries to all regions of Portugal — North, Centre, Lisbon, Alentejo and Algarve, including Madeira and the Azores — for automotive paint shops, distributors and body shops.",
+    "france": "Distribution throughout France",
+    "franceLong": "Deliveries to all regions of France for automotive paint shops, distributors and body shops.",
+    "morocco": "Distribution throughout Morocco",
+    "moroccoLong": "Deliveries to all regions of Morocco for automotive paint shops, distributors and body shops.",
     "forRetailers": "Wholesale pricing for shops and distributors"
   }
 }
