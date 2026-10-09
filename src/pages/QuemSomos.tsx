@@ -26,6 +26,19 @@ const QuemSomos = () => {
     { name: "Madeira", states: "Arquipélago da Madeira" },
   ];
 
+  const franceRegions = [
+    { name: "Norte", states: "Hauts-de-France, Normandía, Isla de Francia, Gran Este" },
+    { name: "Oeste", states: "Bretaña, Países del Loira, Centro-Valle del Loira" },
+    { name: "Este", states: "Auvernia-Ródano-Alpes, Borgoña-Franco Condado" },
+    { name: "Sur", states: "Occitania, Provenza-Alpes-Costa Azul, Nueva Aquitania, Córcega" },
+  ];
+
+  const moroccoRegions = [
+    { name: "Norte", states: "Tánger-Tetuán-Alhucemas, Rabat-Salé-Kénitra, Fez-Mequinez, Oriental" },
+    { name: "Centro", states: "Casablanca-Settat, Béni Mellal-Khénifra, Drâa-Tafilalet" },
+    { name: "Sur", states: "Marrakech-Safi, Souss-Massa, Laâyoune-Sakia El Hamra, Dakhla-Oued Ed-Dahab" },
+  ];
+
   const groupCompanies = [
     {
       name: "Alec Paper",
@@ -241,7 +254,7 @@ const QuemSomos = () => {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {/* Brasil */}
             <Card className="border-none shadow-lg overflow-hidden">
               <div className="h-2 bg-accent" />
@@ -281,6 +294,54 @@ const QuemSomos = () => {
                 </div>
                 <ul className="space-y-3">
                   {portugalRegions.map((r) => (
+                    <li key={r.name} className="border-l-2 border-primary pl-4">
+                      <p className="font-heading font-semibold text-foreground">{r.name}</p>
+                      <p className="text-sm text-muted-foreground">{r.states}</p>
+                    </li>
+                  ))}
+                </ul>
+              </CardContent>
+            </Card>
+
+            {/* França */}
+            <Card className="border-none shadow-lg overflow-hidden">
+              <div className="h-2 bg-accent" />
+              <CardContent className="p-8">
+                <div className="flex items-center gap-3 mb-6">
+                  <div className="w-12 h-12 bg-accent/20 rounded-xl flex items-center justify-center">
+                    <MapPin className="h-6 w-6 text-accent" />
+                  </div>
+                  <div>
+                    <h3 className="text-2xl font-heading font-bold">{t("quemSomos.franceRegions")}</h3>
+                    <p className="text-sm text-muted-foreground">AlecEuropa</p>
+                  </div>
+                </div>
+                <ul className="space-y-3">
+                  {franceRegions.map((r) => (
+                    <li key={r.name} className="border-l-2 border-accent pl-4">
+                      <p className="font-heading font-semibold text-foreground">{r.name}</p>
+                      <p className="text-sm text-muted-foreground">{r.states}</p>
+                    </li>
+                  ))}
+                </ul>
+              </CardContent>
+            </Card>
+
+            {/* Marrocos */}
+            <Card className="border-none shadow-lg overflow-hidden">
+              <div className="h-2 bg-primary" />
+              <CardContent className="p-8">
+                <div className="flex items-center gap-3 mb-6">
+                  <div className="w-12 h-12 bg-primary/20 rounded-xl flex items-center justify-center">
+                    <MapPin className="h-6 w-6 text-primary" />
+                  </div>
+                  <div>
+                    <h3 className="text-2xl font-heading font-bold">{t("quemSomos.moroccoRegions")}</h3>
+                    <p className="text-sm text-muted-foreground">AlecEuropa</p>
+                  </div>
+                </div>
+                <ul className="space-y-3">
+                  {moroccoRegions.map((r) => (
                     <li key={r.name} className="border-l-2 border-primary pl-4">
                       <p className="font-heading font-semibold text-foreground">{r.name}</p>
                       <p className="text-sm text-muted-foreground">{r.states}</p>

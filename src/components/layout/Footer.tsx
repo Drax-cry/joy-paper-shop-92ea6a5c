@@ -135,6 +135,10 @@ const Footer = () => {
                   <span className="text-accent font-semibold">{t("seo.andalusia")}</span>
                   <br />
                   <span className="text-accent font-semibold">{t("seo.portugal")}</span>
+                  <br />
+                  <span className="text-accent font-semibold">{t("seo.france")}</span>
+                  <br />
+                  <span className="text-accent font-semibold">{t("seo.morocco")}</span>
                 </span>
 
               </li>
