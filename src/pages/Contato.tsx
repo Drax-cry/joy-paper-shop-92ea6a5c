@@ -122,11 +122,11 @@ const Contato = () => {
                     <div>
                       <h4 className="font-heading font-semibold mb-1">{t("contact.address")}</h4>
                       <p className="text-muted-foreground text-sm">
-                        {companyInfo.address.street}, {companyInfo.address.neighborhood}
+                        {companyInfo.address.street}
                         <br />
-                        {companyInfo.address.city} - {companyInfo.address.state}
+                        {companyInfo.address.zip} {companyInfo.address.city}
                         <br />
-                        CEP: {companyInfo.address.zip}
+                        {companyInfo.address.state}
                       </p>
                     </div>
                   </CardContent>
@@ -280,7 +280,7 @@ const Contato = () => {
           </div>
           <div className="aspect-video rounded-2xl overflow-hidden">
             <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2983.295443967461!2d-8.501708200000001!3d41.606122500000005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd25aab4bea0bd7b%3A0x168673feec6d446e!2sTv.%20De%20S%C3%A3o%20Jos%C3%A9%2011%2C%204730-325!5e0!3m2!1spt-PT!2spt!4v1775413455238!5m2!1spt-PT!2spt"
+              src="https://www.google.com/maps?q=36.7704237,-4.7106648&z=17&output=embed"
               width="100%"
               height="100%"
               style={{ border: 0 }}
