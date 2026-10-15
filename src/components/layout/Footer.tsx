@@ -126,11 +126,11 @@ const Footer = () => {
               <li className="flex items-start gap-3">
                 <MapPin className="h-5 w-5 text-accent shrink-0 mt-0.5" />
                 <span className="text-sm text-primary-foreground/80">
-                  {companyInfo.address.street}, {companyInfo.address.neighborhood}
+                  {companyInfo.address.street}
                   <br />
-                  {companyInfo.address.city} - {companyInfo.address.state}
+                  {companyInfo.address.zip} {companyInfo.address.city}
                   <br />
-                  CEP: {companyInfo.address.zip}
+                  {companyInfo.address.state}
                   <br />
                   <span className="text-accent font-semibold">{t("seo.andalusia")}</span>
                   <br />

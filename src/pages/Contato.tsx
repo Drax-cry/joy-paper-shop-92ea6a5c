@@ -122,11 +122,11 @@ const Contato = () => {
                     <div>
                       <h4 className="font-heading font-semibold mb-1">{t("contact.address")}</h4>
                       <p className="text-muted-foreground text-sm">
-                        {companyInfo.address.street}, {companyInfo.address.neighborhood}
+                        {companyInfo.address.street}
                         <br />
-                        {companyInfo.address.city} - {companyInfo.address.state}
+                        {companyInfo.address.zip} {companyInfo.address.city}
                         <br />
-                        CEP: {companyInfo.address.zip}
+                        {companyInfo.address.state}
                       </p>
                     </div>
                   </CardContent>

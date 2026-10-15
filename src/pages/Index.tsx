@@ -252,9 +252,9 @@ const Index = () => {
                   <div>
                     <h4 className="font-heading font-bold mb-2 text-sm uppercase tracking-widest text-accent">{t("contact.address")}</h4>
                     <p className="text-primary-foreground/80">
-                      {companyInfo.address.street}, {companyInfo.address.neighborhood}
+                      {companyInfo.address.street}
                       <br />
-                      {companyInfo.address.city} - {companyInfo.address.state}, {companyInfo.address.zip}
+                      {companyInfo.address.zip} {companyInfo.address.city} ({companyInfo.address.state})
                     </p>
                     <p className="mt-3 text-primary-foreground/90">
                       <strong className="text-accent">{t("seo.andalusia")}</strong>
