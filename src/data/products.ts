@@ -122,7 +122,7 @@ export const products: Product[] = [
   },
   {
     id: "m4",
-    name: "Fita Castanha ALEC Europa",
+    name: "Fita Marrom de 80 Graus ALEC Europa",
     description: "Fita adesiva automotiva profissional com papel crepe e adesivo de borracha natural, projetada para qualquer tipo de pintura e aplicações com ciclos de secagem em alta temperatura de até 80°C (60 min.). Nossa Fita Adesiva da ALEC possui alta adaptabilidade a superfícies irregulares e garante bordas limpas. Apresenta excelente sobreposição com papel e filme de mascaramento, com boa aderência. Remoção fácil e limpa, sem deixar resíduos de adesivo na superfície de aplicação.",
     image: "/images/mascaramento/fita-castanha.jpg",
     category: "mascaramento-automotivo",
