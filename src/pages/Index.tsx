@@ -5,10 +5,11 @@ import { Button } from "@/components/ui/button";
 import Layout from "@/components/layout/Layout";
 import { categories, products, companyInfo } from "@/data/products";
 import { categoryNameKey, categoryDescKey } from "@/lib/categoryI18n";
+import { localizeProduct } from "@/lib/productI18n";
 
 const Index = () => {
-  const { t } = useTranslation();
-  const featuredProducts = products.slice(0, 8);
+  const { t, i18n } = useTranslation();
+  const featuredProducts = products.slice(0, 8).map((product) => localizeProduct(product, i18n.language));
   const mainCategories = categories.filter(c => ["mascaramento-automotivo", "filtros-cabine", "plastico-filme-capas"].includes(c.slug));
   const quoteSubject = encodeURIComponent(t("nav.requestQuote"));
   const quoteBody = encodeURIComponent(`${t("productPage.emailGreeting")}\n\n${t("productPage.emailIntro")}\n\n${t("productPage.emailThanks")}`);

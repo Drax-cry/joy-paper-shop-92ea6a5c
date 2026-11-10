@@ -4,12 +4,13 @@ import { useTranslation } from "react-i18next";
 import Layout from "@/components/layout/Layout";
 import { getProductsByCategory, getCategoryBySlug, categories } from "@/data/products";
 import { categoryNameKey, categoryDescKey } from "@/lib/categoryI18n";
+import { localizeProduct } from "@/lib/productI18n";
 
 const Categoria = () => {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const { slug } = useParams<{ slug: string }>();
   const category = getCategoryBySlug(slug || "");
-  const products = getProductsByCategory(slug || "");
+  const products = getProductsByCategory(slug || "").map((product) => localizeProduct(product, i18n.language));
 
   if (!category) {
     return (

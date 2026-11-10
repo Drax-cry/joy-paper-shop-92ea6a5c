@@ -7,11 +7,13 @@ import { Card, CardContent } from "@/components/ui/card";
 import Layout from "@/components/layout/Layout";
 import { getProductById, getProductsByCategory, companyInfo } from "@/data/products";
 import { categoryNameKey } from "@/lib/categoryI18n";
+import { localizeProduct } from "@/lib/productI18n";
 
 const Produto = () => {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const { id } = useParams<{ id: string }>();
-  const product = getProductById(id || "");
+  const sourceProduct = getProductById(id || "");
+  const product = sourceProduct ? localizeProduct(sourceProduct, i18n.language) : undefined;
   const [selectedImage, setSelectedImage] = useState(0);
   const [selectedVariant, setSelectedVariant] = useState(0);
   
@@ -34,10 +36,12 @@ const Produto = () => {
 
   const relatedProducts = getProductsByCategory(product.category)
     .filter((p) => p.id !== product.id)
-    .slice(0, 4);
+    .slice(0, 4)
+    .map((relatedProduct) => localizeProduct(relatedProduct, i18n.language));
 
-  const variantText = product?.variants && product.variants.length > 0
-    ? ` - ${t("productPage.emailSize")}: ${product.variants[selectedVariant].label}`
+  const activeVariant = product.variants?.[selectedVariant] ?? product.variants?.[0];
+  const variantText = activeVariant
+    ? ` - ${t("productPage.emailSize")}: ${activeVariant.label}`
     : "";
   const emailSubject = encodeURIComponent(`${t("productPage.emailSubject")} - ${product?.name}${variantText}`);
   const emailBody = encodeURIComponent(
