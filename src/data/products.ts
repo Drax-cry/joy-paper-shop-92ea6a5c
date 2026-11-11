@@ -299,7 +299,7 @@ export const products: Product[] = [
     id: "f1",
     name: "Filtro de Chão para Cabine de Pintura",
     description: "Filtro tipo manta, com meio filtrante em fibras de vidro de densidade progressiva, não propaga fogo, para retenção de névoa de tinta, modelo FV-500.",
-    image: "/images/filtros-cabine/filtro-cabine.jpg",
+    image: "/images/filtros-cabine/filtro-chao.png",
     category: "filtros-cabine",
     specifications: ["Vazão: 7.200m³/h/m²", "Eficiência de retenção de Over Spray: 94,0%", "Perda de Pressão Inicial: 1,5 mmCA", "Perda de Pressão Final de Pó: 25mmCA", "Perda de Pressão Final de Tinta: 25mmCA", "Poder de Acumulação de Pó: 1.491,84g/m²", "Poder de Acumulação de Tinta: 3.413,5g/m²"],
     variants: [
