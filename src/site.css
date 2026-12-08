@@ -6,15 +6,9 @@
 .alec img{display:block;max-width:100%}
 .alec a{color:inherit;text-decoration:none}
 .alec .wrap{width:min(1180px,100% - 40px);margin-inline:auto}
-.alec .top{background:var(--navy);color:#cbd2df;font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
-.alec .top .wrap{display:flex;justify-content:space-between;gap:12px;padding:9px 0}
-.alec .top b{color:var(--yellow)}
-.alec header{position:sticky;top:0;z-index:9;background:var(--yellow);color:var(--navy)}
-.alec header .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:74px}
 .alec .logo{display:flex;align-items:center;gap:9px}
 .alec .logo strong{font-size:34px;font-weight:600;letter-spacing:-.02em;line-height:1}
 .alec .logo span{border:1.5px solid currentColor;font-size:9px;font-weight:800;letter-spacing:.1em;padding:3px 6px;line-height:1.25;text-transform:uppercase}
-.alec nav{display:flex;gap:28px;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.04em}
 .alec .btn{display:inline-flex;align-items:center;gap:10px;padding:15px 24px;font:800 12.5px Archivo,sans-serif;letter-spacing:.07em;text-transform:uppercase;border:1.5px solid transparent;cursor:pointer;transition:.2s}
 .alec .btn:hover{transform:translateY(-2px)}
 .alec .y{background:var(--yellow);color:var(--navy)}
@@ -84,7 +78,6 @@
 .alec footer .logo{color:var(--yellow);margin-bottom:14px}
 .alec footer .end{border-top:1px solid #ffffff1c;margin-top:40px;padding-top:20px;font-size:12px}
 @media(max-width:900px){
-.alec nav,.alec header .btn,.alec .top span+span{display:none}
 .alec .grid4,.alec .markets{grid-template-columns:1fr 1fr}
 .alec .cats{grid-template-columns:1fr}
 .alec .cat,.alec .cat.big{grid-column:auto}
@@ -97,14 +90,6 @@
 .alec .shot img{height:338px}
 .alec form{grid-template-columns:1fr;padding:22px}
 }
-.alec header .wrap{gap:16px}
-.alec nav{gap:20px}
-.alec nav a{border-bottom:3px solid transparent;padding:4px 0}
-.alec nav a.on{border-color:var(--navy)}
-.alec .burger{display:none;background:none;border:0;font-size:28px;color:var(--navy);cursor:pointer}
-.alec .langs{display:flex;gap:4px}
-.alec .langs button{background:none;border:0;color:inherit;font:700 11px Archivo,sans-serif;padding:2px 7px;cursor:pointer}
-.alec .langs button[aria-pressed=true]{background:var(--yellow);color:var(--navy)}
 .alec .mt{margin-top:22px}
 .alec .btn.full{justify-content:center}
 .alec .msg{font-size:13px;color:var(--grey)}
@@ -151,16 +136,7 @@
 .alec footer a:not(.logo){display:block;padding:3px 0}
 .alec footer a:hover{color:var(--yellow)}
 .alec .wa{position:fixed;right:18px;bottom:18px;z-index:10;background:#1faa59;color:#fff;font-weight:800;font-size:14px;padding:13px 20px;border-radius:40px;box-shadow:0 8px 24px #0004}
-@media(max-width:1240px){
-.alec nav{display:none;position:absolute;left:0;right:0;top:74px;background:var(--yellow);flex-direction:column;padding:8px 20px 20px;gap:10px;box-shadow:0 12px 24px #0003}
-.alec nav.open{display:flex}
-.alec .burger{display:block}
-.alec header .cta{margin-left:auto}
-}
 @media(max-width:900px){
-.alec header .cta{display:none}
-.alec .top span+span{display:flex}
-.alec .top .wrap{flex-wrap:wrap}
 .alec .side,.alec .three,.alec .regions{grid-template-columns:1fr}
 .alec footer .cols{grid-template-columns:1fr}
 .alec .prods{grid-template-columns:1fr 1fr;gap:10px}
@@ -181,9 +157,41 @@
 }
 .alec .only{display:inline-block;background:var(--navy);color:var(--yellow);font-weight:800;padding:12px 18px}
 .alec .btn:disabled{opacity:.6;cursor:wait}
-.alec .langs a{font:700 11px Archivo,sans-serif;padding:2px 7px}
-.alec .langs a[aria-current=true]{background:var(--yellow);color:var(--navy)}
 .alec h1.product{font-size:clamp(28px,4vw,42px);color:inherit}
 .alec .thumbs button[aria-pressed=true]{border-color:var(--navy);border-width:2px}
 .alec .quote a.btn.n{color:#fff}
 .alec .eyebrow{background:none;padding:0;display:flex;font-size:12px;font-weight:700;letter-spacing:.16em}
+/* Cabeçalho */
+.alec .top{background:var(--navy);color:#cbd2df;font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;text-align:center;padding:8px 20px}
+.alec .top b{color:var(--yellow)}
+.alec header{position:sticky;top:0;z-index:9;background:#fff;color:var(--navy);border-bottom:4px solid var(--yellow);box-shadow:0 6px 20px #0e17350f}
+.alec header .wrap{display:flex;align-items:center;gap:24px;height:78px;width:min(1240px,100% - 40px)}
+.alec header .logo{gap:0;flex:none;align-items:stretch;border:2px solid var(--navy)}
+.alec header .logo strong{display:flex;align-items:center;background:var(--yellow);padding:6px 12px;font-size:28px;font-weight:800}
+.alec header .logo span{display:grid;align-content:center;border:0;background:var(--navy);color:#fff;padding:4px 10px}
+.alec header nav{display:flex;gap:26px;margin-inline:auto;font-size:14.5px;font-weight:600;white-space:nowrap}
+.alec header nav a{padding:6px 0;border-bottom:3px solid transparent;transition:border-color .2s}
+.alec header nav a:hover,.alec header nav a.on{border-color:var(--yellow)}
+.alec .langs{display:flex;flex:none;gap:2px;background:var(--soft);padding:3px;border-radius:40px}
+.alec .langs a{font:700 11px Archivo,sans-serif;padding:5px 8px;border-radius:40px}
+.alec .langs a[aria-current=true]{background:var(--navy);color:#fff}
+.alec header .cta{flex:none;background:var(--yellow);color:var(--navy);padding:13px 20px;border-radius:4px;white-space:nowrap}
+.alec .burger{display:none;background:none;border:0;font-size:28px;line-height:1;color:var(--navy);cursor:pointer}
+@media(min-width:1181px){
+.alec header nav a.home{display:none}
+}
+@media(max-width:1180px){
+.alec header nav{display:none;position:absolute;left:0;right:0;top:100%;margin:0;background:#fff;flex-direction:column;gap:4px;padding:10px 20px 20px;border-bottom:4px solid var(--yellow);box-shadow:0 14px 24px #0002}
+.alec header nav.open{display:flex}
+.alec header nav a{align-self:flex-start}
+.alec .burger{display:block}
+.alec .langs{margin-left:auto}
+}
+@media(max-width:620px){
+.alec .top{font-size:10px;letter-spacing:.08em}
+.alec header .wrap{gap:8px;height:68px;width:calc(100% - 24px)}
+.alec header .cta{display:none}
+.alec header .logo strong{font-size:19px;padding:5px 6px}
+.alec header .logo span{font-size:7px;padding:3px 5px}
+.alec .langs a{padding:5px 5px}
+}

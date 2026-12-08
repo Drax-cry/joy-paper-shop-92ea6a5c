@@ -16,6 +16,8 @@ const navigation: [Page, string][] = [
   ["contact", "nav.contact"],
 ];
 
+const distributorsLabel = { es: "Distribuidores", pt: "Distribuidores", en: "Distributors", fr: "Distributeurs" };
+
 interface LayoutProps {
   children: ReactNode;
   page: Page;
@@ -23,9 +25,9 @@ interface LayoutProps {
 }
 
 const Layout = ({ children, page, param = "" }: LayoutProps) => {
-  const { t, s, seo, lang, to, categoryName } = useSite();
+  const { t, s, lang, to, categoryName } = useSite();
   const [open, setOpen] = useState(false);
-  const label = (target: Page, key: string) => (key ? t(key) : seo.dist.title);
+  const label = (target: Page, key: string) => (key ? t(key) : distributorsLabel[lang]);
   const active = (target: Page) =>
     target === page || (target === "products" && (page === "category" || page === "product"));
 
@@ -44,18 +46,7 @@ const Layout = ({ children, page, param = "" }: LayoutProps) => {
     <div className="alec">
       <Seo page={page} param={param} />
       <div className="top">
-        <div className="wrap">
-          <span>
-            {s.sell.top} · <b>{s.spain.where}</b>
-          </span>
-          <span className="langs">
-            {languages.map((l) => (
-              <a key={l} href={languageUrl(l, page === "notfound" ? "home" : page, param)} hrefLang={l} aria-current={l === lang}>
-                {l.toUpperCase()}
-              </a>
-            ))}
-          </span>
-        </div>
+        {s.sell.top} · <b>{s.spain.where}</b>
       </div>
 
       <header>
@@ -63,12 +54,19 @@ const Layout = ({ children, page, param = "" }: LayoutProps) => {
           {logo}
           <nav className={open ? "open" : undefined}>
             {navigation.map(([target, key]) => (
-              <Link key={target} to={to(target)} className={active(target) ? "on" : undefined} onClick={() => setOpen(false)}>
+              <Link key={target} to={to(target)} className={[active(target) && "on", target === "home" && "home"].filter(Boolean).join(" ") || undefined} onClick={() => setOpen(false)}>
                 {label(target, key)}
               </Link>
             ))}
           </nav>
-          <Link className="btn n cta" to={to("contact")}>
+          <span className="langs">
+            {languages.map((l) => (
+              <a key={l} href={languageUrl(l, page === "notfound" ? "home" : page, param)} hrefLang={l} aria-current={l === lang}>
+                {l.toUpperCase()}
+              </a>
+            ))}
+          </span>
+          <Link className="btn cta" to={to("contact")}>
             {t("nav.requestQuote")}
           </Link>
           <button className="burger" type="button" aria-label="Menu" aria-expanded={open} onClick={() => setOpen(!open)}>
