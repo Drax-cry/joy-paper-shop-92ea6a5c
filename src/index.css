@@ -7,13 +7,13 @@
    All colors MUST be HSL.
 */
 
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap');
 
 @layer base {
   :root {
     /* Azul escuro como cor principal */
     --background: 0 0% 100%;
-    --foreground: 215 50% 15%;
+    --foreground: 220 19% 10%;
 
     --card: 0 0% 100%;
     --card-foreground: 215 50% 15%;
@@ -22,7 +22,7 @@
     --popover-foreground: 215 50% 15%;
 
     /* Azul escuro principal */
-    --primary: 215 80% 20%;
+    --primary: 226 58% 13%;
     --primary-foreground: 0 0% 100%;
 
     /* Cinza claro para secundário */
@@ -33,7 +33,7 @@
     --muted-foreground: 215 20% 45%;
 
     /* Amarelo como accent (destaque) - tom dourado da logo */
-    --accent: 59 97% 51%;
+    --accent: 47 92% 53%;
     --accent-foreground: 215 50% 15%;
 
     --destructive: 0 84% 60%;

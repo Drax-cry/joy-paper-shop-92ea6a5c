@@ -1,41 +1,60 @@
 import { lazy, Suspense } from "react";
+import { BrowserRouter, Navigate, Route, Routes, useParams } from "react-router-dom";
 import { Toaster } from "@/components/ui/toaster";
-import { Toaster as Sonner } from "@/components/ui/sonner";
-import { TooltipProvider } from "@/components/ui/tooltip";
-import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
 import ScrollToTop from "./components/ScrollToTop";
+import { current } from "./i18n";
+import { categoryId, pathFor, SLUGS } from "./seo/routes";
 
 const Index = lazy(() => import("./pages/Index"));
-const QuemSomos = lazy(() => import("./pages/QuemSomos"));
-const Contato = lazy(() => import("./pages/Contato"));
+const Produtos = lazy(() => import("./pages/Produtos"));
 const Categoria = lazy(() => import("./pages/Categoria"));
 const Produto = lazy(() => import("./pages/Produto"));
+const QuemSomos = lazy(() => import("./pages/QuemSomos"));
+const Contato = lazy(() => import("./pages/Contato"));
+const Catalogos = lazy(() => import("./pages/Catalogos"));
+const Distribuidores = lazy(() => import("./pages/Distribuidores"));
 const NotFound = lazy(() => import("./pages/NotFound"));
 
-const queryClient = new QueryClient();
+const { lang, prefix } = current;
+const slugs = SLUGS[lang];
+const old = SLUGS.pt; // endereços antigos do site
+
+const OldCategory = () => {
+  const { slug = "" } = useParams();
+  return <Navigate to={pathFor(lang, "category", categoryId("pt", slug) ?? slug)} replace />;
+};
+const OldProduct = () => {
+  const { id = "" } = useParams();
+  return <Navigate to={pathFor(lang, "product", id)} replace />;
+};
 
 const App = () => (
-  <QueryClientProvider client={queryClient}>
-    <TooltipProvider>
-      <Toaster />
-      <Sonner />
-      <BrowserRouter>
-        <ScrollToTop />
-        <Suspense fallback={<div className="min-h-screen flex items-center justify-center"><div className="w-8 h-8 border-4 border-accent border-t-transparent rounded-full animate-spin" /></div>}>
-          <Routes>
-            <Route path="/" element={<Index />} />
-            <Route path="/quem-somos" element={<QuemSomos />} />
-            <Route path="/contato" element={<Contato />} />
-            <Route path="/produtos/:slug" element={<Categoria />} />
-            <Route path="/produto/:id" element={<Produto />} />
-            {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
-            <Route path="*" element={<NotFound />} />
-          </Routes>
-        </Suspense>
-      </BrowserRouter>
-    </TooltipProvider>
-  </QueryClientProvider>
+  <>
+    <Toaster />
+    <BrowserRouter basename={prefix || undefined}>
+      <ScrollToTop />
+      <Suspense fallback={<div className="min-h-screen" />}>
+        <Routes>
+          <Route path="/" element={<Index />} />
+          <Route path={`/${slugs.products}`} element={<Produtos />} />
+          <Route path={`/${slugs.products}/:slug`} element={<Categoria />} />
+          <Route path={`/${slugs.product}/:id`} element={<Produto />} />
+          <Route path={`/${slugs.about}`} element={<QuemSomos />} />
+          <Route path={`/${slugs.contact}`} element={<Contato />} />
+          <Route path={`/${slugs.catalogs}`} element={<Catalogos />} />
+          <Route path={`/${slugs.distributors}`} element={<Distribuidores />} />
+
+          {old.products !== slugs.products && <Route path={`/${old.products}`} element={<Navigate to={`/${slugs.products}`} replace />} />}
+          {old.products !== slugs.products && <Route path={`/${old.products}/:slug`} element={<OldCategory />} />}
+          {old.product !== slugs.product && <Route path={`/${old.product}/:id`} element={<OldProduct />} />}
+          {old.about !== slugs.about && <Route path={`/${old.about}`} element={<Navigate to={`/${slugs.about}`} replace />} />}
+          {old.contact !== slugs.contact && <Route path={`/${old.contact}`} element={<Navigate to={`/${slugs.contact}`} replace />} />}
+
+          <Route path="*" element={<NotFound />} />
+        </Routes>
+      </Suspense>
+    </BrowserRouter>
+  </>
 );
 
 export default App;

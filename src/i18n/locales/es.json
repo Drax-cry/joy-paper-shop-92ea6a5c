@@ -10,7 +10,7 @@
   "hero": {
     "badge": "Calidad y Tradición",
     "title": "Papel Kraft, Cintas de Enmascarar y Plástico para Pintura de Coche",
-    "subtitle": "Fábrica con más de 25 años de experiencia: papel kraft, cintas de enmascarar, plástico film y fundas, filtros de cabina y abrasivos para profesionales de la pintura de automóviles.",
+    "subtitle": "Más de 25 años de experiencia en papel kraft de enmascarar, cintas, film plástico y fundas, filtros de cabina y abrasivos. Vendemos solo a mayoristas, distribuidores y tiendas.",
     "cta": "Conoce Nuestros Productos",
     "contact": "Contáctenos"
   },
@@ -63,7 +63,7 @@
     "yearsEurope": "Años en Europa",
     "yearsBrazil": "Años en Brasil",
     "viewMaps": "Ver en Google Maps",
-    "aboutShort": "Alec Europa nace de la expansión internacional de la marca Alec, con más de dos décadas de experiencia en soluciones para repintura y enmascarado automotriz. Llevamos innovación, eficiencia y confianza a los profesionales del sector europeo."
+    "aboutShort": "Alec Europa nace de la expansión internacional de la marca brasileña Alec, con más de dos décadas de experiencia en soluciones para el repintado y enmascarado del automóvil."
   },
   "quemSomos": {
     "guideTitle": "Lo que nos guía",
@@ -95,7 +95,7 @@
   "about": {
     "badge": "Más de dos décadas en el mercado",
     "title": "Quiénes Somos",
-    "subtitle": "Llevando innovación, eficiencia y confianza a los profesionales del enmascarado de automóviles en Europa.",
+    "subtitle": "Llevamos innovación, eficiencia y confianza a mayoristas, distribuidores y tiendas de pintura de automóvil en Europa.",
     "description": "Soluciones de calidad para repintura y enmascarado automotriz",
     "learnMore": "Saber Más",
     "history": "Nuestra Historia",
@@ -176,7 +176,7 @@
     "pages": "páginas"
   },
   "footer": {
-    "description": "Desde hace más de 25 años suministrando los mejores productos de enmascarado para profesionales de pintura de automóviles.",
+    "description": "Más de 25 años en soluciones de enmascarado. Vendemos solo a mayoristas, distribuidores y tiendas.",
     "categories": "Categorías",
     "quickLinks": "Enlaces Rápidos",
     "contactUs": "Contáctenos",
@@ -200,6 +200,6 @@
     "franceLong": "Entregas en todas las regiones de Francia — para tiendas, distribuidores de pintura automotriz.",
     "morocco": "Distribución en todo Marruecos",
     "moroccoLong": "Entregas en todas las regiones de Marruecos — para tiendas, distribuidores de pintura automotriz.",
-    "forRetailers": "Precios mayoristas para tiendas y distribuidores"
+    "forRetailers": "Venta exclusiva a mayoristas, distribuidores y tiendas"
   }
 }

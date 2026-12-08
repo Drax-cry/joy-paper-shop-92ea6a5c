@@ -1,7 +1,7 @@
-import type { Product } from "@/data/products";
-import en from "@/i18n/catalog/en.json";
-import es from "@/i18n/catalog/es.json";
-import fr from "@/i18n/catalog/fr.json";
+import type { Product } from "../data/products";
+import en from "../i18n/catalog/en.json";
+import es from "../i18n/catalog/es.json";
+import fr from "../i18n/catalog/fr.json";
 
 const translations: Record<string, Record<string, string>> = { en, es, fr };
 

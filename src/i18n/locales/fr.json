@@ -10,7 +10,7 @@
   "hero": {
     "badge": "Qualité et Tradition",
     "title": "Excellence en Masquage de Peinture Automobile",
-    "subtitle": "Depuis plus de 25 ans, nous fournissons les meilleurs produits de masquage pour les professionnels de la peinture automobile.",
+    "subtitle": "Plus de 25 ans d'expérience : papier kraft de masquage, rubans, films et housses plastiques, filtres de cabine et abrasifs. Nous vendons uniquement aux grossistes, distributeurs et magasins.",
     "cta": "Découvrez Nos Produits",
     "contact": "Contactez-Nous"
   },
@@ -63,7 +63,7 @@
     "yearsEurope": "Années en Europe",
     "yearsBrazil": "Années au Brésil",
     "viewMaps": "Voir sur Google Maps",
-    "aboutShort": "Alec Europa est née de l'expansion internationale de la marque Alec, avec plus de deux décennies d'expérience dans les solutions de repeinture et de masquage automobile. Nous apportons innovation, efficacité et confiance aux professionnels du secteur européen."
+    "aboutShort": "Alec Europa est née de l'expansion internationale de la marque brésilienne Alec, forte de plus de vingt ans d'expérience dans la réparation et le masquage automobile."
   },
   "quemSomos": {
     "guideTitle": "Ce qui nous guide",
@@ -95,7 +95,7 @@
   "about": {
     "badge": "Plus de deux décennies sur le marché",
     "title": "Qui Sommes-Nous",
-    "subtitle": "Apporter innovation, efficacité et confiance aux professionnels du masquage automobile en Europe.",
+    "subtitle": "Nous apportons innovation, efficacité et confiance aux grossistes, distributeurs et magasins de peinture automobile en Europe.",
     "description": "Solutions de qualité pour la repeinture et le masquage automobile",
     "learnMore": "En Savoir Plus",
     "history": "Notre Histoire",
@@ -176,7 +176,7 @@
     "pages": "pages"
   },
   "footer": {
-    "description": "Depuis plus de 25 ans, nous fournissons les meilleurs produits de masquage pour les professionnels de la peinture automobile.",
+    "description": "Plus de 25 ans dans les solutions de masquage. Nous vendons uniquement aux grossistes, distributeurs et magasins.",
     "categories": "Catégories",
     "quickLinks": "Liens Rapides",
     "contactUs": "Contactez-Nous",
@@ -200,6 +200,6 @@
     "franceLong": "Livraisons dans toutes les régions de France pour magasins, distributeurs de peinture automobile.",
     "morocco": "Distribution dans tout le Maroc",
     "moroccoLong": "Livraisons dans toutes les régions du Maroc pour magasins, distributeurs de peinture automobile.",
-    "forRetailers": "Tarifs de gros pour magasins et distributeurs"
+    "forRetailers": "Vente réservée aux grossistes, distributeurs et magasins"
   }
 }

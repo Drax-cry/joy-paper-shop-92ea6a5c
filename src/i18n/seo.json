@@ -1,0 +1,66 @@
+{
+  "es": {
+    "home": { "title": "Papel y cinta de enmascarar para tiendas y distribuidores | Alec Europa", "description": "Papel kraft, cintas de enmascarar, film y filtros de cabina para el repintado del automóvil. Venta solo a mayoristas, distribuidores y tiendas en toda España." },
+    "titles": { "products": "Productos de repintado del automóvil", "about": "Quiénes somos: Alec nació en Brasil", "contact": "Contacto y presupuestos", "catalogs": "Catálogos", "distributors": "Proveedor para tiendas de pintura y distribuidores", "notfound": "Página no encontrada" },
+    "categories": {
+      "mascaramento-automotivo": { "title": "Papel y cinta de enmascarar para carrocería", "text": "Papel kraft de enmascarar y cintas de carrocero para el repintado del automóvil. Suministramos a mayoristas, distribuidores y tiendas de pintura en toda España." },
+      "plastico-filme-capas": { "title": "Film de enmascarar para coche y fundas", "text": "Film electrostático de enmascarar, fundas de asiento y protección de volante. Venta a mayoristas, distribuidores y tiendas." },
+      "filtros-cabine": { "title": "Filtros para cabina de pintura", "text": "Filtros de suelo, de techo y plisados para cabinas de pintura, para su tienda o red de distribución." },
+      "boinas": { "title": "Boinas y esponjas de pulido", "text": "Boinas de espuma y lana para el pulido y acabado del automóvil, en 3 y 6 pulgadas. Venta para reventa." },
+      "diversos": { "title": "Tacos de lijado y accesorios de repintado", "text": "Tacos de lijado, soportes de disco, kits y paños atrapapolvo para completar su estantería de repintado." }
+    },
+    "dist": {
+      "title": "Para tiendas y distribuidores", "intro": "Vendemos solo a mayoristas, distribuidores y tiendas. Un solo proveedor para su estantería de repintado.",
+      "who": "A quién vendemos", "whoItems": [["Mayoristas", "Suministro por volumen para su red de clientes."], ["Distribuidores", "La gama Alec para distribuir en su zona."], ["Tiendas", "Productos de repintado para su mostrador."]],
+      "how": "Cómo hacer un pedido", "howItems": [["1. Envíe su lista", "Indique productos, medidas y cantidades."], ["2. Reciba el presupuesto", "Le respondemos con precios y condiciones."], ["3. Acordamos la entrega", "Desde nuestra base en Andalucía."]]
+    }
+  },
+  "pt": {
+    "home": { "title": "Papel e fita de mascarar para lojas e distribuidores | Alec Europa", "description": "Papel kraft, fitas de mascarar, filme e filtros de cabine para repintura automóvel. Venda apenas a grossistas, distribuidores e lojas em Portugal e Espanha." },
+    "titles": { "products": "Produtos de repintura automóvel", "about": "Quem somos: a Alec nasceu no Brasil", "contact": "Contacto e orçamentos", "catalogs": "Catálogos", "distributors": "Fornecedor para lojas de tintas auto e distribuidores", "notfound": "Página não encontrada" },
+    "categories": {
+      "mascaramento-automotivo": { "title": "Papel e fita de mascarar para pintura automóvel", "text": "Papel kraft de mascarar e fitas para a repintura automóvel. Fornecemos grossistas, distribuidores e lojas de tintas auto em Portugal." },
+      "plastico-filme-capas": { "title": "Filme de mascarar automóvel e capas", "text": "Filme eletrostático de mascarar, capas de banco e proteção de volante. Venda a grossistas, distribuidores e lojas." },
+      "filtros-cabine": { "title": "Filtros para cabine de pintura", "text": "Filtros de chão, de teto e plissados para cabines de pintura, para a sua loja ou rede de distribuição." },
+      "boinas": { "title": "Boinas de polimento automóvel", "text": "Boinas de espuma e lã para polimento e acabamento automóvel, em 3 e 6 polegadas. Venda para revenda." },
+      "diversos": { "title": "Tacos de lixa e acessórios de repintura", "text": "Tacos de lixamento, suportes de disco, kits e panos pega-pó para completar a sua prateleira de repintura." }
+    },
+    "dist": {
+      "title": "Para lojas e distribuidores", "intro": "Vendemos apenas a grossistas, distribuidores e lojas. Um só fornecedor para a sua prateleira de repintura.",
+      "who": "A quem vendemos", "whoItems": [["Grossistas", "Fornecimento em volume para a sua rede de clientes."], ["Distribuidores", "A gama Alec para distribuir na sua zona."], ["Lojas", "Produtos de repintura para o seu balcão."]],
+      "how": "Como encomendar", "howItems": [["1. Envie a sua lista", "Indique produtos, medidas e quantidades."], ["2. Receba o orçamento", "Respondemos com preços e condições."], ["3. Combinamos a entrega", "A partir da nossa base na Andaluzia."]]
+    }
+  },
+  "en": {
+    "home": { "title": "Masking paper and tape for stores and distributors | Alec Europa", "description": "Kraft paper, masking tapes, film and spray booth filters for car refinishing. We sell only to wholesalers, distributors and stores in Europe." },
+    "titles": { "products": "Car refinishing products", "about": "About us: Alec was born in Brazil", "contact": "Contact and quotes", "catalogs": "Catalogs", "distributors": "Supplier for car paint stores and distributors", "notfound": "Page not found" },
+    "categories": {
+      "mascaramento-automotivo": { "title": "Masking paper and tape for car refinishing", "text": "Kraft masking paper and automotive masking tapes for car refinishing, supplied to wholesalers, distributors and car paint stores." },
+      "plastico-filme-capas": { "title": "Automotive masking film and covers", "text": "Electrostatic masking film, seat covers and steering wheel protection, sold to wholesalers, distributors and stores." },
+      "filtros-cabine": { "title": "Spray booth filters", "text": "Floor, ceiling and pleated filters for spray booths, for your store or distribution network." },
+      "boinas": { "title": "Polishing pads for car refinishing", "text": "Foam and wool pads for car polishing and finishing, in 3 and 6 inches. Supplied for resale." },
+      "diversos": { "title": "Sanding blocks and refinishing accessories", "text": "Sanding blocks, disc holders, kits and tack cloths to complete your refinishing shelf." }
+    },
+    "dist": {
+      "title": "For stores and distributors", "intro": "We sell only to wholesalers, distributors and stores. One supplier for your refinishing shelf.",
+      "who": "Who we sell to", "whoItems": [["Wholesalers", "Volume supply for your customer network."], ["Distributors", "The Alec range to distribute in your area."], ["Stores", "Refinishing products for your counter."]],
+      "how": "How to order", "howItems": [["1. Send your list", "Tell us products, sizes and quantities."], ["2. Get your quote", "We reply with prices and terms."], ["3. We arrange delivery", "From our base in Andalusia."]]
+    }
+  },
+  "fr": {
+    "home": { "title": "Papier et ruban de masquage pour magasins et distributeurs | Alec Europa", "description": "Papier kraft, rubans de masquage, film et filtres de cabine pour la carrosserie. Vente réservée aux grossistes, distributeurs et magasins." },
+    "titles": { "products": "Produits pour la carrosserie", "about": "Qui sommes-nous : Alec est née au Brésil", "contact": "Contact et devis", "catalogs": "Catalogues", "distributors": "Fournisseur peinture carrosserie pour magasins et distributeurs", "notfound": "Page introuvable" },
+    "categories": {
+      "mascaramento-automotivo": { "title": "Papier et ruban de masquage carrosserie", "text": "Papier kraft de masquage et rubans pour la peinture automobile, fournis aux grossistes, distributeurs et magasins." },
+      "plastico-filme-capas": { "title": "Film de masquage carrosserie et housses", "text": "Film de masquage électrostatique, housses de siège et protection de volant, vendus aux grossistes, distributeurs et magasins." },
+      "filtros-cabine": { "title": "Filtres pour cabine de peinture", "text": "Filtres de sol, de plafond et plissés pour cabines de peinture, pour votre magasin ou réseau de distribution." },
+      "boinas": { "title": "Mousses de polissage carrosserie", "text": "Mousses et peaux en laine pour le polissage et la finition, en 3 et 6 pouces. Vente destinée à la revente." },
+      "diversos": { "title": "Cales à poncer et accessoires carrosserie", "text": "Cales à poncer, supports de disques, kits et chiffons d'essuyage pour compléter votre rayon carrosserie." }
+    },
+    "dist": {
+      "title": "Pour magasins et distributeurs", "intro": "Nous vendons uniquement aux grossistes, distributeurs et magasins. Un seul fournisseur pour votre rayon carrosserie.",
+      "who": "À qui nous vendons", "whoItems": [["Grossistes", "Approvisionnement en volume pour votre clientèle."], ["Distributeurs", "La gamme Alec à distribuer dans votre zone."], ["Magasins", "Des produits de carrosserie pour votre comptoir."]],
+      "how": "Comment commander", "howItems": [["1. Envoyez votre liste", "Indiquez produits, dimensions et quantités."], ["2. Recevez le devis", "Nous répondons avec prix et conditions."], ["3. Nous organisons la livraison", "Depuis notre base en Andalousie."]]
+    }
+  }
+}
