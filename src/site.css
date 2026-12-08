@@ -165,10 +165,8 @@
 .alec .top{background:var(--navy);color:#cbd2df;font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;text-align:center;padding:8px 20px}
 .alec .top b{color:var(--yellow)}
 .alec header{position:sticky;top:0;z-index:9;background:#fff;color:var(--navy);border-bottom:4px solid var(--yellow);box-shadow:0 6px 20px #0e17350f}
+.alec header .logo{flex:none}
 .alec header .wrap{display:flex;align-items:center;gap:24px;height:78px;width:min(1240px,100% - 40px)}
-.alec header .logo{gap:0;flex:none;align-items:stretch;border:2px solid var(--navy)}
-.alec header .logo strong{display:flex;align-items:center;background:var(--yellow);padding:6px 12px;font-size:28px;font-weight:800}
-.alec header .logo span{display:grid;align-content:center;border:0;background:var(--navy);color:#fff;padding:4px 10px}
 .alec header nav{display:flex;gap:26px;margin-inline:auto;font-size:14.5px;font-weight:600;white-space:nowrap}
 .alec header nav a{padding:6px 0;border-bottom:3px solid transparent;transition:border-color .2s}
 .alec header nav a:hover,.alec header nav a.on{border-color:var(--yellow)}
@@ -190,8 +188,9 @@
 @media(max-width:620px){
 .alec .top{font-size:10px;letter-spacing:.08em}
 .alec header .wrap{gap:8px;height:68px;width:calc(100% - 24px)}
+.alec header .logo{gap:5px;flex:none}
+.alec header .logo strong{font-size:24px}
+.alec header .logo span{font-size:7px;padding:3px 4px}
 .alec header .cta{display:none}
-.alec header .logo strong{font-size:19px;padding:5px 6px}
-.alec header .logo span{font-size:7px;padding:3px 5px}
 .alec .langs a{padding:5px 5px}
 }
