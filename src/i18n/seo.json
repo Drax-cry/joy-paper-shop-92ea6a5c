@@ -7,7 +7,7 @@
       "plastico-filme-capas": { "title": "Film de enmascarar para coche y fundas", "text": "Film electrostático de enmascarar, fundas de asiento y protección de volante. Venta a mayoristas, distribuidores y tiendas." },
       "filtros-cabine": { "title": "Filtros para cabina de pintura", "text": "Filtros de suelo, de techo y plisados para cabinas de pintura, para su tienda o red de distribución." },
       "boinas": { "title": "Boinas y esponjas de pulido", "text": "Boinas de espuma y lana para el pulido y acabado del automóvil, en 3 y 6 pulgadas. Venta para reventa." },
-      "diversos": { "title": "Tacos de lijado y accesorios de repintado", "text": "Tacos de lijado, soportes de disco, kits y paños atrapapolvo para completar su estantería de repintado." }
+      "diversos": { "title": "Accesorios de repintado", "text": "Tacos de lijado, soportes de disco, kits y paños atrapapolvo para completar su estantería de repintado." }
     },
     "dist": {
       "title": "Para tiendas y distribuidores", "intro": "Vendemos solo a mayoristas, distribuidores y tiendas. Un solo proveedor para su estantería de repintado.",
@@ -23,7 +23,7 @@
       "plastico-filme-capas": { "title": "Filme de mascarar automóvel e capas", "text": "Filme eletrostático de mascarar, capas de banco e proteção de volante. Venda a grossistas, distribuidores e lojas." },
       "filtros-cabine": { "title": "Filtros para cabine de pintura", "text": "Filtros de chão, de teto e plissados para cabines de pintura, para a sua loja ou rede de distribuição." },
       "boinas": { "title": "Boinas de polimento automóvel", "text": "Boinas de espuma e lã para polimento e acabamento automóvel, em 3 e 6 polegadas. Venda para revenda." },
-      "diversos": { "title": "Tacos de lixa e acessórios de repintura", "text": "Tacos de lixamento, suportes de disco, kits e panos pega-pó para completar a sua prateleira de repintura." }
+      "diversos": { "title": "Acessórios de repintura", "text": "Tacos de lixamento, suportes de disco, kits e panos pega-pó para completar a sua prateleira de repintura." }
     },
     "dist": {
       "title": "Para lojas e distribuidores", "intro": "Vendemos apenas a grossistas, distribuidores e lojas. Um só fornecedor para a sua prateleira de repintura.",
@@ -39,7 +39,7 @@
       "plastico-filme-capas": { "title": "Automotive masking film and covers", "text": "Electrostatic masking film, seat covers and steering wheel protection, sold to wholesalers, distributors and stores." },
       "filtros-cabine": { "title": "Spray booth filters", "text": "Floor, ceiling and pleated filters for spray booths, for your store or distribution network." },
       "boinas": { "title": "Polishing pads for car refinishing", "text": "Foam and wool pads for car polishing and finishing, in 3 and 6 inches. Supplied for resale." },
-      "diversos": { "title": "Sanding blocks and refinishing accessories", "text": "Sanding blocks, disc holders, kits and tack cloths to complete your refinishing shelf." }
+      "diversos": { "title": "Refinishing accessories", "text": "Sanding blocks, disc holders, kits and tack cloths to complete your refinishing shelf." }
     },
     "dist": {
       "title": "For stores and distributors", "intro": "We sell only to wholesalers, distributors and stores. One supplier for your refinishing shelf.",
@@ -55,7 +55,7 @@
       "plastico-filme-capas": { "title": "Film de masquage carrosserie et housses", "text": "Film de masquage électrostatique, housses de siège et protection de volant, vendus aux grossistes, distributeurs et magasins." },
       "filtros-cabine": { "title": "Filtres pour cabine de peinture", "text": "Filtres de sol, de plafond et plissés pour cabines de peinture, pour votre magasin ou réseau de distribution." },
       "boinas": { "title": "Mousses de polissage carrosserie", "text": "Mousses et peaux en laine pour le polissage et la finition, en 3 et 6 pouces. Vente destinée à la revente." },
-      "diversos": { "title": "Cales à poncer et accessoires carrosserie", "text": "Cales à poncer, supports de disques, kits et chiffons d'essuyage pour compléter votre rayon carrosserie." }
+      "diversos": { "title": "Accessoires carrosserie", "text": "Cales à poncer, supports de disques, kits et chiffons d'essuyage pour compléter votre rayon carrosserie." }
     },
     "dist": {
       "title": "Pour magasins et distributeurs", "intro": "Nous vendons uniquement aux grossistes, distributeurs et magasins. Un seul fournisseur pour votre rayon carrosserie.",
