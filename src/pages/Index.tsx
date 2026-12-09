@@ -1,3 +1,4 @@
+import { light } from "@/lib/img";
 import { Link } from "react-router-dom";
 import { CategoryCards, Head, MapFrame, Markets, ProductCards, QuoteSection, SpainNotice } from "@/components/blocks";
 import Layout from "@/components/layout/Layout";
@@ -79,7 +80,7 @@ const Index = () => {
       <section className="s soft">
         <div className="wrap split">
           <div className="shot">
-            <img src="/images/about-alec-europa.png" alt="Alec Europa" loading="lazy" />
+            <img src={light("/images/about-alec-europa.png")} alt="Alec Europa" loading="lazy" decoding="async" />
           </div>
           <div>
             <Head kicker={t("about.badge")} title={t("about.title")} sub={t("home.aboutShort")} />

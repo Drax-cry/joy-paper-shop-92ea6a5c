@@ -58,6 +58,13 @@ const Layout = ({ children, page, param = "" }: LayoutProps) => {
                 {label(target, key)}
               </Link>
             ))}
+            <span className="langs in-menu">
+              {languages.map((l) => (
+                <a key={l} href={languageUrl(l, page === "notfound" ? "home" : page, param)} hrefLang={l} aria-current={l === lang}>
+                  {l.toUpperCase()}
+                </a>
+              ))}
+            </span>
           </nav>
           <span className="langs">
             {languages.map((l) => (

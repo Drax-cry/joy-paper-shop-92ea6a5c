@@ -1,3 +1,4 @@
+import { light } from "@/lib/img";
 import { Fragment, ReactNode } from "react";
 import { Link } from "react-router-dom";
 import QuoteForm from "@/components/QuoteForm";
@@ -32,7 +33,7 @@ export const Crumbs = ({ items }: { items: [string, string?][] }) => {
 export const PageHero = ({ title, sub, banner, children }: { title: string; sub: string; banner: string; children?: ReactNode }) => (
   <>
     <div className="page-hero">
-      <img src={banner} alt="" />
+      <img src={light(banner)} alt="" decoding="async" />
       <div className="wrap">
         {children}
         <h1>{title}</h1>
@@ -53,7 +54,7 @@ export const CategoryCards = () => {
       {categories.map((c, i) => (
         <Link key={c.id} className={i < 2 ? "cat big" : "cat"} to={to("category", c.slug)}>
           <div className="ph">
-            <img src={cover(c)} alt={categoryName(c.slug)} loading="lazy" />
+            <img src={light(cover(c))} alt={categoryName(c.slug)} loading="lazy" decoding="async" />
           </div>
           <div className="tx">
             <h3>{categoryName(c.slug)}</h3>
@@ -75,7 +76,7 @@ export const ProductCards = ({ list }: { list: Product[] }) => {
         return (
           <Link key={p.id} className="prod" to={to("product", p.id)}>
             <div>
-              <img src={p.image} alt={p.name} loading="lazy" />
+              <img src={light(p.image)} alt={p.name} loading="lazy" decoding="async" />
             </div>
             <h3>{p.name}</h3>
           </Link>

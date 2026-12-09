@@ -1,3 +1,4 @@
+import { light } from "@/lib/img";
 import { useState } from "react";
 import { useParams } from "react-router-dom";
 import { Crumbs, Head, ProductCards } from "@/components/blocks";
@@ -33,13 +34,13 @@ const Detail = ({ source }: { source: Product }) => {
           <div className="split top-align">
             <div>
               <div className="shot">
-                <img src={images[image]} alt={product.name} />
+                <img src={light(images[image])} alt={product.name} decoding="async" />
               </div>
               {images.length > 1 && (
                 <div className="thumbs">
                   {images.map((src, i) => (
                     <button key={src} type="button" onClick={() => setImage(i)} aria-pressed={i === image}>
-                      <img src={src} alt={`${product.name} ${i + 1}`} />
+                      <img src={light(src)} alt={`${product.name} ${i + 1}`} loading="lazy" decoding="async" />
                     </button>
                   ))}
                 </div>

@@ -194,3 +194,49 @@
 .alec header .cta{display:none}
 .alec .langs a{padding:5px 5px}
 }
+/* Telemóvel */
+.alec{-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:#f5c51855}
+.alec header .langs.in-menu{display:none}
+@media(max-width:900px){
+.alec input,.alec select,.alec textarea{font-size:16px}
+.alec .btn{min-height:48px}
+.alec .tabs button{min-height:44px}
+.alec .crumbs a,.alec .regions summary{display:inline-block;padding:8px 0}
+.alec .crumbs{margin-bottom:14px}
+.alec footer a:not(.logo){padding:10px 0}
+.alec footer .logo{min-height:44px}
+}
+@media(max-width:620px){
+.alec .wrap{width:calc(100% - 32px)}
+.alec .top{font-size:10px;padding:7px 16px;line-height:1.5}
+.alec header .wrap{width:calc(100% - 28px);justify-content:space-between}
+.alec header .wrap>.langs{display:none}
+.alec header .logo{gap:8px}
+.alec header .logo strong{font-size:32px}
+.alec header .logo span{font-size:9px;padding:3px 6px}
+.alec .burger{min-width:48px;min-height:48px;margin-right:-8px}
+.alec header nav{gap:0;max-height:calc(100dvh - 120px);overflow-y:auto}
+.alec header nav a{align-self:stretch;padding:13px 0;border-bottom:1px solid var(--line);font-size:16px}
+.alec header nav a.on{border-bottom:3px solid var(--yellow)}
+.alec header nav .langs.in-menu{display:flex;align-self:flex-start;margin:14px 0 0}
+.alec header nav .langs a{display:grid;place-items:center;min-width:48px;padding:0;height:42px;font-size:13px;border:0;align-self:auto}
+.alec h1{font-size:clamp(34px,10.5vw,44px)}
+.alec .lead{font-size:16px}
+.alec .hero .actions .btn{width:100%;justify-content:center}
+.alec section.s{padding:48px 0}
+.alec .page-hero .wrap{padding:32px 0 36px}
+.alec .cat .ph,.alec .cat.big .ph{height:200px}
+.alec .stats .grid4>div{padding:26px 14px}
+.alec .stats strong{font-size:34px}
+.alec .k{font-size:12px}
+.alec footer{padding-bottom:96px}
+.alec .wa{right:12px;bottom:calc(12px + env(safe-area-inset-bottom));padding:12px 16px}
+}
+@media(max-width:900px){
+.alec .side{gap:20px}
+.alec .side>*{min-width:0}
+.alec .side aside{display:flex;gap:8px;overflow-x:auto;padding-bottom:8px}
+.alec .side aside .k{display:none}
+.alec .side aside a{flex:none;display:flex;align-items:center;min-height:44px;padding:0 14px;border:1.5px solid var(--line);white-space:nowrap}
+.alec .side aside a.on{border-color:var(--navy);background:var(--navy);color:#fff}
+}
