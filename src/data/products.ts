@@ -266,14 +266,7 @@ export const products: Product[] = [
     name: "Disco de Borracha para Remoção",
     description: "Disco de borracha dentado para remoção de adesivos e decalques.",
     image: "/images/diversos/disco-borracha-1.jpg",
-    category: "diversos",
-    specifications: ["Diâmetro: 4 polegadas", "Material: Borracha", "Fixação: Rosca"],
-  },
-  {
-    id: "d7",
-    name: "Disco de Borracha para Remoção - Ângulo 2",
-    description: "Disco de borracha dentado para remoção de adesivos, vista alternativa.",
-    image: "/images/diversos/disco-borracha-2.jpg",
+    images: ["/images/diversos/disco-borracha-1.jpg", "/images/diversos/disco-borracha-2.jpg"],
     category: "diversos",
     specifications: ["Diâmetro: 4 polegadas", "Material: Borracha", "Fixação: Rosca"],
   },
@@ -374,7 +367,7 @@ export const products: Product[] = [
 
   // Massa de Polir
   {
-    id: "d6",
+    id: "d10",
     name: "Massa de Polir",
     description: "Massa de polir profissional para acabamento automotivo.",
     image: "/images/polidores/betume-poliester.jpg",

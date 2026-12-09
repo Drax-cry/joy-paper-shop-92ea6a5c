@@ -5,7 +5,7 @@ import Layout from "@/components/layout/Layout";
 import { products } from "@/data/products";
 import { useSite } from "@/lib/site";
 
-const steps = ["mascaramento-automotivo", "diversos", "filtros-cabine", "boinas"];
+const steps = ["mascaramento-automotivo", "filtros-cabine", "boinas"];
 
 const Index = () => {
   const { t, s, to, categoryName } = useSite();
@@ -40,7 +40,7 @@ const Index = () => {
       </div>
 
       <div className="steps">
-        <div className="wrap grid4">
+        <div className="wrap grid3">
           {steps.map((slug, i) => (
             <Link key={slug} to={to("category", slug)}>
               <small>0{i + 1}</small>

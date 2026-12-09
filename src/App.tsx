@@ -38,6 +38,8 @@ const App = () => (
           <Route path="/" element={<Index />} />
           <Route path={`/${slugs.products}`} element={<Produtos />} />
           <Route path={`/${slugs.products}/:slug`} element={<Categoria />} />
+          {/* "d7" era uma segunda fotografia do disco d6 */}
+          <Route path={`/${slugs.product}/d7`} element={<Navigate to={pathFor(lang, "product", "d6")} replace />} />
           <Route path={`/${slugs.product}/:id`} element={<Produto />} />
           <Route path={`/${slugs.about}`} element={<QuemSomos />} />
           <Route path={`/${slugs.contact}`} element={<Contato />} />
