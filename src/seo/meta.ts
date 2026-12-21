@@ -1,5 +1,6 @@
 // Título, descrição e idiomas alternativos de cada página
 import seo from "../i18n/seo.json";
+import { citiesFor, getCity } from "../data/cities";
 import { categories, products } from "../data/products";
 import { localizeProduct } from "../lib/productI18n";
 import { LANGS, Lang, Page, urlFor } from "./routes";
@@ -20,7 +21,8 @@ const cut = (text: string, max = 158) =>
 export const getMeta = (lang: Lang, page: Page, param = ""): Meta => {
   const t = seo[lang];
   const brand = (title: string) => `${title} | Alec Europa`;
-  let title = t.home.title;
+  const brandFirst = (title: string) => `Alec Europa: ${title}`;
+  let title = brandFirst(t.home.title);
   let description = t.home.description;
   let missing = page === "notfound";
 
@@ -34,8 +36,12 @@ export const getMeta = (lang: Lang, page: Page, param = ""): Meta => {
       const product = localizeProduct(source, lang);
       [title, description] = [brand(product.name), product.description];
     } else missing = true;
+  } else if (page === "city") {
+    const city = getCity(lang, param);
+    if (city) [title, description] = [brand(city.title), city.description];
+    else missing = true;
   } else if (page !== "home" && page !== "notfound") {
-    title = brand(t.titles[page]);
+    title = (page === "about" ? brandFirst : brand)(t.titles[page]);
     description = page === "distributors" ? t.dist.intro : `${t.titles[page]}. ${t.home.description}`;
   }
 
@@ -45,7 +51,7 @@ export const getMeta = (lang: Lang, page: Page, param = ""): Meta => {
     title,
     description: cut(description),
     canonical: urlFor(lang, missing ? "home" : page, param),
-    alternates: missing
+    alternates: missing || page === "city"
       ? []
       : [
           ...LANGS.map((l) => ({ hreflang: HREFLANG[l], href: urlFor(l, page, param) })),
@@ -56,8 +62,9 @@ export const getMeta = (lang: Lang, page: Page, param = ""): Meta => {
 };
 
 /** Todas as páginas indexáveis (para sitemaps e HTML por página). */
-export const allPages = (): { page: Page; param: string }[] => [
+export const allPages = (lang: Lang): { page: Page; param: string }[] => [
   ...(["home", "products", "distributors", "about", "contact", "catalogs"] as Page[]).map((page) => ({ page, param: "" })),
   ...categories.map((c) => ({ page: "category" as Page, param: c.slug })),
   ...products.map((p) => ({ page: "product" as Page, param: p.id })),
+  ...citiesFor(lang).map((c) => ({ page: "city" as Page, param: c.slug })),
 ];

@@ -28,7 +28,7 @@ const headFor = (html: string, lang: Lang, meta: ReturnType<typeof getMeta>) => 
 
 const sitemap = (langs: Lang[]) => {
   const urls = langs.flatMap((lang) =>
-    allPages().map(({ page, param }) => {
+    allPages(lang).map(({ page, param }) => {
       const alternates = getMeta(lang, page, param)
         .alternates.map((a) => `<xhtml:link rel="alternate" hreflang="${a.hreflang}" href="${a.href}"/>`)
         .join("");
@@ -110,7 +110,7 @@ export const seoPlugin = (): Plugin => {
       };
       const template = fs.readFileSync(path.join(outDir, "index.html"), "utf8");
       for (const lang of LANGS) {
-        for (const { page, param } of allPages()) {
+        for (const { page, param } of allPages(lang)) {
           const route = pathFor(lang, page, param).slice(1) || "index";
           write(`_seo/${lang}/${route}.html`, headFor(template, lang, getMeta(lang, page, param)));
         }

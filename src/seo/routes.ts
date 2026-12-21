@@ -1,7 +1,7 @@
 // Endereços por idioma. Usado pela aplicação e pelo gerador de SEO (sem dependências do browser).
 export const LANGS = ["es", "pt", "en", "fr"] as const;
 export type Lang = (typeof LANGS)[number];
-export type Page = "home" | "products" | "category" | "product" | "about" | "contact" | "catalogs" | "distributors" | "notfound";
+export type Page = "home" | "products" | "category" | "product" | "about" | "contact" | "catalogs" | "distributors" | "city" | "notfound";
 
 export const SITE: Record<Lang, string> = {
   es: "https://aleceuropa.es",
@@ -10,11 +10,11 @@ export const SITE: Record<Lang, string> = {
   fr: "https://aleceuropa.com/fr",
 };
 
-export const SLUGS: Record<Lang, { products: string; product: string; about: string; contact: string; catalogs: string; distributors: string }> = {
-  es: { products: "productos", product: "producto", about: "quienes-somos", contact: "contacto", catalogs: "catalogos", distributors: "distribuidores" },
-  pt: { products: "produtos", product: "produto", about: "quem-somos", contact: "contato", catalogs: "catalogos", distributors: "distribuidores" },
-  en: { products: "products", product: "product", about: "about-us", contact: "contact", catalogs: "catalogs", distributors: "distributors" },
-  fr: { products: "produits", product: "produit", about: "qui-sommes-nous", contact: "contact", catalogs: "catalogues", distributors: "distributeurs" },
+export const SLUGS: Record<Lang, { products: string; product: string; about: string; contact: string; catalogs: string; distributors: string; city: string }> = {
+  es: { products: "productos", product: "producto", about: "quienes-somos", contact: "contacto", catalogs: "catalogos", distributors: "distribuidores", city: "proveedor" },
+  pt: { products: "produtos", product: "produto", about: "quem-somos", contact: "contato", catalogs: "catalogos", distributors: "distribuidores", city: "fornecedor" },
+  en: { products: "products", product: "product", about: "about-us", contact: "contact", catalogs: "catalogs", distributors: "distributors", city: "supplier" },
+  fr: { products: "produits", product: "produit", about: "qui-sommes-nous", contact: "contact", catalogs: "catalogues", distributors: "distributeurs", city: "fournisseur" },
 };
 
 // Chave: identificador interno da categoria (não muda)
@@ -37,6 +37,8 @@ export const pathFor = (lang: Lang, page: Page, param = ""): string => {
       return `/${s.products}/${CATEGORY_SLUGS[param]?.[lang] ?? param}`;
     case "product":
       return `/${s.product}/${param}`;
+    case "city":
+      return `/${s.city}/${param}`;
     case "home":
     case "notfound":
       return "/";

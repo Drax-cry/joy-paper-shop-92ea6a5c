@@ -13,6 +13,7 @@ const QuemSomos = lazy(() => import("./pages/QuemSomos"));
 const Contato = lazy(() => import("./pages/Contato"));
 const Catalogos = lazy(() => import("./pages/Catalogos"));
 const Distribuidores = lazy(() => import("./pages/Distribuidores"));
+const Cidade = lazy(() => import("./pages/Cidade"));
 const NotFound = lazy(() => import("./pages/NotFound"));
 
 const { lang, prefix } = current;
@@ -45,6 +46,7 @@ const App = () => (
           <Route path={`/${slugs.contact}`} element={<Contato />} />
           <Route path={`/${slugs.catalogs}`} element={<Catalogos />} />
           <Route path={`/${slugs.distributors}`} element={<Distribuidores />} />
+          <Route path={`/${slugs.city}/:city`} element={<Cidade />} />
 
           {old.products !== slugs.products && <Route path={`/${old.products}`} element={<Navigate to={`/${slugs.products}`} replace />} />}
           {old.products !== slugs.products && <Route path={`/${old.products}/:slug`} element={<OldCategory />} />}
