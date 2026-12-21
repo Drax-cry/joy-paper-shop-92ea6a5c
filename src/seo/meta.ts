@@ -21,8 +21,7 @@ const cut = (text: string, max = 158) =>
 export const getMeta = (lang: Lang, page: Page, param = ""): Meta => {
   const t = seo[lang];
   const brand = (title: string) => `${title} | Alec Europa`;
-  const brandFirst = (title: string) => `Alec Europa: ${title}`;
-  let title = brandFirst(t.home.title);
+  let title = t.home.title;
   let description = t.home.description;
   let missing = page === "notfound";
 
@@ -41,7 +40,7 @@ export const getMeta = (lang: Lang, page: Page, param = ""): Meta => {
     if (city) [title, description] = [brand(city.title), city.description];
     else missing = true;
   } else if (page !== "home" && page !== "notfound") {
-    title = (page === "about" ? brandFirst : brand)(t.titles[page]);
+    title = brand(t.titles[page]);
     description = page === "distributors" ? t.dist.intro : `${t.titles[page]}. ${t.home.description}`;
   }
 
